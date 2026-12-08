@@ -1,0 +1,401 @@
+:root {
+  color-scheme: light;
+  --ink: #1f1f1f;
+  --muted: #5a5a5a;
+  --paper: #f6f5f1;
+  --surface: #ffffff;
+  --line: #d9d4c7;
+  --accent: #b02a1c;
+  --accent-dark: #8e1f14;
+  --soft-accent: #e8e4dc;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  font-size: 17px;
+  line-height: 1.55;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--paper);
+}
+
+.app {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 1rem 1rem 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.topbar {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding-top: 0.5rem;
+}
+
+.topbar h1 {
+  margin: 0;
+  font-size: 1.7rem;
+  line-height: 1.3;
+}
+
+.topbar .sub {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.notice {
+  border: 2px solid var(--accent);
+  background: var(--surface);
+  border-radius: 14px;
+  padding: 0.85rem 1rem;
+}
+
+.notice strong {
+  display: block;
+  color: var(--accent-dark);
+  font-size: 1.05rem;
+  margin-bottom: 0.3rem;
+}
+
+.notice p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.call-bar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  background: var(--paper);
+  padding: 0.6rem 0;
+  border-bottom: 2px solid var(--line);
+}
+
+.call-hint {
+  color: var(--muted);
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.btn {
+  display: block;
+  min-height: 52px;
+  padding: 0.75rem 1rem;
+  border-radius: 14px;
+  border: 2px solid transparent;
+  font: inherit;
+  font-size: 1.05rem;
+  font-weight: bold;
+  text-align: center;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: var(--accent);
+  border-color: var(--accent-dark);
+  color: #ffffff;
+}
+
+.btn-emergency {
+  background: var(--accent);
+  border-color: var(--accent-dark);
+  color: #ffffff;
+  font-size: 1.3rem;
+  min-height: 64px;
+  box-shadow: 0 4px 14px rgba(0 0 0 / 12%);
+}
+
+.btn-emergency:active {
+  background: var(--accent-dark);
+}
+
+.btn-secondary {
+  background: var(--surface);
+  border-color: var(--line);
+  color: var(--ink);
+}
+
+.btn-quiet {
+  background: var(--soft-accent);
+  border-color: var(--line);
+  color: var(--ink);
+}
+
+.btn[disabled] {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  background: var(--surface);
+  border: 2px solid var(--line);
+  border-radius: 14px;
+  padding: 1rem;
+}
+
+.section h2 {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.section-sub {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.red-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.red-group h3 {
+  margin: 0;
+  font-size: 1.05rem;
+  color: var(--accent-dark);
+}
+
+.red-list {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.red-list li {
+  margin-bottom: 0.3rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.4rem;
+}
+
+.tag {
+  font-size: 0.78rem;
+  color: var(--muted);
+  border: 1px solid var(--line);
+  border-radius: 2rem;
+  padding: 0.05rem 0.45rem;
+  white-space: nowrap;
+}
+
+.entry-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.entry-btn {
+  min-height: 56px;
+  font-size: 1.15rem;
+}
+
+.page-title {
+  margin: 0.4rem 0 0;
+  font-size: 1.8rem;
+}
+
+.level-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  background: var(--surface);
+  border: 2px solid var(--line);
+  border-left: 8px solid var(--accent);
+  border-radius: 14px;
+  padding: 1rem;
+}
+
+.level-code {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--accent-dark);
+}
+
+.level-label {
+  font-size: 1.1rem;
+}
+
+.level-placeholder {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.footer {
+  border-top: 2px solid var(--line);
+  padding-top: 0.8rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.card-notice {
+  background: var(--surface);
+  border: 2px solid var(--line);
+  border-radius: 14px;
+  padding: 0.8rem 1rem;
+  font-weight: bold;
+  color: var(--accent-dark);
+}
+
+.card-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  margin-bottom: 0.9rem;
+}
+
+.card-field label {
+  font-weight: bold;
+}
+
+.card-field textarea,
+.card-field input {
+  min-height: 52px;
+  padding: 0.65rem 0.75rem;
+  border: 2px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  font-size: 1rem;
+}
+
+.card-field textarea {
+  min-height: 84px;
+  resize: vertical;
+}
+
+.card-hint {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.card-readout {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  border-bottom: 2px solid var(--line);
+  padding: 0.7rem 0;
+}
+
+.card-readout .label {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.card-readout .value {
+  font-size: 1.25rem;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.card-empty {
+  background: var(--surface);
+  border: 2px dashed var(--line);
+  border-radius: 14px;
+  padding: 1.5rem 1rem;
+  text-align: center;
+}
+
+.card-empty p {
+  margin: 0 0 0.8rem;
+  font-size: 1.15rem;
+}
+
+.confirm-panel {
+  border: 2px solid var(--accent);
+  background: var(--surface);
+  border-radius: 14px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.confirm-panel p {
+  margin: 0;
+  font-weight: bold;
+}
+
+.soon-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.soon-row .btn {
+  flex: 1 1 10rem;
+  width: auto;
+}
+
+.overlay-root:empty {
+  display: none;
+}
+
+.overlay-mask {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: rgba(0 0 0 / 45%);
+}
+
+.overlay-panel {
+  background: var(--surface);
+  border: 2px solid var(--accent);
+  border-radius: 14px;
+  padding: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  max-width: 24rem;
+  box-shadow: 0 4px 18px rgba(0 0 0 / 18%);
+}
+
+.overlay-text {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.is-framed .app,
+.is-framed .overlay-root {
+  display: none !important;
+}
+
+.frame-cover {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 1.1rem;
+  text-align: center;
+}
