@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "categories": [
+    {
+      "id": "chest-pain",
+      "file": "chest-pain.json"
+    },
+    {
+      "id": "dyspnea",
+      "file": "dyspnea.json"
+    },
+    {
+      "id": "headache-stroke",
+      "file": "headache-stroke.json"
+    },
+    {
+      "id": "allergic-reaction",
+      "file": "allergic-reaction.json"
+    }
+  ]
+}

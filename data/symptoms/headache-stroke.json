@@ -1,0 +1,957 @@
+{
+  "schema_version": 1,
+  "id": "headache-stroke",
+  "name": {
+    "zh": "头痛/中风迹象"
+  },
+  "intro": {
+    "zh": "这里整理头痛的典型特征、脑卒中相关的警示迹象，以及公开资料中提到的可能原因。本页仅为公开资料摘录，不用于自我诊断，也不能替代医疗评估。"
+  },
+  "symptoms": [
+    {
+      "id": "s01",
+      "label": {
+        "zh": "突发一侧面部、手臂或腿部麻木或无力"
+      },
+      "source_ids": [
+        "src32",
+        "src16"
+      ],
+      "children": []
+    },
+    {
+      "id": "s02",
+      "label": {
+        "zh": "突发言语不清、表达或理解困难"
+      },
+      "source_ids": [
+        "src33",
+        "src29"
+      ],
+      "children": []
+    },
+    {
+      "id": "s03",
+      "label": {
+        "zh": "突发单眼或双眼视力障碍"
+      },
+      "source_ids": [
+        "src34",
+        "src3"
+      ],
+      "children": []
+    },
+    {
+      "id": "s04",
+      "label": {
+        "zh": "突发行走困难、头晕或失衡"
+      },
+      "source_ids": [
+        "src35"
+      ],
+      "children": []
+    },
+    {
+      "id": "s05",
+      "label": {
+        "zh": "突发剧烈头痛，或无明显诱因的剧烈头痛"
+      },
+      "source_ids": [
+        "src36",
+        "src1"
+      ],
+      "children": []
+    },
+    {
+      "id": "s06",
+      "label": {
+        "zh": "搏动性头痛，多为一侧且活动后加重"
+      },
+      "source_ids": [
+        "src11"
+      ],
+      "children": []
+    },
+    {
+      "id": "s07",
+      "label": {
+        "zh": "头痛伴恶心或呕吐"
+      },
+      "source_ids": [
+        "src10"
+      ],
+      "children": []
+    },
+    {
+      "id": "s08",
+      "label": {
+        "zh": "畏光或畏声"
+      },
+      "source_ids": [
+        "src12"
+      ],
+      "children": []
+    },
+    {
+      "id": "s09",
+      "label": {
+        "zh": "视觉先兆：锯齿线或闪光"
+      },
+      "source_ids": [
+        "src13"
+      ],
+      "children": []
+    },
+    {
+      "id": "s10",
+      "label": {
+        "zh": "肢体麻木或针刺感先兆"
+      },
+      "source_ids": [
+        "src14"
+      ],
+      "children": []
+    },
+    {
+      "id": "s11",
+      "label": {
+        "zh": "头部双侧压迫感或紧箍感"
+      },
+      "source_ids": [
+        "src17",
+        "src18"
+      ],
+      "children": []
+    },
+    {
+      "id": "s12",
+      "label": {
+        "zh": "头皮或头部受压处触痛"
+      },
+      "source_ids": [
+        "src19"
+      ],
+      "children": []
+    },
+    {
+      "id": "s13",
+      "label": {
+        "zh": "头痛伴高热、颈项强直"
+      },
+      "source_ids": [
+        "src21",
+        "src5"
+      ],
+      "children": []
+    },
+    {
+      "id": "s14",
+      "label": {
+        "zh": "压之不褪色的皮疹"
+      },
+      "source_ids": [
+        "src22",
+        "src4"
+      ],
+      "children": []
+    }
+  ],
+  "red_flags": [
+    {
+      "id": "r01",
+      "label": {
+        "zh": "突发的雷击样剧烈头痛且持续不缓解"
+      },
+      "source_ids": [
+        "src28",
+        "src26",
+        "src15"
+      ],
+      "children": []
+    },
+    {
+      "id": "r02",
+      "label": {
+        "zh": "突发一侧面部歪斜"
+      },
+      "source_ids": [
+        "src37"
+      ],
+      "children": []
+    },
+    {
+      "id": "r03",
+      "label": {
+        "zh": "突发单侧手臂无力或下垂"
+      },
+      "source_ids": [
+        "src38"
+      ],
+      "children": []
+    },
+    {
+      "id": "r04",
+      "label": {
+        "zh": "言语含糊、说话困难或听不懂别人说话"
+      },
+      "source_ids": [
+        "src39",
+        "src6"
+      ],
+      "children": []
+    },
+    {
+      "id": "r05",
+      "label": {
+        "zh": "突发视力丧失"
+      },
+      "source_ids": [
+        "src3"
+      ],
+      "children": []
+    },
+    {
+      "id": "r06",
+      "label": {
+        "zh": "意识模糊、嗜睡或难以唤醒"
+      },
+      "source_ids": [
+        "src23",
+        "src2"
+      ],
+      "children": []
+    },
+    {
+      "id": "r07",
+      "label": {
+        "zh": "出现抽搐或癫痫发作"
+      },
+      "source_ids": [
+        "src7"
+      ],
+      "children": []
+    },
+    {
+      "id": "r08",
+      "label": {
+        "zh": "出现压之不褪色的皮疹"
+      },
+      "source_ids": [
+        "src22",
+        "src24"
+      ],
+      "children": []
+    },
+    {
+      "id": "r09",
+      "label": {
+        "zh": "高热伴颈部僵硬或强光刺激不适"
+      },
+      "source_ids": [
+        "src5",
+        "src31"
+      ],
+      "children": []
+    },
+    {
+      "id": "r10",
+      "label": {
+        "zh": "疑似脑卒中时立即呼叫急救"
+      },
+      "source_ids": [
+        "src41",
+        "src40"
+      ],
+      "children": []
+    }
+  ],
+  "causes": [
+    {
+      "id": "c01",
+      "name": {
+        "zh": "紧张型头痛"
+      },
+      "note": {
+        "zh": "常见的原发性头痛，多表现为双侧压迫感或紧箍样疼痛。"
+      },
+      "frequency": "common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s11",
+        "s12"
+      ],
+      "source_ids": [
+        "src30",
+        "src20"
+      ]
+    },
+    {
+      "id": "c02",
+      "name": {
+        "zh": "偏头痛"
+      },
+      "note": {
+        "zh": "可伴恶心、畏光畏声及视觉或感觉先兆的发作性头痛。"
+      },
+      "frequency": "common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s06",
+        "s07",
+        "s08",
+        "s09",
+        "s10"
+      ],
+      "source_ids": [
+        "src11",
+        "src8"
+      ]
+    },
+    {
+      "id": "c03",
+      "name": {
+        "zh": "蛛网膜下腔出血"
+      },
+      "note": {
+        "zh": "脑表面出血，属于需要紧急处理的卒中类型。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s05",
+        "s13"
+      ],
+      "source_ids": [
+        "src27",
+        "src26"
+      ]
+    },
+    {
+      "id": "c04",
+      "name": {
+        "zh": "缺血性脑卒中"
+      },
+      "note": {
+        "zh": "脑部供血动脉被血栓阻塞所致，是脑卒中的一种类型。"
+      },
+      "frequency": "less_common",
+      "ratio": {
+        "value": "80%",
+        "population": "在全部脑卒中中（原文：of strokes）",
+        "source_id": "src42",
+        "quote": "This is the most common type; about 80% of strokes are ischemic."
+      },
+      "supporting_symptoms": [
+        "s01",
+        "s02",
+        "s04"
+      ],
+      "source_ids": [
+        "src42"
+      ]
+    },
+    {
+      "id": "c05",
+      "name": {
+        "zh": "出血性脑卒中"
+      },
+      "note": {
+        "zh": "脑血管破裂出血进入脑内，属于卒中类型之一。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s05",
+        "s02"
+      ],
+      "source_ids": [
+        "src43"
+      ]
+    },
+    {
+      "id": "c06",
+      "name": {
+        "zh": "脑膜炎"
+      },
+      "note": {
+        "zh": "覆盖脑与脊髓的保护层发生感染，可能进展为危重情况。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s13",
+        "s14"
+      ],
+      "source_ids": [
+        "src25",
+        "src22"
+      ]
+    },
+    {
+      "id": "c07",
+      "name": {
+        "zh": "高血压相关风险"
+      },
+      "note": {
+        "zh": "高血压是公开资料列出的脑卒中主要危险因素。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s05"
+      ],
+      "source_ids": [
+        "src44"
+      ]
+    },
+    {
+      "id": "c08",
+      "name": {
+        "zh": "短暂性脑缺血发作（小中风）"
+      },
+      "note": {
+        "zh": "脑供血短时间受阻，症状可短暂存在，但提示后续卒中风险升高。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s01",
+        "s02"
+      ],
+      "source_ids": [
+        "src45"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "src1",
+      "title": "Headaches - NHS",
+      "org": "NHS",
+      "year": "2024",
+      "url": "https://www.nhs.uk/symptoms/headaches/",
+      "quote": "it started suddenly and is extremely painful",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src2",
+      "title": "Headaches - NHS",
+      "org": "NHS",
+      "year": "2024",
+      "url": "https://www.nhs.uk/symptoms/headaches/",
+      "quote": "are drowsy or confused",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src3",
+      "title": "Headaches - NHS",
+      "org": "NHS",
+      "year": "2024",
+      "url": "https://www.nhs.uk/symptoms/headaches/",
+      "quote": "has loss of vision",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src4",
+      "title": "Headaches - NHS",
+      "org": "NHS",
+      "year": "2024",
+      "url": "https://www.nhs.uk/symptoms/headaches/",
+      "quote": "has a rash that does not fade when a glass is rolled over it",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src5",
+      "title": "Headaches - NHS",
+      "org": "NHS",
+      "year": "2024",
+      "url": "https://www.nhs.uk/symptoms/headaches/",
+      "quote": "has a very high temperature, a stiff neck, or bright lights are bothering you",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src6",
+      "title": "Headaches - NHS",
+      "org": "NHS",
+      "year": "2024",
+      "url": "https://www.nhs.uk/symptoms/headaches/",
+      "quote": "are finding it difficult to speak, balance, walk or remember things",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src7",
+      "title": "Headaches - NHS",
+      "org": "NHS",
+      "year": "2024",
+      "url": "https://www.nhs.uk/symptoms/headaches/",
+      "quote": "has had a seizure (fit)",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src8",
+      "title": "Headaches - NHS",
+      "org": "NHS",
+      "year": "2024",
+      "url": "https://www.nhs.uk/symptoms/headaches/",
+      "quote": "Severe headaches can sometimes be caused by a migraine or cluster headache .",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src10",
+      "title": "Headaches - NHS",
+      "org": "NHS",
+      "year": "2024",
+      "url": "https://www.nhs.uk/symptoms/headaches/",
+      "quote": "you or a child has a headache and is being sick (vomiting)",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src11",
+      "title": "Migraine - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/migraine/",
+      "quote": "a throbbing headache – this can be severe, often on 1 side of the head and can be worse when you move around",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src12",
+      "title": "Migraine - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/migraine/",
+      "quote": "being very sensitive to light and sounds",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src13",
+      "title": "Migraine - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/migraine/",
+      "quote": "problems with your sight, such as seeing zigzag lines or flashing lights",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src14",
+      "title": "Migraine - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/migraine/",
+      "quote": "numbness or a tingling that feels like pins and needles",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src15",
+      "title": "Migraine - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/migraine/",
+      "quote": "have a headache that came on suddenly and is extremely painful",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src16",
+      "title": "Migraine - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/migraine/",
+      "quote": "cannot move or have weakness in the arms or legs on 1 side of your body, or 1 side of your face",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src17",
+      "title": "Tension headaches - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/tension-headaches/",
+      "quote": "feeling like something is pressing on your head or being tightened around it",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src18",
+      "title": "Tension headaches - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/tension-headaches/",
+      "quote": "pain on both sides of your head, face or neck",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src19",
+      "title": "Tension headaches - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/tension-headaches/",
+      "quote": "the affected area may feel tender and your head may hurt more when touched",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src20",
+      "title": "Tension headaches - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/tension-headaches/",
+      "quote": "Tension headaches are very common and many people get them.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src21",
+      "title": "Meningitis - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/meningitis/",
+      "quote": "a severe headache that is getting worse",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src22",
+      "title": "Meningitis - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/meningitis/",
+      "quote": "spots or a rash that does not fade when pressed with a glass (this may be harder to see on brown or black skin)",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src23",
+      "title": "Meningitis - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/meningitis/",
+      "quote": "being very sleepy or difficult to wake",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src24",
+      "title": "Meningitis - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/meningitis/",
+      "quote": "You need to get medical help immediately if you think you or your child might have meningitis.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src25",
+      "title": "Meningitis - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/meningitis/",
+      "quote": "Meningitis is an infection of the protective layers that cover the brain and spinal cord.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src26",
+      "title": "Subarachnoid haemorrhage - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/subarachnoid-haemorrhage/",
+      "quote": "an extremely painful headache that starts suddenly and does not go away (called a \"thunderclap headache\")",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src27",
+      "title": "Subarachnoid haemorrhage - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/subarachnoid-haemorrhage/",
+      "quote": "A subarachnoid haemorrhage (SAH) is a rare type of stroke that causes bleeding on the brain.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src28",
+      "title": "Subarachnoid haemorrhage - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/subarachnoid-haemorrhage/",
+      "quote": "gets a sudden headache that is extremely painful and does not go away",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src29",
+      "title": "Subarachnoid haemorrhage - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/subarachnoid-haemorrhage/",
+      "quote": "has speech problems, such as slurring words, sounding confused, or finding it difficult to speak or find the right words",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src30",
+      "title": "Headache | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/headache.html",
+      "quote": "The most common type of headache is a tension headache.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src31",
+      "title": "Headache | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/headache.html",
+      "quote": "Get medical help right away if you have a headache after a blow to your head, or if you have a headache along with a stiff neck, fever, confusion, loss of consciousness, or pain in the eye or ear.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src32",
+      "title": "Stroke | CVA | Cerebrovascular Accident | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/stroke.html",
+      "quote": "Sudden numbness or weakness of the face, arm, or leg (especially on one side of the body)",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src33",
+      "title": "Stroke | CVA | Cerebrovascular Accident | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/stroke.html",
+      "quote": "Sudden confusion, trouble speaking, or understanding speech",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src34",
+      "title": "Stroke | CVA | Cerebrovascular Accident | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/stroke.html",
+      "quote": "Sudden trouble seeing in one or both eyes",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src35",
+      "title": "Stroke | CVA | Cerebrovascular Accident | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/stroke.html",
+      "quote": "Sudden difficulty walking, dizziness, loss of balance or coordination",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src36",
+      "title": "Stroke | CVA | Cerebrovascular Accident | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/stroke.html",
+      "quote": "Sudden severe headache with no known cause",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src37",
+      "title": "Stroke | CVA | Cerebrovascular Accident | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/stroke.html",
+      "quote": "F ace drooping on one side when smiling.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src38",
+      "title": "Stroke | CVA | Cerebrovascular Accident | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/stroke.html",
+      "quote": "A rm weakness occurs when the arms are raised, and one arm drifts downward.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src39",
+      "title": "Stroke | CVA | Cerebrovascular Accident | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/stroke.html",
+      "quote": "S peech is slurred or strange.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src40",
+      "title": "Stroke | CVA | Cerebrovascular Accident | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/stroke.html",
+      "quote": "T ime to call 911.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src41",
+      "title": "Stroke | CVA | Cerebrovascular Accident | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/stroke.html",
+      "quote": "If you think that you or someone else is having a stroke, call 911 right away.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src42",
+      "title": "Stroke | CVA | Cerebrovascular Accident | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/stroke.html",
+      "quote": "This is the most common type; about 80% of strokes are ischemic.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src43",
+      "title": "Stroke | CVA | Cerebrovascular Accident | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/stroke.html",
+      "quote": "Hemorrhagic stroke is caused by a blood vessel that breaks and bleeds into the brain.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src44",
+      "title": "Stroke | CVA | Cerebrovascular Accident | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/stroke.html",
+      "quote": "This is the primary risk factor for a stroke.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src45",
+      "title": "Stroke | CVA | Cerebrovascular Accident | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/stroke.html",
+      "quote": "TIAs happen when the blood supply to the brain is blocked for a short time.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    }
+  ],
+  "children_reserved": true
+}

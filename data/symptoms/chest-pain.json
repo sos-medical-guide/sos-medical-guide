@@ -1,0 +1,838 @@
+{
+  "schema_version": 1,
+  "id": "chest-pain",
+  "name": {
+    "zh": "胸痛"
+  },
+  "intro": {
+    "zh": "这里整理成人胸痛的常见特征、需要立即求助的情形以及公开资料中提到的可能原因。本页仅为公开资料摘录，不用于自我诊断，也不能替代医疗评估。"
+  },
+  "symptoms": [
+    {
+      "id": "s01",
+      "label": {
+        "zh": "胸部压榨感、紧缩感或重压感"
+      },
+      "source_ids": [
+        "src1",
+        "src9"
+      ],
+      "children": []
+    },
+    {
+      "id": "s02",
+      "label": {
+        "zh": "疼痛放射到手臂、颈部、下颌、胃部或背部"
+      },
+      "source_ids": [
+        "src2",
+        "src9",
+        "src15"
+      ],
+      "children": []
+    },
+    {
+      "id": "s03",
+      "label": {
+        "zh": "伴大汗、恶心或气短"
+      },
+      "source_ids": [
+        "src3",
+        "src26"
+      ],
+      "children": []
+    },
+    {
+      "id": "s04",
+      "label": {
+        "zh": "进食后烧心、胸骨后灼热"
+      },
+      "source_ids": [
+        "src27",
+        "src4"
+      ],
+      "children": []
+    },
+    {
+      "id": "s05",
+      "label": {
+        "zh": "反酸、打嗝、餐后饱胀"
+      },
+      "source_ids": [
+        "src4",
+        "src27"
+      ],
+      "children": []
+    },
+    {
+      "id": "s06",
+      "label": {
+        "zh": "深吸气或咳嗽时胸痛加重"
+      },
+      "source_ids": [
+        "src19",
+        "src29"
+      ],
+      "children": []
+    },
+    {
+      "id": "s07",
+      "label": {
+        "zh": "胸壁按压痛，或外伤、运动后诱发"
+      },
+      "source_ids": [
+        "src5"
+      ],
+      "children": []
+    },
+    {
+      "id": "s08",
+      "label": {
+        "zh": "活动、情绪紧张或受冷后诱发"
+      },
+      "source_ids": [
+        "src16"
+      ],
+      "children": []
+    },
+    {
+      "id": "s09",
+      "label": {
+        "zh": "咳嗽伴黄绿色痰或发热"
+      },
+      "source_ids": [
+        "src7"
+      ],
+      "children": []
+    },
+    {
+      "id": "s10",
+      "label": {
+        "zh": "心跳异常快或不规则"
+      },
+      "source_ids": [
+        "src21",
+        "src33"
+      ],
+      "children": []
+    },
+    {
+      "id": "s11",
+      "label": {
+        "zh": "突发剧烈针刺样胸痛，深吸气或平卧更重"
+      },
+      "source_ids": [
+        "src8"
+      ],
+      "children": []
+    },
+    {
+      "id": "s12",
+      "label": {
+        "zh": "皮肤苍白、发青或发灰"
+      },
+      "source_ids": [
+        "src12"
+      ],
+      "children": []
+    },
+    {
+      "id": "s13",
+      "label": {
+        "zh": "胸骨后不适，可反复出现或缓解后复发"
+      },
+      "source_ids": [
+        "src25"
+      ],
+      "children": []
+    }
+  ],
+  "red_flags": [
+    {
+      "id": "r01",
+      "label": {
+        "zh": "胸痛持续不缓解，或呈压榨样疼痛"
+      },
+      "source_ids": [
+        "src22"
+      ],
+      "children": []
+    },
+    {
+      "id": "r02",
+      "label": {
+        "zh": "胸痛伴紧缩感或挤压感"
+      },
+      "source_ids": [
+        "src10"
+      ],
+      "children": []
+    },
+    {
+      "id": "r03",
+      "label": {
+        "zh": "胸痛放射至手臂、颈部或下颌"
+      },
+      "source_ids": [
+        "src11"
+      ],
+      "children": []
+    },
+    {
+      "id": "r04",
+      "label": {
+        "zh": "呼吸困难、喘息或无法说完整句话"
+      },
+      "source_ids": [
+        "src31"
+      ],
+      "children": []
+    },
+    {
+      "id": "r05",
+      "label": {
+        "zh": "口唇或皮肤苍白、发青或发灰"
+      },
+      "source_ids": [
+        "src12"
+      ],
+      "children": []
+    },
+    {
+      "id": "r06",
+      "label": {
+        "zh": "晕厥、呼之不应或意识异常"
+      },
+      "source_ids": [
+        "src13"
+      ],
+      "children": []
+    },
+    {
+      "id": "r07",
+      "label": {
+        "zh": "突发胸痛持续 15 分钟或以上"
+      },
+      "source_ids": [
+        "src30"
+      ],
+      "children": []
+    },
+    {
+      "id": "r08",
+      "label": {
+        "zh": "咳血"
+      },
+      "source_ids": [
+        "src34"
+      ],
+      "children": []
+    },
+    {
+      "id": "r09",
+      "label": {
+        "zh": "心跳非常快"
+      },
+      "source_ids": [
+        "src21"
+      ],
+      "children": []
+    },
+    {
+      "id": "r10",
+      "label": {
+        "zh": "出现疑似心脏病发作症状时立即呼叫急救"
+      },
+      "source_ids": [
+        "src24"
+      ],
+      "children": []
+    }
+  ],
+  "causes": [
+    {
+      "id": "c01",
+      "name": {
+        "zh": "心绞痛"
+      },
+      "note": {
+        "zh": "心脏供血不足时出现的一过性胸痛或胸闷，常在活动、情绪或寒冷时诱发。"
+      },
+      "frequency": "common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s01",
+        "s08",
+        "s13"
+      ],
+      "source_ids": [
+        "src17",
+        "src15"
+      ]
+    },
+    {
+      "id": "c02",
+      "name": {
+        "zh": "心肌梗死（心脏病发作）"
+      },
+      "note": {
+        "zh": "血流受阻导致心肌缺血，属于需要紧急处理的危重情况。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s01",
+        "s02",
+        "s03",
+        "s12"
+      ],
+      "source_ids": [
+        "src14",
+        "src9"
+      ]
+    },
+    {
+      "id": "c03",
+      "name": {
+        "zh": "胃食管反流／消化不良"
+      },
+      "note": {
+        "zh": "胃酸刺激食管或咽喉，可在进食后出现烧心、反酸与饱胀。"
+      },
+      "frequency": "common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s04",
+        "s05"
+      ],
+      "source_ids": [
+        "src28",
+        "src27"
+      ]
+    },
+    {
+      "id": "c04",
+      "name": {
+        "zh": "胸壁肌肉骨骼拉伤"
+      },
+      "note": {
+        "zh": "胸部外伤或运动后出现的局部疼痛，常随呼吸或姿势变化。"
+      },
+      "frequency": "common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s06",
+        "s07"
+      ],
+      "source_ids": [
+        "src5"
+      ]
+    },
+    {
+      "id": "c05",
+      "name": {
+        "zh": "焦虑或惊恐发作"
+      },
+      "note": {
+        "zh": "紧张或压力相关的胸痛，可伴心跳加快、出汗与头晕。"
+      },
+      "frequency": "common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s03",
+        "s08",
+        "s10"
+      ],
+      "source_ids": [
+        "src6",
+        "src33"
+      ]
+    },
+    {
+      "id": "c06",
+      "name": {
+        "zh": "肺栓塞"
+      },
+      "note": {
+        "zh": "肺部血管被血栓阻塞，可突发呼吸困难并伴胸痛。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s06",
+        "s10",
+        "s03"
+      ],
+      "source_ids": [
+        "src20",
+        "src18"
+      ]
+    },
+    {
+      "id": "c07",
+      "name": {
+        "zh": "肺炎或胸膜炎"
+      },
+      "note": {
+        "zh": "肺部或胸膜感染引起的胸痛，常与咳嗽、发热同时出现。"
+      },
+      "frequency": "common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s06",
+        "s09"
+      ],
+      "source_ids": [
+        "src32",
+        "src29",
+        "src7"
+      ]
+    },
+    {
+      "id": "c08",
+      "name": {
+        "zh": "心包炎"
+      },
+      "note": {
+        "zh": "心脏外膜发炎，胸痛常在深吸气或平卧时加重。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s11",
+        "s06"
+      ],
+      "source_ids": [
+        "src8"
+      ]
+    },
+    {
+      "id": "c09",
+      "name": {
+        "zh": "肋软骨炎"
+      },
+      "note": {
+        "zh": "胸壁关节发炎，可在局部形成可察觉的胸痛。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s07"
+      ],
+      "source_ids": [
+        "src23"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "src1",
+      "title": "Chest pain - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/symptoms/chest-pain/",
+      "quote": "the pain can feel like squeezing or pressure inside your chest, burning or indigestion",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src2",
+      "title": "Chest pain - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/symptoms/chest-pain/",
+      "quote": "you get pain that spreads to your left or right arm, or your neck, jaw, stomach or back",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src3",
+      "title": "Chest pain - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/symptoms/chest-pain/",
+      "quote": "you have chest pain and you feel sweaty, sick, light headed or short of breath",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src4",
+      "title": "Chest pain - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/symptoms/chest-pain/",
+      "quote": "Starts after eating, bringing up food or bitter tasting fluids, feeling full and bloated",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src5",
+      "title": "Chest pain - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/symptoms/chest-pain/",
+      "quote": "Starts after chest injury or chest exercise, may get worse when you breathe in, feels better when resting the muscle",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src6",
+      "title": "Chest pain - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/symptoms/chest-pain/",
+      "quote": "An often sharp, continuous pain triggered by worries or a stressful situation, heartbeat gets faster, sweating, dizziness",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src7",
+      "title": "Chest pain - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/symptoms/chest-pain/",
+      "quote": "Gets worse when you breathe in, coughing up yellow or green mucus, high temperature",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src8",
+      "title": "Chest pain - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/symptoms/chest-pain/",
+      "quote": "pericarditis – which usually causes a sudden, sharp, stabbing pain that gets worse when you breathe deeply or lie down",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src9",
+      "title": "Heart attack - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/heart-attack/",
+      "quote": "chest pain which may feel like crushing or squeezing on your chest – the pain may also spread to your arm, neck and jaw",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src10",
+      "title": "Heart attack - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/heart-attack/",
+      "quote": "you have chest pain that feels tight or like squeezing on your chest",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src11",
+      "title": "Heart attack - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/heart-attack/",
+      "quote": "you have chest pain that's spreading to your arms, neck or jaw",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src12",
+      "title": "Heart attack - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/heart-attack/",
+      "quote": "your lips or skin are pale, blue or grey – on brown or black skin this may be easier to see on the palms of the hands",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src13",
+      "title": "Heart attack - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/heart-attack/",
+      "quote": "someone has passed out and is not responding normally",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src14",
+      "title": "Heart attack - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/heart-attack/",
+      "quote": "Heart attacks are usually caused by a blood clot stopping enough blood getting to your heart.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src15",
+      "title": "Angina - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/angina/",
+      "quote": "The main symptom of angina is sudden pain in your chest, neck, shoulders, jaw or arms.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src16",
+      "title": "Angina - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/angina/",
+      "quote": "They are often brought on by exercise, stress, emotion or cold temperatures – although sometimes there's no obvious trigger.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src17",
+      "title": "Angina - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/angina/",
+      "quote": "Angina happens when the heart does not get enough blood.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src18",
+      "title": "Pulmonary embolism - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/pulmonary-embolism/",
+      "quote": "difficulty breathing that comes on suddenly",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src19",
+      "title": "Pulmonary embolism - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/pulmonary-embolism/",
+      "quote": "chest pain that's worse when you breathe in",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src20",
+      "title": "Pulmonary embolism - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/pulmonary-embolism/",
+      "quote": "A pulmonary embolism happens when a blood vessel in your lungs becomes blocked.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src21",
+      "title": "Pulmonary embolism - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/pulmonary-embolism/",
+      "quote": "your heart is beating very fast",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src22",
+      "title": "Chest Pain | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/chestpain.html",
+      "quote": "Get immediate medical care if you have chest pain that does not go away, crushing pain or pressure in the chest, or chest pain along with nausea, sweating, dizziness or shortness of breath.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src23",
+      "title": "Chest Pain | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/chestpain.html",
+      "quote": "Costochondritis - an inflammation of joints in your chest",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src24",
+      "title": "Warning Signs of a Heart Attack | American Heart Association",
+      "org": "American Heart Association",
+      "year": "2024",
+      "url": "https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack",
+      "quote": "Call 911 if you have any symptoms of heart attack.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src25",
+      "title": "Warning Signs of a Heart Attack | American Heart Association",
+      "org": "American Heart Association",
+      "year": "2024",
+      "url": "https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack",
+      "quote": "Most people having a heart attack feel discomfort in the center of the chest.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src26",
+      "title": "Warning Signs of a Heart Attack | American Heart Association",
+      "org": "American Heart Association",
+      "year": "2024",
+      "url": "https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack",
+      "quote": "Breaking out in a cold sweat",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src27",
+      "title": "Indigestion - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/conditions/indigestion/",
+      "quote": "heartburn – a painful burning feeling in the chest, often after eating",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src28",
+      "title": "Indigestion - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/conditions/indigestion/",
+      "quote": "Indigestion is often caused by acid from your stomach irritating your stomach lining or throat.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src29",
+      "title": "Pleurisy - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/pleurisy/",
+      "quote": "The main symptom of pleurisy is sharp chest pain when you breathe in.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src30",
+      "title": "Pleurisy - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/pleurisy/",
+      "quote": "you have sudden chest pain that lasts for 15 minutes or more",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src31",
+      "title": "Pneumonia - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/pneumonia/",
+      "quote": "you're struggling to breathe – you're choking, gasping and unable to speak",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src32",
+      "title": "Pneumonia - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/pneumonia/",
+      "quote": "Pneumonia is usually caused by a bacterial or viral infection.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src33",
+      "title": "Generalised anxiety disorder (GAD) - NHS",
+      "org": "NHS",
+      "year": "2024",
+      "url": "https://www.nhs.uk/mental-health/conditions/generalised-anxiety-disorder-gad/",
+      "quote": "a more noticeable or unusual heartbeat (palpitations)",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src34",
+      "title": "Pulmonary embolism - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/pulmonary-embolism/",
+      "quote": "you're coughing up blood",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    }
+  ],
+  "children_reserved": true
+}

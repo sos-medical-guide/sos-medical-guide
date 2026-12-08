@@ -163,5 +163,24 @@
   "card.join.comma": "，",
   "card.join.enum": "、",
 
-  "frame.cover": "此页面不允许被嵌入显示。"
+  "frame.cover": "此页面不允许被嵌入显示。",
+
+  "symptom.empty": "资料整理中",
+  "symptom.zh_only": "症状资料暂仅提供中文",
+  "tag.machine": "机器翻译·待复核",
+  "common.back_check": "返回勾选页",
+  "symptom.check.symptoms_title": "你有哪些情况",
+  "symptom.check.flags_title": "需要立即求助的情形",
+  "symptom.check.result_button": "查看公开资料中提到的可能原因",
+  "symptom.banner.text": "出现这类情况请立即拨打急救电话",
+  "symptom.banner.need_location": "请先选择所在地",
+  "symptom.result.causes_title": "公开资料提到的可能原因",
+  "symptom.result.related": "与你勾选的情况相关",
+  "symptom.result.sources_title": "来源",
+  "symptom.freq.common": "较常见",
+  "symptom.freq.less_common": "较少见",
+  "symptom.ratio.population": "范围：{population}",
+  "symptom.ratio.quote": "来源原文：{quote}",
+  "symptom.result.source_ref": "来源 {id}",
+  "source.quote": "原文：{quote}"
 }

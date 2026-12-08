@@ -716,3 +716,249 @@ a.btn {
   color: #000000;
   font-size: 20px;
 }
+
+/* ===== 症状两级菜单 ===== */
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  min-width: 0;
+}
+
+.symptom-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.symptom-card {
+  min-height: 64px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.15rem;
+  font-size: 1.25rem;
+}
+
+.symptom-card-name {
+  font-weight: bold;
+}
+
+.red-flag-banner {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin: -1rem -1rem 0;
+  padding: 0.8rem 1rem;
+  border-radius: 0 0 14px 14px;
+  background: #a3120a;
+  color: #ffffff;
+  box-shadow: 0 4px 14px rgba(0 0 0 / 18%);
+}
+
+.red-flag-banner-text {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+.red-flag-banner-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+}
+
+.red-flag-banner-hint {
+  font-size: 0.95rem;
+}
+
+.red-flag-banner .btn-emergency {
+  width: 100%;
+  background: #ffffff;
+  border-color: #ffffff;
+  color: #a3120a;
+}
+
+.red-flag-banner .btn[disabled] {
+  background: #e9d5d2;
+  color: #5a201b;
+}
+
+.symptom-page {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.nav-back {
+  width: 100%;
+}
+
+.symptom-head {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.symptom-intro,
+.symptom-disclaimer,
+.symptom-lang-note {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+.symptom-lang-note {
+  color: #6a4b00;
+  font-weight: bold;
+}
+
+.symptom-disclaimer {
+  color: var(--accent-dark);
+}
+
+.symptom-check-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.symptom-check-item {
+  min-height: 52px;
+  font-size: 1.1rem;
+}
+
+.flags-section {
+  border-color: var(--accent);
+}
+
+.flags-section h2 {
+  color: var(--accent-dark);
+}
+
+.flags-section .symptom-check-item {
+  background: #fff5f3;
+  border: 1px solid #e6b5af;
+}
+
+.flags-section .symptom-check-item input[type="checkbox"] {
+  accent-color: #a3120a;
+}
+
+.tag-machine,
+.tag-related,
+.tag-freq {
+  color: #6a4b00;
+  border-color: #c8a94f;
+}
+
+.tag-related {
+  color: #7a1d12;
+  border-color: #d28c82;
+}
+
+.cause-block {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding: 0.8rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.cause-block:first-of-type {
+  border-top: 0;
+}
+
+.cause-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.cause-name {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.cause-note {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.ratio-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.4rem;
+}
+
+.ratio-value {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.ratio-detail,
+.quote {
+  font-size: 0.88rem;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+.cause-refs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.source-ref {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  padding: 0.1rem 0.5rem;
+  color: #1f4f8f;
+  text-decoration: underline;
+}
+
+.source-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+
+.source-id {
+  font-weight: bold;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.source-title {
+  font-weight: bold;
+}
+
+.source-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.source-url {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  color: #1f4f8f;
+  font-size: 0.9rem;
+  overflow-wrap: anywhere;
+}

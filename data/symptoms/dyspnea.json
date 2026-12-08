@@ -1,0 +1,825 @@
+{
+  "schema_version": 1,
+  "id": "dyspnea",
+  "name": {
+    "zh": "呼吸困难"
+  },
+  "intro": {
+    "zh": "本类指成人自觉气短、呼吸费力或空气不够用，可伴喘息、咳嗽、胸闷等表现，活动后或平卧时可能加重。以下仅为公开资料中描述的伴随表现、危险信号和可能原因的摘录，不作诊断。"
+  },
+  "symptoms": [
+    {
+      "id": "s01",
+      "label": {
+        "zh": "日常活动或平躺时气短加重"
+      },
+      "source_ids": [
+        "src08"
+      ],
+      "children": []
+    },
+    {
+      "id": "s02",
+      "label": {
+        "zh": "喘息"
+      },
+      "source_ids": [
+        "src15"
+      ],
+      "children": []
+    },
+    {
+      "id": "s03",
+      "label": {
+        "zh": "咳嗽"
+      },
+      "source_ids": [
+        "src16"
+      ],
+      "children": []
+    },
+    {
+      "id": "s04",
+      "label": {
+        "zh": "胸部发紧或沉重"
+      },
+      "source_ids": [
+        "src04"
+      ],
+      "children": []
+    },
+    {
+      "id": "s05",
+      "label": {
+        "zh": "夜间或清晨症状加重"
+      },
+      "source_ids": [
+        "src17"
+      ],
+      "children": []
+    },
+    {
+      "id": "s06",
+      "label": {
+        "zh": "咳出粉红色泡沫痰"
+      },
+      "source_ids": [
+        "src22"
+      ],
+      "children": []
+    },
+    {
+      "id": "s07",
+      "label": {
+        "zh": "吸气时胸痛加重"
+      },
+      "source_ids": [
+        "src28"
+      ],
+      "children": []
+    },
+    {
+      "id": "s08",
+      "label": {
+        "zh": "一侧腿部疼痛或肿胀"
+      },
+      "source_ids": [
+        "src10"
+      ],
+      "children": []
+    },
+    {
+      "id": "s09",
+      "label": {
+        "zh": "心悸或心跳异常"
+      },
+      "source_ids": [
+        "src11"
+      ],
+      "children": []
+    },
+    {
+      "id": "s10",
+      "label": {
+        "zh": "头晕或头重脚轻"
+      },
+      "source_ids": [
+        "src24"
+      ],
+      "children": []
+    },
+    {
+      "id": "s11",
+      "label": {
+        "zh": "脚踝、腿部或腹部肿胀"
+      },
+      "source_ids": [
+        "src23"
+      ],
+      "children": []
+    },
+    {
+      "id": "s12",
+      "label": {
+        "zh": "疲倦、精力不足"
+      },
+      "source_ids": [
+        "src32"
+      ],
+      "children": []
+    },
+    {
+      "id": "s13",
+      "label": {
+        "zh": "皮肤比平时苍白"
+      },
+      "source_ids": [
+        "src33"
+      ],
+      "children": []
+    },
+    {
+      "id": "s14",
+      "label": {
+        "zh": "咳血"
+      },
+      "source_ids": [
+        "src09"
+      ],
+      "children": []
+    }
+  ],
+  "red_flags": [
+    {
+      "id": "r01",
+      "label": {
+        "zh": "严重呼吸困难，喘息、窒息或说不出话"
+      },
+      "source_ids": [
+        "src03",
+        "src35"
+      ],
+      "children": []
+    },
+    {
+      "id": "r02",
+      "label": {
+        "zh": "胸部发紧或沉重"
+      },
+      "source_ids": [
+        "src04"
+      ],
+      "children": []
+    },
+    {
+      "id": "r03",
+      "label": {
+        "zh": "疼痛放射到手臂、背部、颈部或下颌"
+      },
+      "source_ids": [
+        "src05"
+      ],
+      "children": []
+    },
+    {
+      "id": "r04",
+      "label": {
+        "zh": "嘴唇或皮肤变得苍白、发蓝或发灰"
+      },
+      "source_ids": [
+        "src06"
+      ],
+      "children": []
+    },
+    {
+      "id": "r05",
+      "label": {
+        "zh": "突然意识模糊"
+      },
+      "source_ids": [
+        "src07"
+      ],
+      "children": []
+    },
+    {
+      "id": "r06",
+      "label": {
+        "zh": "突然出现的呼吸困难"
+      },
+      "source_ids": [
+        "src27"
+      ],
+      "children": []
+    },
+    {
+      "id": "r07",
+      "label": {
+        "zh": "胸部或上背部疼痛"
+      },
+      "source_ids": [
+        "src29"
+      ],
+      "children": []
+    },
+    {
+      "id": "r08",
+      "label": {
+        "zh": "心跳非常快"
+      },
+      "source_ids": [
+        "src30"
+      ],
+      "children": []
+    },
+    {
+      "id": "r09",
+      "label": {
+        "zh": "有人昏倒且反应异常"
+      },
+      "source_ids": [
+        "src25"
+      ],
+      "children": []
+    },
+    {
+      "id": "r10",
+      "label": {
+        "zh": "咳血"
+      },
+      "source_ids": [
+        "src19"
+      ],
+      "children": []
+    }
+  ],
+  "causes": [
+    {
+      "id": "c01",
+      "name": {
+        "zh": "哮喘"
+      },
+      "note": {
+        "zh": "公开资料把哮喘列为气短的常见原因之一，常伴喘息、咳嗽或胸闷。"
+      },
+      "frequency": "common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s02",
+        "s03",
+        "s04",
+        "s05"
+      ],
+      "source_ids": [
+        "src01",
+        "src14"
+      ]
+    },
+    {
+      "id": "c02",
+      "name": {
+        "zh": "胸部感染 / 肺炎"
+      },
+      "note": {
+        "zh": "胸部感染被列为气短的常见原因；肺炎可表现为咳嗽、气短和胸痛。"
+      },
+      "frequency": "common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s03",
+        "s01",
+        "s14"
+      ],
+      "source_ids": [
+        "src01",
+        "src18"
+      ]
+    },
+    {
+      "id": "c03",
+      "name": {
+        "zh": "慢性阻塞性肺疾病（慢阻肺）"
+      },
+      "note": {
+        "zh": "被列为可能更严重的原因之一；资料称其会引起咳嗽和气短。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s03",
+        "s02",
+        "s01"
+      ],
+      "source_ids": [
+        "src02"
+      ]
+    },
+    {
+      "id": "c04",
+      "name": {
+        "zh": "心力衰竭"
+      },
+      "note": {
+        "zh": "被列为可能更严重的原因之一；可伴活动或平卧时气短、脚踝肿胀等。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s01",
+        "s06",
+        "s11",
+        "s10"
+      ],
+      "source_ids": [
+        "src02",
+        "src21"
+      ]
+    },
+    {
+      "id": "c05",
+      "name": {
+        "zh": "肺栓塞"
+      },
+      "note": {
+        "zh": "资料称肺部血管被堵塞时可发生，若不及时治疗可能危及生命。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s07",
+        "s08",
+        "s14"
+      ],
+      "source_ids": [
+        "src26"
+      ]
+    },
+    {
+      "id": "c06",
+      "name": {
+        "zh": "缺铁性贫血"
+      },
+      "note": {
+        "zh": "资料列出的症状包括疲倦、气短和心悸，原因常与缺铁有关。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s12",
+        "s13",
+        "s09"
+      ],
+      "source_ids": [
+        "src31"
+      ]
+    },
+    {
+      "id": "c07",
+      "name": {
+        "zh": "惊恐发作 / 焦虑"
+      },
+      "note": {
+        "zh": "惊恐发作被列为气短的常见原因之一；焦虑相关资料提到心悸与头晕。"
+      },
+      "frequency": "common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s09",
+        "s10"
+      ],
+      "source_ids": [
+        "src12",
+        "src34"
+      ]
+    },
+    {
+      "id": "c08",
+      "name": {
+        "zh": "肺癌"
+      },
+      "note": {
+        "zh": "被列为气短可能提示的更严重疾病之一。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s03",
+        "s01"
+      ],
+      "source_ids": [
+        "src02",
+        "src13"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "src01",
+      "title": "Shortness of breath - NHS",
+      "org": "NHS",
+      "year": "2024",
+      "url": "https://www.nhs.uk/conditions/shortness-of-breath/",
+      "quote": "Common causes include:",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src02",
+      "title": "Shortness of breath - NHS",
+      "org": "NHS",
+      "year": "2024",
+      "url": "https://www.nhs.uk/conditions/shortness-of-breath/",
+      "quote": "But sometimes shortness of breath could be a sign of something more serious, such as:",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src03",
+      "title": "Shortness of breath - NHS",
+      "org": "NHS",
+      "year": "2024",
+      "url": "https://www.nhs.uk/conditions/shortness-of-breath/",
+      "quote": "you have severe difficulty breathing – you're gasping, choking or not able to get words out",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src04",
+      "title": "Shortness of breath - NHS",
+      "org": "NHS",
+      "year": "2024",
+      "url": "https://www.nhs.uk/conditions/shortness-of-breath/",
+      "quote": "your chest feels tight or heavy",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src05",
+      "title": "Shortness of breath - NHS",
+      "org": "NHS",
+      "year": "2024",
+      "url": "https://www.nhs.uk/conditions/shortness-of-breath/",
+      "quote": "you have pain that spreads to your arms, back, neck and jaw",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src06",
+      "title": "Shortness of breath - NHS",
+      "org": "NHS",
+      "year": "2024",
+      "url": "https://www.nhs.uk/conditions/shortness-of-breath/",
+      "quote": "your lips or skin are turning very pale, blue or grey – on brown or black skin, this may be easier to see on the palms of the hands",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src07",
+      "title": "Shortness of breath - NHS",
+      "org": "NHS",
+      "year": "2024",
+      "url": "https://www.nhs.uk/conditions/shortness-of-breath/",
+      "quote": "you feel suddenly confused",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src08",
+      "title": "Shortness of breath - NHS",
+      "org": "NHS",
+      "year": "2024",
+      "url": "https://www.nhs.uk/conditions/shortness-of-breath/",
+      "quote": "your shortness of breath gets worse when you've been doing your normal activities, or when you lie down",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src09",
+      "title": "Shortness of breath - NHS",
+      "org": "NHS",
+      "year": "2024",
+      "url": "https://www.nhs.uk/conditions/shortness-of-breath/",
+      "quote": "you're coughing up blood",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src10",
+      "title": "Shortness of breath - NHS",
+      "org": "NHS",
+      "year": "2024",
+      "url": "https://www.nhs.uk/conditions/shortness-of-breath/",
+      "quote": "you have pain or swelling in 1 of your legs",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src11",
+      "title": "Shortness of breath - NHS",
+      "org": "NHS",
+      "year": "2024",
+      "url": "https://www.nhs.uk/conditions/shortness-of-breath/",
+      "quote": "you have heart palpitations – this may feel like your heart is racing, going too slowly or skipping a beat or like a fluttering feeling in your chest",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src12",
+      "title": "Shortness of breath - NHS",
+      "org": "NHS",
+      "year": "2024",
+      "url": "https://www.nhs.uk/conditions/shortness-of-breath/",
+      "quote": "a panic attack",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src13",
+      "title": "Shortness of breath - NHS",
+      "org": "NHS",
+      "year": "2024",
+      "url": "https://www.nhs.uk/conditions/shortness-of-breath/",
+      "quote": "lung cancer",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src14",
+      "title": "Asthma - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/asthma/",
+      "quote": "The main symptoms of asthma are problems with breathing, such as:",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src15",
+      "title": "Asthma - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/asthma/",
+      "quote": "wheezing",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src16",
+      "title": "Asthma - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/asthma/",
+      "quote": "coughing",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src17",
+      "title": "Asthma - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/asthma/",
+      "quote": "They may be worse at night and early in the morning.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src18",
+      "title": "Pneumonia - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/pneumonia/",
+      "quote": "Pneumonia is inflammation of the lungs, usually caused by an infection.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src19",
+      "title": "Pneumonia - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/pneumonia/",
+      "quote": "you're coughing up blood",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src21",
+      "title": "Heart failure - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/heart-failure/",
+      "quote": "Heart failure is when your heart cannot pump blood properly.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src22",
+      "title": "Heart failure - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/heart-failure/",
+      "quote": "coughing up frothy pink phlegm",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src23",
+      "title": "Heart failure - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/heart-failure/",
+      "quote": "swelling in your feet, ankles, legs or tummy, or feeling bloated",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src24",
+      "title": "Heart failure - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/heart-failure/",
+      "quote": "feeling light-headed or dizzy",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src25",
+      "title": "Heart failure - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/heart-failure/",
+      "quote": "someone has passed out and is not responding normally",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src26",
+      "title": "Pulmonary embolism - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/pulmonary-embolism/",
+      "quote": "A pulmonary embolism happens when a blood vessel in your lungs becomes blocked.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src27",
+      "title": "Pulmonary embolism - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/pulmonary-embolism/",
+      "quote": "difficulty breathing that comes on suddenly",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src28",
+      "title": "Pulmonary embolism - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/pulmonary-embolism/",
+      "quote": "chest pain that's worse when you breathe in",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src29",
+      "title": "Pulmonary embolism - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/pulmonary-embolism/",
+      "quote": "you feel pain in your chest or upper back",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src30",
+      "title": "Pulmonary embolism - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/pulmonary-embolism/",
+      "quote": "your heart is beating very fast",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src31",
+      "title": "Iron deficiency anaemia - NHS",
+      "org": "NHS",
+      "year": "2024",
+      "url": "https://www.nhs.uk/conditions/iron-deficiency-anaemia/",
+      "quote": "Iron deficiency anaemia is caused by lack of iron, often because of blood loss or pregnancy.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src32",
+      "title": "Iron deficiency anaemia - NHS",
+      "org": "NHS",
+      "year": "2024",
+      "url": "https://www.nhs.uk/conditions/iron-deficiency-anaemia/",
+      "quote": "tiredness and lack of energy",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src33",
+      "title": "Iron deficiency anaemia - NHS",
+      "org": "NHS",
+      "year": "2024",
+      "url": "https://www.nhs.uk/conditions/iron-deficiency-anaemia/",
+      "quote": "paler than usual skin",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src34",
+      "title": "Generalised anxiety disorder (GAD) - NHS",
+      "org": "NHS",
+      "year": "2024",
+      "url": "https://www.nhs.uk/conditions/anxiety/",
+      "quote": "a more noticeable or unusual heartbeat (palpitations)",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src35",
+      "title": "Warning Signs of a Heart Attack | American Heart Association",
+      "org": "American Heart Association",
+      "year": "2024",
+      "url": "https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack",
+      "quote": "Call 911 if you have any symptoms of heart attack.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    }
+  ],
+  "children_reserved": true
+}

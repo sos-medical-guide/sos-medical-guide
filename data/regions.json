@@ -1,0 +1,421 @@
+{
+  "schema_version": 1,
+  "generated": "2026-12-09",
+  "note": "近似矩形边界框，仅用于粗略判断，不精确",
+  "entities": [
+    {
+      "id": "vn-country",
+      "country": "VN",
+      "level": "country",
+      "name": {
+        "zh": "越南",
+        "en": "Vietnam",
+        "vi": "Việt Nam",
+        "th": "เวียดนาม"
+      },
+      "bbox": {
+        "south": 8,
+        "west": 102,
+        "north": 24,
+        "east": 110
+      },
+      "source_url": "https://vi.wikipedia.org/wiki/Việt_Nam",
+      "quote": "Việt Nam nằm ở phía đông Đông Nam Á lục địa giữa các vĩ độ 8° và 24°B, và các kinh độ 102° và 110°Đ.",
+      "quote_lang": "vi",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "vn-hcmc",
+      "country": "VN",
+      "level": "city",
+      "name": {
+        "zh": "胡志明市",
+        "en": "Ho Chi Minh City",
+        "vi": "Thành phố Hồ Chí Minh",
+        "th": "นครโฮจิมินห์"
+      },
+      "bbox": {
+        "south": 10.166667,
+        "west": 106.366667,
+        "north": 10.633333,
+        "east": 106.9
+      },
+      "source_url": "https://vi.wikipedia.org/wiki/Thành_phố_Hồ_Chí_Minh",
+      "quote": "Thành phố Hồ Chí Minh có tọa độ 10°10' – 10°38' Bắc và 106°22' – 106°54' Đông.",
+      "quote_lang": "vi",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "vn-hanoi",
+      "country": "VN",
+      "level": "city",
+      "name": {
+        "zh": "河内",
+        "en": "Hanoi",
+        "vi": "Hà Nội",
+        "th": "ฮานอย"
+      },
+      "bbox": {
+        "south": 20.566667,
+        "west": 105.283333,
+        "north": 21.3,
+        "east": 106.033333
+      },
+      "source_url": "https://vi.wikipedia.org/wiki/Hà_Nội",
+      "quote": "trong phạm vi từ 20°34' đến 21°18' vĩ độ Bắc và từ 105°17' đến 106°02' kinh độ Đông",
+      "quote_lang": "vi",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "vn-danang",
+      "country": "VN",
+      "level": "city",
+      "name": {
+        "zh": "岘港",
+        "en": "Da Nang",
+        "vi": "Đà Nẵng",
+        "th": "ดานัง"
+      },
+      "bbox": {
+        "south": 15.25,
+        "west": 107.283333,
+        "north": 16.666667,
+        "east": 108.333333
+      },
+      "source_url": "https://vi.wikipedia.org/wiki/Đà_Nẵng",
+      "quote": "Tọa độ phần đất liền của thành phố Đà Nẵng từ 15°15' đến 16°40' vĩ độ Bắc và từ 107°17' đến 108°20' kinh độ Đông.",
+      "quote_lang": "vi",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "cn-tianjin",
+      "country": "CN",
+      "level": "province",
+      "name": {
+        "zh": "天津市",
+        "en": "Tianjin",
+        "vi": "Thiên Tân",
+        "th": "เทียนจิน"
+      },
+      "bbox": {
+        "south": 38.566667,
+        "west": 116.716667,
+        "north": 40.25,
+        "east": 118.066667
+      },
+      "source_url": "https://zh.wikipedia.org/wiki/天津市",
+      "quote": "天津市位于东经116°43′—118°04′，北纬38°34′—40°15′之间",
+      "quote_lang": "zh",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "cn-shanghai",
+      "country": "CN",
+      "level": "province",
+      "name": {
+        "zh": "上海市",
+        "en": "Shanghai",
+        "vi": "Thượng Hải",
+        "th": "เซี่ยงไฮ้"
+      },
+      "bbox": {
+        "south": 30.666667,
+        "west": 120.85,
+        "north": 31.883333,
+        "east": 122.2
+      },
+      "source_url": "https://zh.wikipedia.org/wiki/上海市",
+      "quote": "上海地处东经120°51′～122°12′，北纬30°40′～31°53′",
+      "quote_lang": "zh",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "cn-sichuan",
+      "country": "CN",
+      "level": "province",
+      "name": {
+        "zh": "四川省",
+        "en": "Sichuan",
+        "vi": "Tứ Xuyên",
+        "th": "เสฉวน"
+      },
+      "bbox": {
+        "south": 26.05,
+        "west": 97.35,
+        "north": 34.316667,
+        "east": 108.516667
+      },
+      "source_url": "https://zh.wikipedia.org/wiki/四川省",
+      "quote": "介于东经97°21′-108°31′和北纬26°03′-34°19′之间",
+      "quote_lang": "zh",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "cn-ningxia",
+      "country": "CN",
+      "level": "province",
+      "name": {
+        "zh": "宁夏回族自治区",
+        "en": "Ningxia",
+        "vi": "Ninh Hạ",
+        "th": "หนิงเซี่ย"
+      },
+      "bbox": {
+        "south": 35.233333,
+        "west": 104.283333,
+        "north": 39.366667,
+        "east": 107.666667
+      },
+      "source_url": "https://zh.wikipedia.org/wiki/宁夏回族自治区",
+      "quote": "宁夏位于东經104°17′至107°40′，北纬35°14′至39°22′",
+      "quote_lang": "zh",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "cn-shandong",
+      "country": "CN",
+      "level": "province",
+      "name": {
+        "zh": "山东省",
+        "en": "Shandong",
+        "vi": "Sơn Đông",
+        "th": "ชานตง"
+      },
+      "bbox": {
+        "south": 34.416667,
+        "west": 114.6,
+        "north": 38.383333,
+        "east": 122.716667
+      },
+      "source_url": "https://zh.wikipedia.org/wiki/山东省",
+      "quote": "山东省位于北纬34°25′-38°23′和东经114°36′-122°43′之间",
+      "quote_lang": "zh",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "cn-guangxi",
+      "country": "CN",
+      "level": "province",
+      "name": {
+        "zh": "广西壮族自治区",
+        "en": "Guangxi",
+        "vi": "Quảng Tây",
+        "th": "กว่างซี"
+      },
+      "bbox": {
+        "south": 20.9,
+        "west": 104.433333,
+        "north": 26.4,
+        "east": 112.066667
+      },
+      "source_url": "https://zh.wikipedia.org/wiki/广西壮族自治区",
+      "quote": "位于北纬20°54′－26°24′，东经104°26′－112°04′之间",
+      "quote_lang": "zh",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "cn-jiangsu",
+      "country": "CN",
+      "level": "province",
+      "name": {
+        "zh": "江苏省",
+        "en": "Jiangsu",
+        "vi": "Giang Tô",
+        "th": "เจียงซู"
+      },
+      "bbox": {
+        "south": 30.75,
+        "west": 116.3,
+        "north": 35.333333,
+        "east": 121.95
+      },
+      "source_url": "https://zh.wikipedia.org/wiki/江苏省",
+      "quote": "介于东经116°18′ - 121°57′，北纬30°45′ - 35°20′之间",
+      "quote_lang": "zh",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "cn-hubei",
+      "country": "CN",
+      "level": "province",
+      "name": {
+        "zh": "湖北省",
+        "en": "Hubei",
+        "vi": "Hồ Bắc",
+        "th": "หูเป่ย"
+      },
+      "bbox": {
+        "south": 29.031389,
+        "west": 108.361667,
+        "north": 33.113056,
+        "east": 116.130556
+      },
+      "source_url": "https://zh.wikipedia.org/wiki/湖北省",
+      "quote": "湖北省地跨北纬29°01′53″～33°6′47″、东经108°21′42″～116°07′50″。",
+      "quote_lang": "zh",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "cn-hunan",
+      "country": "CN",
+      "level": "province",
+      "name": {
+        "zh": "湖南省",
+        "en": "Hunan",
+        "vi": "Hồ Nam",
+        "th": "หูหนาน"
+      },
+      "bbox": {
+        "south": 24.616667,
+        "west": 108.783333,
+        "north": 30.133333,
+        "east": 114.266667
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Hunan",
+      "quote": "situated between 108° 47'–114° 16' east longitude and 24° 37'–30° 08' north latitude",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "cn-liaoning",
+      "country": "CN",
+      "level": "province",
+      "name": {
+        "zh": "辽宁省",
+        "en": "Liaoning",
+        "vi": "Liêu Ninh",
+        "th": "เหลียวหนิง"
+      },
+      "bbox": {
+        "south": 38.716667,
+        "west": 118.883333,
+        "north": 43.6,
+        "east": 125.766667
+      },
+      "source_url": "https://zh.wikipedia.org/wiki/辽宁省",
+      "quote": "地理坐标位于东经118°53′至125°46′北纬38°43′至43°36′之间",
+      "quote_lang": "zh",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "cn-heilongjiang",
+      "country": "CN",
+      "level": "province",
+      "name": {
+        "zh": "黑龙江省",
+        "en": "Heilongjiang",
+        "vi": "Hắc Long Giang",
+        "th": "เฮยหลงเจียง"
+      },
+      "bbox": {
+        "south": 43.433333,
+        "west": 121.183333,
+        "north": 53.55,
+        "east": 135.083333
+      },
+      "source_url": "https://zh.wikipedia.org/wiki/黑龙江省",
+      "quote": "西起东经121°11′，东至东经135°05′，南起北纬43°26′，北至北纬53°33′",
+      "quote_lang": "zh",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "cn-yunnan",
+      "country": "CN",
+      "level": "province",
+      "name": {
+        "zh": "云南省",
+        "en": "Yunnan",
+        "vi": "Vân Nam",
+        "th": "ยูนนาน"
+      },
+      "bbox": {
+        "south": 21.142222,
+        "west": 97.5275,
+        "north": 29.252222,
+        "east": 106.196389
+      },
+      "source_url": "https://zh.wikipedia.org/wiki/云南省",
+      "quote": "位于北纬21°8'32\"—29°15'8\"和东经97°31'39\"—106°11'47\"之间",
+      "quote_lang": "zh",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "cn-guizhou",
+      "country": "CN",
+      "level": "province",
+      "name": {
+        "zh": "贵州省",
+        "en": "Guizhou",
+        "vi": "Quý Châu",
+        "th": "กุ้ยโจว"
+      },
+      "bbox": {
+        "south": 24.616667,
+        "west": 103.6,
+        "north": 29.216667,
+        "east": 109.583333
+      },
+      "source_url": "https://zh.wikipedia.org/wiki/贵州省",
+      "quote": "貴州介于东经103°36′—109°35′、北纬24°37′—29°13′之间",
+      "quote_lang": "zh",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "cn-hainan",
+      "country": "CN",
+      "level": "province",
+      "name": {
+        "zh": "海南省",
+        "en": "Hainan",
+        "vi": "Hải Nam",
+        "th": "ไหหนาน"
+      },
+      "bbox": {
+        "south": 3.5,
+        "west": 108.25,
+        "north": 20.283333,
+        "east": 120.25
+      },
+      "source_url": "https://zh.wikipedia.org/wiki/海南省",
+      "quote": "海南省是中国最南端的省份，地处3°30′～20°17′N，108°15′～120°15′E之间。",
+      "quote_lang": "zh",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    }
+  ]
+}

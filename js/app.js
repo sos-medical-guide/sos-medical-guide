@@ -10,7 +10,7 @@
   var dial = window.SOSMG.dial;
   var location = window.SOSMG.location;
   var card = window.SOSMG.card;
-  var data = window.SOSMG.data;
+  var symptom = window.SOSMG.symptom;
 
   var appRoot = null;
   var overlayRoot = null;
@@ -172,7 +172,7 @@
     return box;
   }
 
-  function renderHome() {
+  function renderHome(root) {
     var frag = document.createDocumentFragment();
 
     var top = el('header', 'topbar');
@@ -195,17 +195,30 @@
     cardSection.appendChild(navButton(t('home.card.button'), 'btn btn-secondary', '#/card'));
     frag.appendChild(cardSection);
 
-    if (data && Array.isArray(data.entries) && data.entries.length > 0) {
-      var entries = el('section', 'section');
-      entries.appendChild(el('h2', '', t('home.symptom.section')));
+    var categories = symptom.categories();
+    var entries = el('section', 'section symptom-home');
+    entries.appendChild(el('h2', '', t('home.symptom.section')));
+    if (categories.length === 0) {
+      entries.appendChild(el('p', 'section-sub', t('symptom.empty')));
+    } else {
       entries.appendChild(el('p', 'section-sub', t('home.symptom.desc')));
-      var grid = el('div', 'entry-grid');
-      data.entries.forEach(function (entry) {
-        grid.appendChild(navButton(t(entry.labelKey), 'btn btn-secondary entry-btn', '#/entry/' + entry.id));
+      var grid = el('div', 'symptom-grid');
+      categories.forEach(function (item) {
+        var label = symptom.localize(item.data.name, i18n.getLang());
+        var cardButton = el('button', 'btn btn-secondary symptom-card');
+        cardButton.type = 'button';
+        cardButton.appendChild(el('span', 'symptom-card-name', label.text));
+        if (label.machine) {
+          cardButton.appendChild(el('span', 'tag tag-machine', t('tag.machine')));
+        }
+        cardButton.addEventListener('click', function () {
+          navigate('#/symptom/' + item.id);
+        });
+        grid.appendChild(cardButton);
       });
       entries.appendChild(grid);
-      frag.appendChild(entries);
     }
+    frag.appendChild(entries);
 
     var foot = el('footer', 'footer');
     foot.appendChild(el('div', '', t('footer.version', { version: config.appVersion })));
@@ -215,28 +228,75 @@
     }
     frag.appendChild(foot);
 
-    appRoot.appendChild(frag);
+    root.appendChild(frag);
     maybePromptLocation();
   }
 
-  function render() {
+  function matchSymptomRoute(hash) {
+    var check = /^#\/symptom\/([^/]+)$/.exec(hash);
+    if (check) {
+      return { id: decodeURIComponent(check[1]), result: false };
+    }
+    var result = /^#\/symptom\/([^/]+)\/result$/.exec(hash);
+    if (result) {
+      return { id: decodeURIComponent(result[1]), result: true };
+    }
+    return null;
+  }
+
+  function render(options) {
+    var keepScroll = !!(options && options.keepScroll);
+    var scrollY = window.scrollY;
     appRoot.textContent = '';
     var hash = window.location.hash;
+    var route = matchSymptomRoute(hash);
     var cardCtx = {
       navigate: navigate,
       refresh: render,
       t: t
     };
-    if (!hash || hash === '#' || hash === '#/') {
-      renderHome();
-    } else if (hash === '#/card') {
-      card.renderView(appRoot, cardCtx);
-    } else if (hash === '#/card/edit') {
-      card.renderEdit(appRoot, cardCtx);
-    } else {
-      renderHome();
+    var symptomCtx = {
+      navigate: navigate,
+      refresh: function () {
+        render({ keepScroll: true });
+      },
+      t: t,
+      lang: i18n.getLang(),
+      numbersData: numbersData,
+      makeDialLink: makeDialLink,
+      chooseLocation: function () {
+        showOverlay({ type: 'consent' });
+      }
+    };
+
+    if (route && symptom.category(route.id)) {
+      var banner = symptom.buildBanner(symptomCtx, route.id);
+      if (banner) {
+        appRoot.appendChild(banner);
+      }
     }
-    window.scrollTo(0, 0);
+
+    var main = el('main', 'main');
+    if (route && symptom.category(route.id)) {
+      var page = route.result
+        ? symptom.renderResult(symptomCtx, route.id)
+        : symptom.renderCheck(symptomCtx, route.id);
+      if (page) {
+        main.appendChild(page);
+      } else {
+        renderHome(main);
+      }
+    } else if (!hash || hash === '#' || hash === '#/') {
+      renderHome(main);
+    } else if (hash === '#/card') {
+      card.renderView(main, cardCtx);
+    } else if (hash === '#/card/edit') {
+      card.renderEdit(main, cardCtx);
+    } else {
+      renderHome(main);
+    }
+    appRoot.appendChild(main);
+    window.scrollTo(0, keepScroll ? scrollY : 0);
   }
 
   function closeOverlay() {
@@ -371,6 +431,9 @@
       }),
       loadJson('./data/regions.json').then(function (value) {
         regionsData = value;
+      }),
+      symptom.loadIndex().then(function () {
+        return symptom.loadAll();
       })
     ]).then(function () {
       i18n.applyStatic(document);

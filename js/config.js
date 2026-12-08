@@ -7,6 +7,6 @@ window.SOSMG = window.SOSMG || {};
  * 一律来自 data/emergency-numbers.json。
  */
 window.SOSMG.config = Object.freeze({
-  appVersion: '0.3.0-skeleton',
+  appVersion: '0.4.0-symptoms',
   rulesVersion: 'draft'
 });

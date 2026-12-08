@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "generated": "2026-12-09",
+  "countries": [
+    {
+      "code": "VN",
+      "name": {
+        "zh": "越南",
+        "en": "Vietnam",
+        "vi": "Việt Nam",
+        "th": "เวียดนาม"
+      },
+      "numbers": [
+        {
+          "id": "vn-ambulance",
+          "service": "ambulance",
+          "label": {
+            "zh": "急救（救护车）",
+            "en": "Ambulance",
+            "vi": "Cấp cứu",
+            "th": "รถพยาบาล"
+          },
+          "number": "115",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/vietnam/getting-help",
+          "quote": "Ambulance: 115",
+          "quote_lang": "en",
+          "retrieved": "2026-12-09",
+          "verified": false,
+          "review_status": "待人工复核"
+        },
+        {
+          "id": "vn-ambulance-health",
+          "service": "ambulance",
+          "label": {
+            "zh": "急救（救护车）",
+            "en": "Ambulance",
+            "vi": "Cấp cứu",
+            "th": "รถพยาบาล"
+          },
+          "number": "115",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/vietnam/health",
+          "quote": "Dial 115 and ask for an ambulance.",
+          "quote_lang": "en",
+          "retrieved": "2026-12-09",
+          "verified": false,
+          "review_status": "待人工复核"
+        },
+        {
+          "id": "vn-police",
+          "service": "police",
+          "label": {
+            "zh": "公安（警察）",
+            "en": "Police",
+            "vi": "Cảnh sát",
+            "th": "ตำรวจ"
+          },
+          "number": "113",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/vietnam/getting-help",
+          "quote": "Police: 113",
+          "quote_lang": "en",
+          "retrieved": "2026-12-09",
+          "verified": false,
+          "review_status": "待人工复核"
+        },
+        {
+          "id": "vn-fire",
+          "service": "fire",
+          "label": {
+            "zh": "消防",
+            "en": "Fire",
+            "vi": "Cảnh sát chữa cháy",
+            "th": "ดับเพลิง"
+          },
+          "number": "114",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/vietnam/getting-help",
+          "quote": "Fire: 114",
+          "quote_lang": "en",
+          "retrieved": "2026-12-09",
+          "verified": false,
+          "review_status": "待人工复核"
+        }
+      ]
+    },
+    {
+      "code": "CN",
+      "name": {
+        "zh": "中国",
+        "en": "China",
+        "vi": "Trung Quốc",
+        "th": "จีน"
+      },
+      "numbers": [
+        {
+          "id": "cn-ambulance",
+          "service": "ambulance",
+          "label": {
+            "zh": "急救（救护车）",
+            "en": "Ambulance",
+            "vi": "Cấp cứu",
+            "th": "รถพยาบาล"
+          },
+          "number": "120",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/getting-help",
+          "quote": "Ambulance: 120",
+          "quote_lang": "en",
+          "retrieved": "2026-12-09",
+          "verified": false,
+          "review_status": "待人工复核"
+        },
+        {
+          "id": "cn-ambulance-health",
+          "service": "ambulance",
+          "label": {
+            "zh": "急救（救护车）",
+            "en": "Ambulance",
+            "vi": "Cấp cứu",
+            "th": "รถพยาบาล"
+          },
+          "number": "120",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/health",
+          "quote": "Call 120 and ask for an ambulance.",
+          "quote_lang": "en",
+          "retrieved": "2026-12-09",
+          "verified": false,
+          "review_status": "待人工复核"
+        },
+        {
+          "id": "cn-police",
+          "service": "police",
+          "label": {
+            "zh": "公安（警察）",
+            "en": "Police",
+            "vi": "Cảnh sát",
+            "th": "ตำรวจ"
+          },
+          "number": "110",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/getting-help",
+          "quote": "Police: 110",
+          "quote_lang": "en",
+          "retrieved": "2026-12-09",
+          "verified": false,
+          "review_status": "待人工复核"
+        },
+        {
+          "id": "cn-fire",
+          "service": "fire",
+          "label": {
+            "zh": "消防",
+            "en": "Fire",
+            "vi": "Cảnh sát chữa cháy",
+            "th": "ดับเพลิง"
+          },
+          "number": "119",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/getting-help",
+          "quote": "Fire: 119",
+          "quote_lang": "en",
+          "retrieved": "2026-12-09",
+          "verified": false,
+          "review_status": "待人工复核"
+        },
+        {
+          "id": "cn-traffic",
+          "service": "traffic",
+          "label": {
+            "zh": "交通事故（交警）",
+            "en": "Traffic Police",
+            "vi": "Cảnh sát giao thông",
+            "th": "ตำรวจจราจร"
+          },
+          "number": "122",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/getting-help",
+          "quote": "Traffic Police: 122",
+          "quote_lang": "en",
+          "retrieved": "2026-12-09",
+          "verified": false,
+          "review_status": "待人工复核"
+        }
+      ]
+    }
+  ]
+}

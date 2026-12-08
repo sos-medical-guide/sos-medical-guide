@@ -1,6 +1,6 @@
 # 急救信息与就医导航 · 静态骨架
 
-版本 `0.3.0-skeleton`。纯 HTML / CSS / 原生 JS，无构建步骤、无外部请求。本版本新增四种语言界面、拨号入口、本机定位落地与手动选国家，并继续提供本机急救卡。
+版本 `0.4.0-symptoms`。纯 HTML / CSS / 原生 JS，无构建步骤、无外部请求。本版本在四种语言界面、拨号入口、本机定位落地、手动选国家与本机急救卡之上，新增症状两级菜单、危险信号横幅与公开资料原因/来源结果页。
 
 页面固定文案一律从 `i18n/*.json` 取值。来自公开资料的内容逐条附小字标签「依据公开资料·待复核」。首页说明条载明：仅供了解，不是诊断，紧急情况请直接拨打急救；本页信息来自公开资料，尚未经人工复核；不构成医疗建议。
 
@@ -26,12 +26,14 @@ python3 -m http.server 8000
 | `js/dial.js` | 号码格式校验、主号码选择、其余号码筛选（纯函数，不含号码） |
 | `js/location.js` | bbox 最小面积匹配、所在地白名单读写（纯函数，不写坐标） |
 | `js/config.js` | 应用版本与规则版本标识；不配置号码 |
-| `js/data.js` | 症状入口数据槽；当前为空数组，因此整个入口区不渲染 |
+| `js/data.js` | 旧版症状入口数据槽，已不再使用，保留仅为兼容预缓存清单 |
+| `js/symptom.js` | 症状索引/类别数据加载、内存勾选状态、勾选页与结果页渲染、危险信号横幅 |
+| `data/` | 调度方核对数据：`emergency-numbers.json`、`regions.json`、`symptoms/index.json` 与 `symptoms/*.json` |
 | `js/card.js` | 急救卡 v2 的读写、v1 迁移、填写页与查看页渲染 |
 | `js/app.js` | 路由、首页拨号区、语言切换、定位说明层与选国家层 |
 | `js/guard.js` | 防嵌入脚本，提示文字由 i18n 填充 |
 | `js/sw-register.js` | 以相对路径注册 service worker |
-| `sw.js` | 缓存名 `sosmg-shell-v3`；`data/` 请求网络优先并运行时缓存 |
+| `sw.js` | 缓存名 `sosmg-shell-v4`；整个 `data/` 路径请求网络优先并运行时缓存 |
 | `manifest.webmanifest` | PWA 安装信息 |
 | `icons/` | SVG 源文件与生成的 PNG 图标 |
 | `tools/gen_icons.py` | 图标生成脚本（仅标准库） |
@@ -47,7 +49,7 @@ python3 -m http.server 8000
 
 ## 数据文件结构
 
-这两个文件由调度方后续放入核对过的版本；仓库当前不含它们。代码在文件缺失时安静降级，不报错。
+下列文件来自调度方核对结果，代码在文件缺失时安静降级，不报错。数据条目内容不由本仓库改写。
 
 `data/emergency-numbers.json`：
 
@@ -101,6 +103,26 @@ python3 -m http.server 8000
 - 坐标落入多个 bbox 时取面积最小者；只落入国家级 bbox 时仅显示国家名。
 - 不做反向地理编码，不调用任何在线或付费接口。
 
+`data/symptoms/index.json`：
+
+```json
+{
+  "schema_version": 1,
+  "categories": [{ "id": "chest-pain", "file": "chest-pain.json" }]
+}
+```
+
+- 首页只读该索引；类别文件读不到就不显示该类别，全部缺失时显示「资料整理中」。
+- 索引按产品顺序排列，后续类别文件到位后只需增加一行。
+
+`data/symptoms/<id>.json`（症状、红旗、原因、来源）：
+
+- 顶层字段：`id`、`name{zh}`、`intro{zh}`、`symptoms[]`、`red_flags[]`、`causes[]`、`sources[]`、`children_reserved`。
+- `symptoms` / `red_flags` 条目：`id`、`label{zh}`、`source_ids[]`、`children[]`（界面不提供第三层入口）。
+- `causes` 条目：`id`、`name{zh}`、`note{zh}`、`frequency`（`common` / `less_common`）、`ratio`（`null` 或含 `value` / `population` / `source_id` / `quote`）、`supporting_symptoms[]`、`source_ids[]`。
+- `sources` 条目：`id`、`title`、`org`、`year`、`url`、`quote`、`quote_lang`、`retrieved`、`verified`、`review_status`；URL 仅在用户点击时打开。
+- 多语言字段按 `field[lang]` 读取，缺失回退 `field.zh`；命中非中文字段时在对应块旁显示复核标签。勾选状态只存内存，不写本机存储、不进 URL。
+
 ## 定位与隐私
 
 - 首次使用且没有已保存的所在地时，先显示页面内说明层；只有用户点「同意并定位」后才调用 `navigator.geolocation.getCurrentPosition`，参数为 `timeout: 8000`、`enableHighAccuracy: false`、`maximumAge: 0`。
@@ -138,7 +160,7 @@ python3 -m http.server 8000
 
 ## 离线与安全约束
 
-- service worker：`sosmg-shell-v3` 预缓存外壳与四个词库；数据文件不进预缓存清单，`data/` 下的 GET 走网络优先、成功响应写入 `sosmg-data-v3`，离线回退缓存。离线时首页、急救卡、语言切换与已缓存数据可用。
+- service worker：`sosmg-shell-v4` 预缓存外壳、四个词库与全部 JS；数据文件不进预缓存清单，整个 `data/` 路径的 GET 走网络优先、成功响应写入 `sosmg-data-v4`，离线回退缓存。启动时会预读症状索引及其中全部类别，因此离线时首页号码、症状卡片、勾选页与已缓存数据均可用。
 - meta CSP：`default-src 'self'`，`script-src 'self'`；无内联脚本、无内联样式、无内联事件属性；DOM 输出只用 `textContent`，不使用 `eval` / `innerHTML`。
 - 无 CDN、无第三方请求、无外部字体；所有路径相对，可部署在 `/sos-medical-guide/` 子路径下。
 - 不接后端、不做登录、不上传数据；急救卡与语言/所在地偏好只写浏览器本机存储。
@@ -156,5 +178,5 @@ python3 tools/gen_icons.py
 
 - 调度方放入核对过的号码与区域数据后，验证拨号与定位落地的真实表现。
 - 翻译工具逐 key 处理 `en` / `vi` / `th` 词库。
-- 下一段接入带来源的症状入口数据；当前无数据时整个入口区不渲染。
+- 症状数据当前只有中文字段；翻译工具补齐 en/vi/th 字段后，机器翻译复核标签会随命中情况显示。
 - 实现本地加密导出与恢复码；当前两个按钮禁用。

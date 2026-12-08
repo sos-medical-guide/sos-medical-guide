@@ -1,0 +1,919 @@
+{
+  "schema_version": 1,
+  "id": "allergic-reaction",
+  "name": {
+    "zh": "过敏反应"
+  },
+  "intro": {
+    "zh": "这里整理过敏反应的常见表现、需要立即呼叫急救的情形，以及公开资料中提到的触发因素。本页仅为公开资料摘录，不用于自我诊断，也不能替代医疗评估。"
+  },
+  "symptoms": [
+    {
+      "id": "s01",
+      "label": {
+        "zh": "皮肤瘙痒、发红或隆起皮疹"
+      },
+      "source_ids": [
+        "src36",
+        "src8",
+        "src31"
+      ],
+      "children": []
+    },
+    {
+      "id": "s02",
+      "label": {
+        "zh": "唇、舌、咽喉或面部肿胀"
+      },
+      "source_ids": [
+        "src2",
+        "src9",
+        "src33"
+      ],
+      "children": []
+    },
+    {
+      "id": "s03",
+      "label": {
+        "zh": "声音嘶哑、吞咽困难或喉咙发紧"
+      },
+      "source_ids": [
+        "src4",
+        "src11",
+        "src23"
+      ],
+      "children": []
+    },
+    {
+      "id": "s04",
+      "label": {
+        "zh": "喘息、咳嗽或呼吸嘈杂"
+      },
+      "source_ids": [
+        "src5",
+        "src30"
+      ],
+      "children": []
+    },
+    {
+      "id": "s05",
+      "label": {
+        "zh": "呼吸急促或呼吸困难"
+      },
+      "source_ids": [
+        "src3",
+        "src10"
+      ],
+      "children": []
+    },
+    {
+      "id": "s06",
+      "label": {
+        "zh": "脉搏微弱、头晕或晕厥"
+      },
+      "source_ids": [
+        "src22",
+        "src7",
+        "src24"
+      ],
+      "children": []
+    },
+    {
+      "id": "s07",
+      "label": {
+        "zh": "皮肤、口唇或舌头发青、发灰或苍白"
+      },
+      "source_ids": [
+        "src12",
+        "src20"
+      ],
+      "children": []
+    },
+    {
+      "id": "s08",
+      "label": {
+        "zh": "恶心、呕吐、腹痛或腹泻"
+      },
+      "source_ids": [
+        "src32"
+      ],
+      "children": []
+    },
+    {
+      "id": "s09",
+      "label": {
+        "zh": "流涕、打喷嚏或眼部发红发痒"
+      },
+      "source_ids": [
+        "src28",
+        "src29"
+      ],
+      "children": []
+    },
+    {
+      "id": "s10",
+      "label": {
+        "zh": "疲倦、意识模糊或嗜睡"
+      },
+      "source_ids": [
+        "src6",
+        "src13"
+      ],
+      "children": []
+    },
+    {
+      "id": "s11",
+      "label": {
+        "zh": "皮疹为形状大小不一的隆起斑块"
+      },
+      "source_ids": [
+        "src37",
+        "src38"
+      ],
+      "children": []
+    },
+    {
+      "id": "s12",
+      "label": {
+        "zh": "症状在数分钟或数小时内出现"
+      },
+      "source_ids": [
+        "src27"
+      ],
+      "children": []
+    },
+    {
+      "id": "s13",
+      "label": {
+        "zh": "眼唇面部肿胀（血管性水肿）"
+      },
+      "source_ids": [
+        "src39"
+      ],
+      "children": []
+    }
+  ],
+  "red_flags": [
+    {
+      "id": "r01",
+      "label": {
+        "zh": "唇、口、咽喉或舌头突然肿胀"
+      },
+      "source_ids": [
+        "src9"
+      ],
+      "children": []
+    },
+    {
+      "id": "r02",
+      "label": {
+        "zh": "呼吸急促或呼吸困难，伴喘息或窒息感"
+      },
+      "source_ids": [
+        "src10"
+      ],
+      "children": []
+    },
+    {
+      "id": "r03",
+      "label": {
+        "zh": "喉咙发紧或吞咽困难"
+      },
+      "source_ids": [
+        "src11"
+      ],
+      "children": []
+    },
+    {
+      "id": "r04",
+      "label": {
+        "zh": "皮肤、舌头或口唇变蓝、灰或苍白"
+      },
+      "source_ids": [
+        "src12"
+      ],
+      "children": []
+    },
+    {
+      "id": "r05",
+      "label": {
+        "zh": "突然意识模糊、嗜睡或头晕"
+      },
+      "source_ids": [
+        "src13"
+      ],
+      "children": []
+    },
+    {
+      "id": "r06",
+      "label": {
+        "zh": "晕厥且无法唤醒"
+      },
+      "source_ids": [
+        "src14"
+      ],
+      "children": []
+    },
+    {
+      "id": "r07",
+      "label": {
+        "zh": "脉搏微弱、意识丧失或休克"
+      },
+      "source_ids": [
+        "src22"
+      ],
+      "children": []
+    },
+    {
+      "id": "r08",
+      "label": {
+        "zh": "疑似严重过敏反应时立即呼叫急救"
+      },
+      "source_ids": [
+        "src43",
+        "src25",
+        "src1",
+        "src35"
+      ],
+      "children": []
+    },
+    {
+      "id": "r09",
+      "label": {
+        "zh": "儿童松软、无反应或难以唤醒"
+      },
+      "source_ids": [
+        "src44"
+      ],
+      "children": []
+    }
+  ],
+  "causes": [
+    {
+      "id": "c01",
+      "name": {
+        "zh": "食物过敏"
+      },
+      "note": {
+        "zh": "坚果、奶、蛋、鱼、芝麻等食物可引发反应，表现可涉及多个器官。"
+      },
+      "frequency": "common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s01",
+        "s02",
+        "s08",
+        "s12"
+      ],
+      "source_ids": [
+        "src15",
+        "src21",
+        "src19"
+      ]
+    },
+    {
+      "id": "c02",
+      "name": {
+        "zh": "药物过敏"
+      },
+      "note": {
+        "zh": "抗生素及非甾体抗炎药等药物是公开资料列出的触发因素。"
+      },
+      "frequency": "common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s01",
+        "s02",
+        "s07"
+      ],
+      "source_ids": [
+        "src16",
+        "src21"
+      ]
+    },
+    {
+      "id": "c03",
+      "name": {
+        "zh": "昆虫叮咬或蜇伤"
+      },
+      "note": {
+        "zh": "蜂类等蜇伤可引起局部反应，有时可导致严重过敏反应。"
+      },
+      "frequency": "common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s01",
+        "s02",
+        "s05"
+      ],
+      "source_ids": [
+        "src17",
+        "src41"
+      ]
+    },
+    {
+      "id": "c04",
+      "name": {
+        "zh": "乳胶过敏"
+      },
+      "note": {
+        "zh": "乳胶是公开资料列出的严重过敏反应触发因素之一。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s01",
+        "s02"
+      ],
+      "source_ids": [
+        "src18",
+        "src26"
+      ]
+    },
+    {
+      "id": "c05",
+      "name": {
+        "zh": "花粉、尘螨等吸入性过敏"
+      },
+      "note": {
+        "zh": "花粉症等常见过敏可引起打喷嚏、咳嗽和眼部发痒。"
+      },
+      "frequency": "common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s09",
+        "s04"
+      ],
+      "source_ids": [
+        "src42",
+        "src34"
+      ]
+    },
+    {
+      "id": "c06",
+      "name": {
+        "zh": "运动诱发"
+      },
+      "note": {
+        "zh": "公开资料将运动列为严重过敏反应的其他触发因素之一。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s05",
+        "s06"
+      ],
+      "source_ids": [
+        "src26"
+      ]
+    },
+    {
+      "id": "c07",
+      "name": {
+        "zh": "原因不明"
+      },
+      "note": {
+        "zh": "部分严重过敏反应找不到明确触发因素。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s01"
+      ],
+      "source_ids": [
+        "src45"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "src1",
+      "title": "Anaphylaxis - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+      "quote": "Anaphylaxis is a life-threatening allergic reaction that happens very quickly.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src2",
+      "title": "Anaphylaxis - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+      "quote": "swelling of your throat and tongue",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src3",
+      "title": "Anaphylaxis - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+      "quote": "difficulty breathing or breathing very fast",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src4",
+      "title": "Anaphylaxis - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+      "quote": "difficulty swallowing, tightness in your throat or a hoarse voice",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src5",
+      "title": "Anaphylaxis - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+      "quote": "wheezing, coughing or noisy breathing",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src6",
+      "title": "Anaphylaxis - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+      "quote": "feeling tired or confused",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src7",
+      "title": "Anaphylaxis - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+      "quote": "feeling faint, dizzy or fainting",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src8",
+      "title": "Anaphylaxis - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+      "quote": "You may also have a rash that's swollen, raised or itchy.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src9",
+      "title": "Anaphylaxis - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+      "quote": "your lips, mouth, throat or tongue suddenly become swollen",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src10",
+      "title": "Anaphylaxis - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+      "quote": "you're breathing very fast or struggling to breathe (you may become very wheezy or feel like you're choking or gasping for air)",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src11",
+      "title": "Anaphylaxis - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+      "quote": "your throat feels tight or you're struggling to swallow",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src12",
+      "title": "Anaphylaxis - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+      "quote": "your skin, tongue or lips turn blue, grey or pale (if you have black or brown skin, this may be easier to see on the palms of your hands or soles of your feet)",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src13",
+      "title": "Anaphylaxis - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+      "quote": "you suddenly become very confused, drowsy or dizzy",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src14",
+      "title": "Anaphylaxis - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+      "quote": "someone faints and cannot be woken up",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src15",
+      "title": "Anaphylaxis - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+      "quote": "foods such as nuts, cows' milk, eggs, fish or sesame seeds",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src16",
+      "title": "Anaphylaxis - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+      "quote": "medicines such as antibiotics or non-steroidal anti-inflammatory drugs (NSAIDs)",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src17",
+      "title": "Anaphylaxis - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+      "quote": "insect stings, such as wasp and bee stings",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src18",
+      "title": "Anaphylaxis - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+      "quote": "latex (a type of rubber found in some rubber gloves and condoms)",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src19",
+      "title": "Anaphylaxis - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+      "quote": "It can be caused by food, medicine or insect stings.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src20",
+      "title": "Anaphylaxis - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+      "quote": "blue, grey or pale skin, lips or tongue – if you have brown or black skin, this may be easier to see on the palms of your hands or soles of your feet",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src21",
+      "title": "Anaphylaxis | Anaphylactic Shock | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/anaphylaxis.html",
+      "quote": "The most common causes are reactions to foods (especially peanuts), medications , and stinging insects .",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src22",
+      "title": "Anaphylaxis | Anaphylactic Shock | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/anaphylaxis.html",
+      "quote": "Heart - weak pulse, passing out, shock",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src23",
+      "title": "Anaphylaxis | Anaphylactic Shock | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/anaphylaxis.html",
+      "quote": "Throat - itching, tightness, trouble swallowing, swelling of the back of the throat",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src24",
+      "title": "Anaphylaxis | Anaphylactic Shock | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/anaphylaxis.html",
+      "quote": "Nervous system - dizziness or fainting",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src25",
+      "title": "Anaphylaxis | Anaphylactic Shock | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/anaphylaxis.html",
+      "quote": "If someone is having a serious allergic reaction, call 911.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src26",
+      "title": "Anaphylaxis | Anaphylactic Shock | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/anaphylaxis.html",
+      "quote": "Other causes include exercise and exposure to latex .",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src27",
+      "title": "Allergies - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/allergies/",
+      "quote": "Symptoms of an allergic reaction can appear within minutes or after a few hours.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src28",
+      "title": "Allergies - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/allergies/",
+      "quote": "a runny nose or sneezing",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src29",
+      "title": "Allergies - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/allergies/",
+      "quote": "red or watering eyes",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src30",
+      "title": "Allergies - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/allergies/",
+      "quote": "coughing, wheezing or breathlessness",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src31",
+      "title": "Allergies - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/allergies/",
+      "quote": "a raised rash ( hives ), or itchy or red skin – redness can be harder to see on brown or black skin",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src32",
+      "title": "Allergies - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/allergies/",
+      "quote": "diarrhoea, stomach cramps or bloating",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src33",
+      "title": "Allergies - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/allergies/",
+      "quote": "swollen eyes, lips, mouth or throat",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src34",
+      "title": "Allergies - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/allergies/",
+      "quote": "An allergy is where your body reacts to something that's normally harmless like food, pollen, dust, insect bites or animals.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src35",
+      "title": "Allergies - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/allergies/",
+      "quote": "Anaphylaxis needs immediate treatment in hospital.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src36",
+      "title": "Hives - NHS",
+      "org": "NHS",
+      "year": "2024",
+      "url": "https://www.nhs.uk/conditions/hives/",
+      "quote": "The main symptom of hives is an itchy rash.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src37",
+      "title": "Hives - NHS",
+      "org": "NHS",
+      "year": "2024",
+      "url": "https://www.nhs.uk/conditions/hives/",
+      "quote": "be raised bumps or patches in many shapes and sizes",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src38",
+      "title": "Hives - NHS",
+      "org": "NHS",
+      "year": "2024",
+      "url": "https://www.nhs.uk/conditions/hives/",
+      "quote": "feel itchy, sting or burn",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src39",
+      "title": "Food allergy - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/food-allergy/",
+      "quote": "swelling of the lips, face and eyes ( angioedema )",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src41",
+      "title": "Insect bites and stings - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/insect-bites-and-stings/",
+      "quote": "But sometimes they can become infected or cause a serious allergic reaction.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src42",
+      "title": "Hay fever - NHS",
+      "org": "NHS",
+      "year": "2024",
+      "url": "https://www.nhs.uk/conditions/hay-fever/",
+      "quote": "Hay fever is a common allergy that causes sneezing, coughing and itchy eyes.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src43",
+      "title": "Anaphylaxis - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+      "quote": "Call 999 if you think you or someone else is having an anaphylactic reaction.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src44",
+      "title": "Anaphylaxis - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+      "quote": "a child is limp, floppy or not responding like they normally do (their head may fall to the side, backwards or forwards, or they may find it difficult to lift their head or focus on your face)",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src45",
+      "title": "Anaphylaxis - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+      "quote": "Sometimes it's not known what caused an anaphylactic reaction.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    }
+  ],
+  "children_reserved": true
+}
