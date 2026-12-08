@@ -10,12 +10,28 @@
       "file": "dyspnea.json"
     },
     {
+      "id": "abdominal-pain",
+      "file": "abdominal-pain.json"
+    },
+    {
       "id": "headache-stroke",
       "file": "headache-stroke.json"
     },
     {
+      "id": "fever",
+      "file": "fever.json"
+    },
+    {
+      "id": "trauma-bleeding",
+      "file": "trauma-bleeding.json"
+    },
+    {
       "id": "allergic-reaction",
       "file": "allergic-reaction.json"
+    },
+    {
+      "id": "syncope",
+      "file": "syncope.json"
     }
   ]
 }

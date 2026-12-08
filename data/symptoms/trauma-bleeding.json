@@ -1,0 +1,1133 @@
+{
+  "schema_version": 1,
+  "id": "trauma-bleeding",
+  "name": {
+    "zh": "外伤出血"
+  },
+  "intro": {
+    "zh": "这里整理外伤与出血相关表现、需要立即呼叫急救的情形，以及公开资料中提到的可能伤情类型。本页仅为公开资料摘录，不用于自我诊断，也不能替代医疗评估。"
+  },
+  "symptoms": [
+    {
+      "id": "s01",
+      "label": {
+        "zh": "喷射状、鲜红色且难以止住的出血"
+      },
+      "source_ids": [
+        "src1"
+      ],
+      "children": []
+    },
+    {
+      "id": "s02",
+      "label": {
+        "zh": "血液浸透敷料或绷带"
+      },
+      "source_ids": [
+        "src2"
+      ],
+      "children": []
+    },
+    {
+      "id": "s03",
+      "label": {
+        "zh": "伤口内嵌有异物"
+      },
+      "source_ids": [
+        "src3",
+        "src10"
+      ],
+      "children": []
+    },
+    {
+      "id": "s04",
+      "label": {
+        "zh": "伤口较大（超过约 5cm）"
+      },
+      "source_ids": [
+        "src4"
+      ],
+      "children": []
+    },
+    {
+      "id": "s05",
+      "label": {
+        "zh": "伤口红肿、疼痛加剧或流脓"
+      },
+      "source_ids": [
+        "src5"
+      ],
+      "children": []
+    },
+    {
+      "id": "s06",
+      "label": {
+        "zh": "受伤后发热或全身不适"
+      },
+      "source_ids": [
+        "src6"
+      ],
+      "children": []
+    },
+    {
+      "id": "s07",
+      "label": {
+        "zh": "伤口附近失去感觉或难以活动"
+      },
+      "source_ids": [
+        "src7"
+      ],
+      "children": []
+    },
+    {
+      "id": "s08",
+      "label": {
+        "zh": "伤口很深或很大"
+      },
+      "source_ids": [
+        "src9"
+      ],
+      "children": []
+    },
+    {
+      "id": "s09",
+      "label": {
+        "zh": "受伤部位剧烈疼痛"
+      },
+      "source_ids": [
+        "src23"
+      ],
+      "children": []
+    },
+    {
+      "id": "s10",
+      "label": {
+        "zh": "肢体变形或看起来错位"
+      },
+      "source_ids": [
+        "src24"
+      ],
+      "children": []
+    },
+    {
+      "id": "s11",
+      "label": {
+        "zh": "伤处肿胀、瘀伤或压痛"
+      },
+      "source_ids": [
+        "src25"
+      ],
+      "children": []
+    },
+    {
+      "id": "s12",
+      "label": {
+        "zh": "骨头穿破皮肤（开放性骨折）"
+      },
+      "source_ids": [
+        "src26"
+      ],
+      "children": []
+    },
+    {
+      "id": "s13",
+      "label": {
+        "zh": "皮肤苍白、出汗、手脚冰冷"
+      },
+      "source_ids": [
+        "src35",
+        "src34",
+        "src38"
+      ],
+      "children": []
+    },
+    {
+      "id": "s14",
+      "label": {
+        "zh": "意识模糊或警觉性下降"
+      },
+      "source_ids": [
+        "src31",
+        "src43",
+        "src44"
+      ],
+      "children": []
+    }
+  ],
+  "red_flags": [
+    {
+      "id": "r01",
+      "label": {
+        "zh": "伤口出血无法止住"
+      },
+      "source_ids": [
+        "src11"
+      ],
+      "children": []
+    },
+    {
+      "id": "r02",
+      "label": {
+        "zh": "血液呈喷射状、鲜红色且难以控制"
+      },
+      "source_ids": [
+        "src1"
+      ],
+      "children": []
+    },
+    {
+      "id": "r03",
+      "label": {
+        "zh": "严重的头部或面部出血"
+      },
+      "source_ids": [
+        "src51"
+      ],
+      "children": []
+    },
+    {
+      "id": "r04",
+      "label": {
+        "zh": "头部外伤后意识模糊、嗜睡、失去意识"
+      },
+      "source_ids": [
+        "src52",
+        "src49",
+        "src43"
+      ],
+      "children": []
+    },
+    {
+      "id": "r05",
+      "label": {
+        "zh": "头部外伤后反复呕吐"
+      },
+      "source_ids": [
+        "src50"
+      ],
+      "children": []
+    },
+    {
+      "id": "r06",
+      "label": {
+        "zh": "头部外伤后瞳孔不等大或一侧肢体无法活动"
+      },
+      "source_ids": [
+        "src47",
+        "src48"
+      ],
+      "children": []
+    },
+    {
+      "id": "r07",
+      "label": {
+        "zh": "头部外伤后剧烈头痛或颈部僵硬"
+      },
+      "source_ids": [
+        "src45"
+      ],
+      "children": []
+    },
+    {
+      "id": "r08",
+      "label": {
+        "zh": "休克表现：意识丧失、脉搏微弱、呼吸急促"
+      },
+      "source_ids": [
+        "src39",
+        "src32",
+        "src36",
+        "src37"
+      ],
+      "children": []
+    },
+    {
+      "id": "r09",
+      "label": {
+        "zh": "疑似骨折：剧痛、肢体变形，应立即就医"
+      },
+      "source_ids": [
+        "src27",
+        "src23",
+        "src24"
+      ],
+      "children": []
+    },
+    {
+      "id": "r10",
+      "label": {
+        "zh": "面部或手掌的大伤口，或伤口内嵌有异物"
+      },
+      "source_ids": [
+        "src8",
+        "src10"
+      ],
+      "children": []
+    }
+  ],
+  "causes": [
+    {
+      "id": "c01",
+      "name": {
+        "zh": "表浅割伤或擦伤"
+      },
+      "note": {
+        "zh": "皮肤表层破损，多数可在家处理并在数天内开始愈合。"
+      },
+      "frequency": "common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s02"
+      ],
+      "source_ids": [
+        "src13",
+        "src14",
+        "src15"
+      ]
+    },
+    {
+      "id": "c02",
+      "name": {
+        "zh": "深部伤口或较大裂伤"
+      },
+      "note": {
+        "zh": "伤口很深或较大时可能需要医疗处理，并需留意感染迹象。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s04",
+        "s08",
+        "s05"
+      ],
+      "source_ids": [
+        "src9",
+        "src4",
+        "src18"
+      ]
+    },
+    {
+      "id": "c03",
+      "name": {
+        "zh": "骨折（闭合性或开放性）"
+      },
+      "note": {
+        "zh": "骨骼发生断裂，可由外伤引起；若骨头穿破皮肤则为开放性骨折。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s09",
+        "s10",
+        "s11",
+        "s12"
+      ],
+      "source_ids": [
+        "src21",
+        "src22",
+        "src26",
+        "src27"
+      ]
+    },
+    {
+      "id": "c04",
+      "name": {
+        "zh": "头部外伤"
+      },
+      "note": {
+        "zh": "头皮、颅骨或脑部受到创伤，严重时可伴颅内出血或脑损伤。"
+      },
+      "frequency": "common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s01",
+        "s14",
+        "s07"
+      ],
+      "source_ids": [
+        "src40",
+        "src41",
+        "src42"
+      ]
+    },
+    {
+      "id": "c05",
+      "name": {
+        "zh": "内出血"
+      },
+      "note": {
+        "zh": "血液流失发生在体内，如内部器官受伤时。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s13",
+        "s14"
+      ],
+      "source_ids": [
+        "src16",
+        "src30"
+      ]
+    },
+    {
+      "id": "c06",
+      "name": {
+        "zh": "失血性休克"
+      },
+      "note": {
+        "zh": "大量血液或体液流失导致器官供血供氧不足，属于危及生命的急症。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s13",
+        "s14"
+      ],
+      "source_ids": [
+        "src28",
+        "src29",
+        "src30",
+        "src39"
+      ]
+    },
+    {
+      "id": "c07",
+      "name": {
+        "zh": "颅内出血或脑损伤"
+      },
+      "note": {
+        "zh": "头部外伤可使脑组织或脑周围层次发生出血，严重病例需住院治疗。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s14",
+        "s07"
+      ],
+      "source_ids": [
+        "src17",
+        "src42",
+        "src55"
+      ]
+    },
+    {
+      "id": "c08",
+      "name": {
+        "zh": "脊柱或颈部损伤"
+      },
+      "note": {
+        "zh": "高处坠落或车祸等情况下脊髓也可能受伤，需按脊柱损伤处理。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s07",
+        "s10"
+      ],
+      "source_ids": [
+        "src54",
+        "src53"
+      ]
+    },
+    {
+      "id": "c09",
+      "name": {
+        "zh": "凝血异常相关出血"
+      },
+      "note": {
+        "zh": "血小板或凝血因子不足、功能异常时可出现止血困难。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s01",
+        "s02"
+      ],
+      "source_ids": [
+        "src19",
+        "src20"
+      ]
+    },
+    {
+      "id": "c10",
+      "name": {
+        "zh": "人或动物咬伤"
+      },
+      "note": {
+        "zh": "被人或野生动物咬伤的伤口可能需要医疗评估。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s03",
+        "s05"
+      ],
+      "source_ids": [
+        "src12"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "src1",
+      "title": "Cuts and grazes - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/cuts-and-grazes/",
+      "quote": "the blood comes out in spurts and is bright red and hard to control",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src2",
+      "title": "Cuts and grazes - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/cuts-and-grazes/",
+      "quote": "If blood comes through the bandage or cloth, apply another bandage or cloth on top to put pressure on the wound.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src3",
+      "title": "Cuts and grazes - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/cuts-and-grazes/",
+      "quote": "Check the wound and make sure there's nothing stuck in it.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src4",
+      "title": "Cuts and grazes - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/cuts-and-grazes/",
+      "quote": "a cut is larger than around 5cm (2 inches)",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src5",
+      "title": "Cuts and grazes - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/cuts-and-grazes/",
+      "quote": "a cut is swollen, red and getting more painful or pus is coming out of it",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src6",
+      "title": "Cuts and grazes - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/cuts-and-grazes/",
+      "quote": "you've cut yourself and also feel generally unwell or have a high temperature",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src7",
+      "title": "Cuts and grazes - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/cuts-and-grazes/",
+      "quote": "you lose feeling near the wound or have trouble moving it",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src8",
+      "title": "Cuts and grazes - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/cuts-and-grazes/",
+      "quote": "you have a bad cut on your face or the palm of your hand",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src9",
+      "title": "Cuts and grazes - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/cuts-and-grazes/",
+      "quote": "the wound is very large or deep",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src10",
+      "title": "Cuts and grazes - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/cuts-and-grazes/",
+      "quote": "there's something stuck in the cut, such as a shard of glass – do not try to take it out yourself",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src11",
+      "title": "Cuts and grazes - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/cuts-and-grazes/",
+      "quote": "you have a cut and cannot stop the bleeding",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src12",
+      "title": "Cuts and grazes - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/cuts-and-grazes/",
+      "quote": "you were bitten by a person or a wild or stray animal",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src13",
+      "title": "Cuts and grazes - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/cuts-and-grazes/",
+      "quote": "Most cuts and grazes can be treated at home and will start to heal in a few days.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src14",
+      "title": "Hemorrhage | Bleeding | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2024",
+      "url": "https://medlineplus.gov/bleeding.html",
+      "quote": "Bleeding is the loss of blood .",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src15",
+      "title": "Hemorrhage | Bleeding | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2024",
+      "url": "https://medlineplus.gov/bleeding.html",
+      "quote": "It can be external, or outside the body, like when you get a cut or wound .",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src16",
+      "title": "Hemorrhage | Bleeding | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2024",
+      "url": "https://medlineplus.gov/bleeding.html",
+      "quote": "It can also be internal, or inside the body, like when you have an injury to an internal organ.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src17",
+      "title": "Hemorrhage | Bleeding | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2024",
+      "url": "https://medlineplus.gov/bleeding.html",
+      "quote": "Some strokes are caused by bleeding in the brain.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src18",
+      "title": "Hemorrhage | Bleeding | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2024",
+      "url": "https://medlineplus.gov/bleeding.html",
+      "quote": "Severe bleeding may require first aid or a trip to the emergency room .",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src19",
+      "title": "Hemorrhage | Bleeding | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2024",
+      "url": "https://medlineplus.gov/bleeding.html",
+      "quote": "Your blood may not form clots normally, known as a bleeding disorder .",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src20",
+      "title": "Hemorrhage | Bleeding | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2024",
+      "url": "https://medlineplus.gov/bleeding.html",
+      "quote": "Some people have a problem with clotting, due to another medical condition or an inherited disease.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src21",
+      "title": "Fracture | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2024",
+      "url": "https://medlineplus.gov/fractures.html",
+      "quote": "A fracture is a break in a bone.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src22",
+      "title": "Fracture | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2024",
+      "url": "https://medlineplus.gov/fractures.html",
+      "quote": "Fractures are usually caused by injuries.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src23",
+      "title": "Fracture | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2024",
+      "url": "https://medlineplus.gov/fractures.html",
+      "quote": "Intense pain",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src24",
+      "title": "Fracture | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2024",
+      "url": "https://medlineplus.gov/fractures.html",
+      "quote": "Deformity, for example a limb that looks out of place",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src25",
+      "title": "Fracture | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2024",
+      "url": "https://medlineplus.gov/fractures.html",
+      "quote": "Swelling, bruising, or tenderness around the injury",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src26",
+      "title": "Fracture | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2024",
+      "url": "https://medlineplus.gov/fractures.html",
+      "quote": "Whether the bone breaks through the skin; if it does, it's called an open (or compound) fracture.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src27",
+      "title": "Fracture | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2024",
+      "url": "https://medlineplus.gov/fractures.html",
+      "quote": "If you think that you may have broken a bone, get medical care right away.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src28",
+      "title": "Shock | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/shock.html",
+      "quote": "Shock happens when not enough blood and oxygen can get to your organs and tissues.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src29",
+      "title": "Shock | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/shock.html",
+      "quote": "Hypovolemic shock happens when you lose a lot of blood or fluids.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src30",
+      "title": "Shock | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/shock.html",
+      "quote": "Causes include internal or external bleeding, dehydration, burns, and severe vomiting and/or diarrhea.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src31",
+      "title": "Shock | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/shock.html",
+      "quote": "Confusion or lack of alertness",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src32",
+      "title": "Shock | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/shock.html",
+      "quote": "Loss of consciousness",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src33",
+      "title": "Shock | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/shock.html",
+      "quote": "Sudden and ongoing rapid heartbeat",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src34",
+      "title": "Shock | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/shock.html",
+      "quote": "Sweating",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src35",
+      "title": "Shock | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/shock.html",
+      "quote": "Pale skin",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src36",
+      "title": "Shock | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/shock.html",
+      "quote": "A weak pulse",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src37",
+      "title": "Shock | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/shock.html",
+      "quote": "Rapid breathing",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src38",
+      "title": "Shock | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/shock.html",
+      "quote": "Cool hands and feet",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src39",
+      "title": "Shock | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/shock.html",
+      "quote": "Shock is a life-threatening medical emergency and it is important to get help right away.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src40",
+      "title": "Head injury - first aid: MedlinePlus Medical Encyclopedia",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/ency/article/000028.htm",
+      "quote": "A head injury is any trauma to the scalp, skull, or brain.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src41",
+      "title": "Head injury - first aid: MedlinePlus Medical Encyclopedia",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/ency/article/000028.htm",
+      "quote": "A head injury is a common reason for an emergency room visit.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src42",
+      "title": "Head injury - first aid: MedlinePlus Medical Encyclopedia",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/ency/article/000028.htm",
+      "quote": "Head injuries may cause bleeding in the brain tissue and the layers that surround the brain (subarachnoid hemorrhage, subdural hematoma, epidural hematoma).",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src43",
+      "title": "Head injury - first aid: MedlinePlus Medical Encyclopedia",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/ency/article/000028.htm",
+      "quote": "Becomes very sleepy",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src44",
+      "title": "Head injury - first aid: MedlinePlus Medical Encyclopedia",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/ency/article/000028.htm",
+      "quote": "Behaves abnormally, or has speech that does not make sense",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src45",
+      "title": "Head injury - first aid: MedlinePlus Medical Encyclopedia",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/ency/article/000028.htm",
+      "quote": "Develops a severe headache or stiff neck",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src46",
+      "title": "Head injury - first aid: MedlinePlus Medical Encyclopedia",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/ency/article/000028.htm",
+      "quote": "Has a seizure",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src47",
+      "title": "Head injury - first aid: MedlinePlus Medical Encyclopedia",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/ency/article/000028.htm",
+      "quote": "Has pupils (the dark central part of the eye) of unequal sizes",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src48",
+      "title": "Head injury - first aid: MedlinePlus Medical Encyclopedia",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/ency/article/000028.htm",
+      "quote": "Is unable to move all or part of an arm or leg",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src49",
+      "title": "Head injury - first aid: MedlinePlus Medical Encyclopedia",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/ency/article/000028.htm",
+      "quote": "Loses consciousness, even briefly",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src50",
+      "title": "Head injury - first aid: MedlinePlus Medical Encyclopedia",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/ency/article/000028.htm",
+      "quote": "Vomits more than once",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src51",
+      "title": "Head injury - first aid: MedlinePlus Medical Encyclopedia",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/ency/article/000028.htm",
+      "quote": "There is severe head or face bleeding.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src52",
+      "title": "Head injury - first aid: MedlinePlus Medical Encyclopedia",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/ency/article/000028.htm",
+      "quote": "The person is confused, tired, or unconscious.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src53",
+      "title": "Head injury - first aid: MedlinePlus Medical Encyclopedia",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/ency/article/000028.htm",
+      "quote": "You suspect a serious head or neck injury , or the person develops any signs or symptoms of a serious head injury.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src54",
+      "title": "Head injury - first aid: MedlinePlus Medical Encyclopedia",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/ency/article/000028.htm",
+      "quote": "The spinal cord is also likely to be injured from falls from a significant height or ejection from a vehicle.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src55",
+      "title": "Head injury - first aid: MedlinePlus Medical Encyclopedia",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/ency/article/000028.htm",
+      "quote": "A serious head injury that involves bleeding or brain damage must be treated in a hospital.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    }
+  ],
+  "children_reserved": true
+}

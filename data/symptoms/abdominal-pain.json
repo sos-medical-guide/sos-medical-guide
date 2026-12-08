@@ -1,0 +1,1259 @@
+{
+  "schema_version": 1,
+  "id": "abdominal-pain",
+  "name": {
+    "zh": "腹痛"
+  },
+  "intro": {
+    "zh": "这里整理成人腹痛的常见特征、需要立即求助的情形以及公开资料中提到的可能原因。本页仅为公开资料摘录，不用于自我诊断，也不能替代医疗评估。"
+  },
+  "symptoms": [
+    {
+      "id": "s01",
+      "label": {
+        "zh": "上腹部疼痛或烧灼感"
+      },
+      "source_ids": [
+        "src2",
+        "src38",
+        "src39"
+      ],
+      "children": []
+    },
+    {
+      "id": "s02",
+      "label": {
+        "zh": "右下腹疼痛"
+      },
+      "source_ids": [
+        "src5",
+        "src47"
+      ],
+      "children": []
+    },
+    {
+      "id": "s03",
+      "label": {
+        "zh": "疼痛从肚脐周围转移到右下腹"
+      },
+      "source_ids": [
+        "src17"
+      ],
+      "children": []
+    },
+    {
+      "id": "s04",
+      "label": {
+        "zh": "活动、咳嗽或按压时疼痛加重"
+      },
+      "source_ids": [
+        "src18"
+      ],
+      "children": []
+    },
+    {
+      "id": "s05",
+      "label": {
+        "zh": "恶心、呕吐或食欲不振"
+      },
+      "source_ids": [
+        "src19",
+        "src4"
+      ],
+      "children": []
+    },
+    {
+      "id": "s06",
+      "label": {
+        "zh": "腹胀、放屁增多"
+      },
+      "source_ids": [
+        "src1"
+      ],
+      "children": []
+    },
+    {
+      "id": "s07",
+      "label": {
+        "zh": "水样便或腹泻"
+      },
+      "source_ids": [
+        "src4"
+      ],
+      "children": []
+    },
+    {
+      "id": "s08",
+      "label": {
+        "zh": "排便困难或排便次数减少"
+      },
+      "source_ids": [
+        "src3"
+      ],
+      "children": []
+    },
+    {
+      "id": "s09",
+      "label": {
+        "zh": "疼痛波及上腹、右肋下或两侧、背部"
+      },
+      "source_ids": [
+        "src14",
+        "src24"
+      ],
+      "children": []
+    },
+    {
+      "id": "s10",
+      "label": {
+        "zh": "剧烈、尖锐或刀割样疼痛，可阵发性加重"
+      },
+      "source_ids": [
+        "src29",
+        "src28",
+        "src44"
+      ],
+      "children": []
+    },
+    {
+      "id": "s11",
+      "label": {
+        "zh": "疼痛向下延伸至腹股沟，或伴尿频"
+      },
+      "source_ids": [
+        "src13",
+        "src45"
+      ],
+      "children": []
+    },
+    {
+      "id": "s12",
+      "label": {
+        "zh": "发热或寒战"
+      },
+      "source_ids": [
+        "src31",
+        "src27"
+      ],
+      "children": []
+    },
+    {
+      "id": "s13",
+      "label": {
+        "zh": "弯腰或屈膝时疼痛减轻"
+      },
+      "source_ids": [
+        "src30"
+      ],
+      "children": []
+    },
+    {
+      "id": "s14",
+      "label": {
+        "zh": "皮肤或眼白发黄（黄疸）"
+      },
+      "source_ids": [
+        "src26"
+      ],
+      "children": []
+    }
+  ],
+  "red_flags": [
+    {
+      "id": "r01",
+      "label": {
+        "zh": "突发剧烈腹痛"
+      },
+      "source_ids": [
+        "src6",
+        "src58"
+      ],
+      "children": []
+    },
+    {
+      "id": "r02",
+      "label": {
+        "zh": "呕血，或呕吐物呈绿色、咖啡渣样"
+      },
+      "source_ids": [
+        "src7"
+      ],
+      "children": []
+    },
+    {
+      "id": "r03",
+      "label": {
+        "zh": "大量便血，或黑便、黏稠便"
+      },
+      "source_ids": [
+        "src8"
+      ],
+      "children": []
+    },
+    {
+      "id": "r04",
+      "label": {
+        "zh": "完全无法排尿，或无法排便排气"
+      },
+      "source_ids": [
+        "src9",
+        "src10",
+        "src60"
+      ],
+      "children": []
+    },
+    {
+      "id": "r05",
+      "label": {
+        "zh": "皮疹按压后不褪色"
+      },
+      "source_ids": [
+        "src11"
+      ],
+      "children": []
+    },
+    {
+      "id": "r06",
+      "label": {
+        "zh": "呼吸困难"
+      },
+      "source_ids": [
+        "src12"
+      ],
+      "children": []
+    },
+    {
+      "id": "r07",
+      "label": {
+        "zh": "意识模糊或反应异常"
+      },
+      "source_ids": [
+        "src37"
+      ],
+      "children": []
+    },
+    {
+      "id": "r08",
+      "label": {
+        "zh": "腹部僵硬、发硬且按压疼痛"
+      },
+      "source_ids": [
+        "src59"
+      ],
+      "children": []
+    },
+    {
+      "id": "r09",
+      "label": {
+        "zh": "疑似宫外孕破裂：突发剧烈腹痛、头晕或晕厥、面色苍白"
+      },
+      "source_ids": [
+        "src50",
+        "src51",
+        "src52"
+      ],
+      "children": []
+    },
+    {
+      "id": "r10",
+      "label": {
+        "zh": "疑似腹主动脉瘤破裂：突发剧烈腰腹痛、皮肤苍白或意识丧失"
+      },
+      "source_ids": [
+        "src55",
+        "src57",
+        "src56"
+      ],
+      "children": []
+    }
+  ],
+  "causes": [
+    {
+      "id": "c01",
+      "name": {
+        "zh": "阑尾炎"
+      },
+      "note": {
+        "zh": "阑尾感染并肿胀引起的腹痛，常从肚脐周围开始并转移到右下腹。"
+      },
+      "frequency": "common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s02",
+        "s03",
+        "s04",
+        "s05"
+      ],
+      "source_ids": [
+        "src20",
+        "src21",
+        "src17",
+        "src22"
+      ]
+    },
+    {
+      "id": "c02",
+      "name": {
+        "zh": "胆囊结石与胆道疾病"
+      },
+      "note": {
+        "zh": "胆囊或胆管内的结石可阻塞胆汁流出，引起右上腹或中上腹疼痛。"
+      },
+      "frequency": "common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s09",
+        "s10",
+        "s14",
+        "s05"
+      ],
+      "source_ids": [
+        "src23",
+        "src24",
+        "src14",
+        "src26"
+      ]
+    },
+    {
+      "id": "c03",
+      "name": {
+        "zh": "急性胰腺炎"
+      },
+      "note": {
+        "zh": "胰腺突然发炎肿胀，疼痛常波及背部，弯腰或屈膝可稍缓解。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s09",
+        "s10",
+        "s12",
+        "s13"
+      ],
+      "source_ids": [
+        "src34",
+        "src29",
+        "src30",
+        "src31"
+      ]
+    },
+    {
+      "id": "c04",
+      "name": {
+        "zh": "急性胃肠炎或食物中毒"
+      },
+      "note": {
+        "zh": "肠道感染或进食受污染食物后出现水样便、恶心与呕吐。"
+      },
+      "frequency": "common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s07",
+        "s05"
+      ],
+      "source_ids": [
+        "src36",
+        "src4"
+      ]
+    },
+    {
+      "id": "c05",
+      "name": {
+        "zh": "胃溃疡（消化性溃疡）"
+      },
+      "note": {
+        "zh": "胃黏膜破损形成的溃疡，常表现为上腹烧灼样疼痛，夜间更明显。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s01",
+        "s05"
+      ],
+      "source_ids": [
+        "src38",
+        "src39",
+        "src40",
+        "src41",
+        "src42"
+      ]
+    },
+    {
+      "id": "c06",
+      "name": {
+        "zh": "肾结石"
+      },
+      "note": {
+        "zh": "肾脏内形成的硬块，移动时可引起腰腹至腹股沟的剧烈绞痛。"
+      },
+      "frequency": "common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s11",
+        "s10",
+        "s12"
+      ],
+      "source_ids": [
+        "src46",
+        "src43",
+        "src44",
+        "src13"
+      ]
+    },
+    {
+      "id": "c07",
+      "name": {
+        "zh": "宫外孕"
+      },
+      "note": {
+        "zh": "受精卵在子宫外着床（多在输卵管），可出现单侧下腹痛与阴道出血。"
+      },
+      "frequency": "less_common",
+      "ratio": {
+        "value": "1 in every 90 pregnancies",
+        "population": "在英国，约每 90 次妊娠中有 1 次为宫外孕",
+        "source_id": "src53",
+        "quote": "In the UK, around 1 in every 90 pregnancies is ectopic."
+      },
+      "supporting_symptoms": [
+        "s02",
+        "s05"
+      ],
+      "source_ids": [
+        "src49",
+        "src47",
+        "src48"
+      ]
+    },
+    {
+      "id": "c08",
+      "name": {
+        "zh": "腹主动脉瘤"
+      },
+      "note": {
+        "zh": "主动脉向外膨出，增大时可出现腹部或背部疼痛、腹部搏动感。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s09"
+      ],
+      "source_ids": [
+        "src54",
+        "src55"
+      ]
+    },
+    {
+      "id": "c09",
+      "name": {
+        "zh": "肠梗阻"
+      },
+      "note": {
+        "zh": "肠内容物通过受阻，可出现腹痛、腹胀和停止排气排便。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s07",
+        "s08"
+      ],
+      "source_ids": [
+        "src61",
+        "src62",
+        "src64"
+      ]
+    },
+    {
+      "id": "c10",
+      "name": {
+        "zh": "肠胀气或便秘"
+      },
+      "note": {
+        "zh": "肠道气体积聚或排便困难，可与腹痛同时出现。"
+      },
+      "frequency": "common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s06",
+        "s08"
+      ],
+      "source_ids": [
+        "src15",
+        "src16",
+        "src1",
+        "src3"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "src1",
+      "title": "Stomach ache - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/symptoms/stomach-ache/",
+      "quote": "Feeling bloated, farting (flatulence) a lot",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src2",
+      "title": "Stomach ache - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/symptoms/stomach-ache/",
+      "quote": "Feeling full and bloated after eating, heartburn, feeling sick",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src3",
+      "title": "Stomach ache - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/symptoms/stomach-ache/",
+      "quote": "Finding it hard to poo, or not pooing as often",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src4",
+      "title": "Stomach ache - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/symptoms/stomach-ache/",
+      "quote": "Watery poo, feeling sick, vomiting",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src5",
+      "title": "Stomach ache - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/symptoms/stomach-ache/",
+      "quote": "Pain in the lower right side of your tummy",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src6",
+      "title": "Stomach ache - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/symptoms/stomach-ache/",
+      "quote": "it started suddenly and is severe",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src7",
+      "title": "Stomach ache - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/symptoms/stomach-ache/",
+      "quote": "you're vomiting blood or your vomit looks green or like ground coffee",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src8",
+      "title": "Stomach ache - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/symptoms/stomach-ache/",
+      "quote": "there is a lot of blood coming from your bottom or your poo is black and sticky",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src9",
+      "title": "Stomach ache - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/symptoms/stomach-ache/",
+      "quote": "you cannot pee at all",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src10",
+      "title": "Stomach ache - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/symptoms/stomach-ache/",
+      "quote": "you cannot poo or fart at all",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src11",
+      "title": "Stomach ache - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/symptoms/stomach-ache/",
+      "quote": "spots or a rash that does not fade when you press it (the rash may be harder to see on brown or black skin)",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src12",
+      "title": "Stomach ache - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/symptoms/stomach-ache/",
+      "quote": "you're struggling to breathe",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src13",
+      "title": "Stomach ache - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/symptoms/stomach-ache/",
+      "quote": "Bad, ongoing pain that can go down to your groin, nausea, pain when peeing",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src14",
+      "title": "Stomach ache - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/symptoms/stomach-ache/",
+      "quote": "Severe pain that lasts up to 8 hours in the centre of your tummy or just under your ribs on the right side",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src15",
+      "title": "Stomach ache - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/symptoms/stomach-ache/",
+      "quote": "Trapped wind",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src16",
+      "title": "Stomach ache - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/symptoms/stomach-ache/",
+      "quote": "Constipation",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src17",
+      "title": "Appendicitis - NHS",
+      "org": "NHS",
+      "year": "2024",
+      "url": "https://www.nhs.uk/conditions/appendicitis/",
+      "quote": "After a few hours the pain usually moves to the lower right side of your abdomen, and gets worse.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src18",
+      "title": "Appendicitis - NHS",
+      "org": "NHS",
+      "year": "2024",
+      "url": "https://www.nhs.uk/conditions/appendicitis/",
+      "quote": "The pain may feel worse when you move, cough or press on the area.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src19",
+      "title": "Appendicitis - NHS",
+      "org": "NHS",
+      "year": "2024",
+      "url": "https://www.nhs.uk/conditions/appendicitis/",
+      "quote": "feeling or being sick, or loss of appetite",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src20",
+      "title": "Appendicitis - NHS",
+      "org": "NHS",
+      "year": "2024",
+      "url": "https://www.nhs.uk/conditions/appendicitis/",
+      "quote": "Appendicitis is common.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src21",
+      "title": "Appendicitis - NHS",
+      "org": "NHS",
+      "year": "2024",
+      "url": "https://www.nhs.uk/conditions/appendicitis/",
+      "quote": "Appendicitis happens when your appendix becomes infected and swollen.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src22",
+      "title": "Appendicitis - NHS",
+      "org": "NHS",
+      "year": "2024",
+      "url": "https://www.nhs.uk/conditions/appendicitis/",
+      "quote": "If appendicitis is not treated quickly, your appendix can burst.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src23",
+      "title": "Gallstones - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/gallstones/",
+      "quote": "Gallstones are common and often do not cause symptoms.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src24",
+      "title": "Gallstones - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/gallstones/",
+      "quote": "be in the middle of your tummy, or just under your ribs on the right side",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src25",
+      "title": "Gallstones - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/gallstones/",
+      "quote": "you have pain that spreads from your tummy to your back, and are being sick",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src26",
+      "title": "Gallstones - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/gallstones/",
+      "quote": "your skin or the white part of your eyes looks yellow",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src27",
+      "title": "Gallstones - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/gallstones/",
+      "quote": "your temperature is very high, or you feel hot, cold or shivery",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src28",
+      "title": "Gallstones - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/gallstones/",
+      "quote": "last longer than 30 minutes, and up to several hours",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src29",
+      "title": "Acute pancreatitis - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/pancreatitis/",
+      "quote": "be severe, sharp or knife-like",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src30",
+      "title": "Acute pancreatitis - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/pancreatitis/",
+      "quote": "feel better when you lean forward or bring your knees to your chest (fetal position)",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src31",
+      "title": "Acute pancreatitis - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/pancreatitis/",
+      "quote": "You may also have a high temperature and feel sick or be sick (nausea and vomiting).",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src32",
+      "title": "Acute pancreatitis - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/pancreatitis/",
+      "quote": "the pain is spreading to your back",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src33",
+      "title": "Acute pancreatitis - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/pancreatitis/",
+      "quote": "you have a fast heartbeat or difficulty breathing",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src34",
+      "title": "Acute pancreatitis - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/pancreatitis/",
+      "quote": "Acute pancreatitis is a serious condition where your pancreas suddenly becomes swollen and painful (inflamed).",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src35",
+      "title": "Acute pancreatitis - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/pancreatitis/",
+      "quote": "gallstones – which can block the opening of the pancreas",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src36",
+      "title": "Diarrhoea and vomiting - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/conditions/gastroenteritis/",
+      "quote": "Diarrhoea and vomiting are common in adults, children and babies.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src37",
+      "title": "Diarrhoea and vomiting - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/conditions/gastroenteritis/",
+      "quote": "are confused or not responding as usual",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src38",
+      "title": "Stomach ulcer - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/peptic-ulcer/",
+      "quote": "is usually in the upper part of your tummy",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src39",
+      "title": "Stomach ulcer - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/peptic-ulcer/",
+      "quote": "may feel like burning",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src40",
+      "title": "Stomach ulcer - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/peptic-ulcer/",
+      "quote": "is often worse at night",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src41",
+      "title": "Stomach ulcer - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/peptic-ulcer/",
+      "quote": "infection with helicobacter pylori (H pylori) bacteria",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src42",
+      "title": "Stomach ulcer - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/peptic-ulcer/",
+      "quote": "regular use of anti-inflammatory painkillers ( NSAIDs ), such as ibuprofen",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src43",
+      "title": "Kidney stones - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/kidney-stones/",
+      "quote": "usually starts in the side of your tummy (abdomen) or lower back",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src44",
+      "title": "Kidney stones - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/kidney-stones/",
+      "quote": "may come and go – there may be periods when it's very severe, and periods when it's less painful or the pain goes away",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src45",
+      "title": "Kidney stones - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/kidney-stones/",
+      "quote": "needing to pee often",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src46",
+      "title": "Kidney stones - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/kidney-stones/",
+      "quote": "Small kidney stones are common and unlikely to cause any symptoms.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src47",
+      "title": "Ectopic pregnancy - NHS",
+      "org": "NHS",
+      "year": "2022",
+      "url": "https://www.nhs.uk/conditions/ectopic-pregnancy/",
+      "quote": "tummy pain low down on one side",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src48",
+      "title": "Ectopic pregnancy - NHS",
+      "org": "NHS",
+      "year": "2022",
+      "url": "https://www.nhs.uk/conditions/ectopic-pregnancy/",
+      "quote": "vaginal bleeding or a brown watery discharge",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src49",
+      "title": "Ectopic pregnancy - NHS",
+      "org": "NHS",
+      "year": "2022",
+      "url": "https://www.nhs.uk/conditions/ectopic-pregnancy/",
+      "quote": "An ectopic pregnancy is when a fertilised egg implants itself outside of the womb, usually in one of the fallopian tubes.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src50",
+      "title": "Ectopic pregnancy - NHS",
+      "org": "NHS",
+      "year": "2022",
+      "url": "https://www.nhs.uk/conditions/ectopic-pregnancy/",
+      "quote": "a sharp, sudden and intense pain in your tummy",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src51",
+      "title": "Ectopic pregnancy - NHS",
+      "org": "NHS",
+      "year": "2022",
+      "url": "https://www.nhs.uk/conditions/ectopic-pregnancy/",
+      "quote": "feeling very dizzy or fainting",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src52",
+      "title": "Ectopic pregnancy - NHS",
+      "org": "NHS",
+      "year": "2022",
+      "url": "https://www.nhs.uk/conditions/ectopic-pregnancy/",
+      "quote": "looking very pale",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src53",
+      "title": "Ectopic pregnancy - NHS",
+      "org": "NHS",
+      "year": "2022",
+      "url": "https://www.nhs.uk/conditions/ectopic-pregnancy/",
+      "quote": "In the UK, around 1 in every 90 pregnancies is ectopic.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src54",
+      "title": "Abdominal aortic aneurysm - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/conditions/abdominal-aortic-aneurysm/",
+      "quote": "tummy or back pain",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src55",
+      "title": "Abdominal aortic aneurysm - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/conditions/abdominal-aortic-aneurysm/",
+      "quote": "have sudden, severe pain in your tummy or back",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src56",
+      "title": "Abdominal aortic aneurysm - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/conditions/abdominal-aortic-aneurysm/",
+      "quote": "lose consciousness",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src57",
+      "title": "Abdominal aortic aneurysm - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/conditions/abdominal-aortic-aneurysm/",
+      "quote": "have pale or grey skin (on brown or black skin this may be easier to see on the palms of the hands or soles of the feet)",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src58",
+      "title": "Abdominal Pain | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/abdominalpain.html",
+      "quote": "You have abdominal pain that is sudden and sharp",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src59",
+      "title": "Abdominal Pain | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/abdominalpain.html",
+      "quote": "Your abdomen is stiff, hard and tender to touch",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src60",
+      "title": "Abdominal Pain | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/abdominalpain.html",
+      "quote": "You can't move your bowels, especially if you're also vomiting",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src61",
+      "title": "Intestinal obstruction and Ileus: MedlinePlus Medical Encyclopedia",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2026",
+      "url": "https://medlineplus.gov/ency/article/000260.htm",
+      "quote": "Intestinal obstruction is a partial or complete blockage of the bowel.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src62",
+      "title": "Intestinal obstruction and Ileus: MedlinePlus Medical Encyclopedia",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2026",
+      "url": "https://medlineplus.gov/ency/article/000260.htm",
+      "quote": "Abdominal swelling (distention)",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src63",
+      "title": "Intestinal obstruction and Ileus: MedlinePlus Medical Encyclopedia",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2026",
+      "url": "https://medlineplus.gov/ency/article/000260.htm",
+      "quote": "Inability to pass gas",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src64",
+      "title": "Intestinal obstruction and Ileus: MedlinePlus Medical Encyclopedia",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2026",
+      "url": "https://medlineplus.gov/ency/article/000260.htm",
+      "quote": "Cannot pass stool or gas",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    }
+  ],
+  "children_reserved": true
+}

@@ -1,0 +1,1224 @@
+{
+  "schema_version": 1,
+  "id": "fever",
+  "name": {
+    "zh": "发热"
+  },
+  "intro": {
+    "zh": "这里整理成人发热的常见特征、需要立即求助的情形以及公开资料中提到的可能原因；婴幼儿发热需另行就医。本页仅为公开资料摘录，不用于自我诊断，也不能替代医疗评估。"
+  },
+  "symptoms": [
+    {
+      "id": "s01",
+      "label": {
+        "zh": "体温计读数达到或超过 38C"
+      },
+      "source_ids": [
+        "src1",
+        "src4"
+      ],
+      "children": []
+    },
+    {
+      "id": "s02",
+      "label": {
+        "zh": "胸口或背部摸起来比平时热"
+      },
+      "source_ids": [
+        "src2"
+      ],
+      "children": []
+    },
+    {
+      "id": "s03",
+      "label": {
+        "zh": "忽冷忽热、寒战"
+      },
+      "source_ids": [
+        "src3",
+        "src49"
+      ],
+      "children": []
+    },
+    {
+      "id": "s04",
+      "label": {
+        "zh": "出汗、皮肤发热发红"
+      },
+      "source_ids": [
+        "src3",
+        "src18"
+      ],
+      "children": []
+    },
+    {
+      "id": "s05",
+      "label": {
+        "zh": "头痛且逐渐加重"
+      },
+      "source_ids": [
+        "src37",
+        "src36"
+      ],
+      "children": []
+    },
+    {
+      "id": "s06",
+      "label": {
+        "zh": "肌肉酸痛或关节痛"
+      },
+      "source_ids": [
+        "src29",
+        "src23"
+      ],
+      "children": []
+    },
+    {
+      "id": "s07",
+      "label": {
+        "zh": "乏力、困倦"
+      },
+      "source_ids": [
+        "src20"
+      ],
+      "children": []
+    },
+    {
+      "id": "s08",
+      "label": {
+        "zh": "恶心、呕吐、腹痛或腹泻"
+      },
+      "source_ids": [
+        "src21"
+      ],
+      "children": []
+    },
+    {
+      "id": "s09",
+      "label": {
+        "zh": "食欲不振"
+      },
+      "source_ids": [
+        "src22"
+      ],
+      "children": []
+    },
+    {
+      "id": "s10",
+      "label": {
+        "zh": "眼后疼痛"
+      },
+      "source_ids": [
+        "src28"
+      ],
+      "children": []
+    },
+    {
+      "id": "s11",
+      "label": {
+        "zh": "身上出现扁平或稍凸起的斑疹"
+      },
+      "source_ids": [
+        "src32"
+      ],
+      "children": []
+    },
+    {
+      "id": "s12",
+      "label": {
+        "zh": "淋巴结肿大"
+      },
+      "source_ids": [
+        "src31"
+      ],
+      "children": []
+    },
+    {
+      "id": "s13",
+      "label": {
+        "zh": "咽痛、咳嗽或呼吸困难"
+      },
+      "source_ids": [
+        "src25",
+        "src38"
+      ],
+      "children": []
+    },
+    {
+      "id": "s14",
+      "label": {
+        "zh": "皮肤或眼白发黄（黄疸）"
+      },
+      "source_ids": [
+        "src24"
+      ],
+      "children": []
+    }
+  ],
+  "red_flags": [
+    {
+      "id": "r01",
+      "label": {
+        "zh": "意识模糊或言语含糊"
+      },
+      "source_ids": [
+        "src44",
+        "src48"
+      ],
+      "children": []
+    },
+    {
+      "id": "r02",
+      "label": {
+        "zh": "皮疹按压后不褪色"
+      },
+      "source_ids": [
+        "src54",
+        "src45"
+      ],
+      "children": []
+    },
+    {
+      "id": "r03",
+      "label": {
+        "zh": "呼吸困难或呼吸非常快"
+      },
+      "source_ids": [
+        "src52",
+        "src56"
+      ],
+      "children": []
+    },
+    {
+      "id": "r04",
+      "label": {
+        "zh": "皮肤、口唇发青、苍白或出现花斑"
+      },
+      "source_ids": [
+        "src51",
+        "src57"
+      ],
+      "children": []
+    },
+    {
+      "id": "r05",
+      "label": {
+        "zh": "颈部僵硬且无法直视强光"
+      },
+      "source_ids": [
+        "src41"
+      ],
+      "children": []
+    },
+    {
+      "id": "r06",
+      "label": {
+        "zh": "首次发作的抽搐"
+      },
+      "source_ids": [
+        "src42"
+      ],
+      "children": []
+    },
+    {
+      "id": "r07",
+      "label": {
+        "zh": "非常剧烈的头痛"
+      },
+      "source_ids": [
+        "src43"
+      ],
+      "children": []
+    },
+    {
+      "id": "r08",
+      "label": {
+        "zh": "体温极高或极低"
+      },
+      "source_ids": [
+        "src53"
+      ],
+      "children": []
+    },
+    {
+      "id": "r09",
+      "label": {
+        "zh": "旅行后出现重症登革热表现（剧烈腹痛、反复呕吐、出血等）"
+      },
+      "source_ids": [
+        "src35",
+        "src33",
+        "src34"
+      ],
+      "children": []
+    },
+    {
+      "id": "r10",
+      "label": {
+        "zh": "失去意识或警觉性改变"
+      },
+      "source_ids": [
+        "src60",
+        "src61"
+      ],
+      "children": []
+    }
+  ],
+  "causes": [
+    {
+      "id": "c01",
+      "name": {
+        "zh": "病毒感染（如感冒、流感）"
+      },
+      "note": {
+        "zh": "身体对抗病毒感染时出现的发热，常伴其他感冒或流感症状。"
+      },
+      "frequency": "common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s03",
+        "s05",
+        "s06",
+        "s13"
+      ],
+      "source_ids": [
+        "src5",
+        "src8"
+      ]
+    },
+    {
+      "id": "c02",
+      "name": {
+        "zh": "细菌感染"
+      },
+      "note": {
+        "zh": "细菌感染是最常见的发热原因之一，发热有助抑制病原体生存。"
+      },
+      "frequency": "common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s03",
+        "s05"
+      ],
+      "source_ids": [
+        "src7",
+        "src8"
+      ]
+    },
+    {
+      "id": "c03",
+      "name": {
+        "zh": "疟疾（旅行相关）"
+      },
+      "note": {
+        "zh": "按蚊叮咬传播的严重感染，在流行地区常见，旅行归来后出现发热需尽快就医。"
+      },
+      "frequency": "common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s03",
+        "s05",
+        "s08",
+        "s14"
+      ],
+      "source_ids": [
+        "src15",
+        "src16",
+        "src17",
+        "src26"
+      ]
+    },
+    {
+      "id": "c04",
+      "name": {
+        "zh": "登革热（旅行相关）"
+      },
+      "note": {
+        "zh": "伊蚊叮咬传播的病毒感染，可出现高热、眼后痛、肌肉关节痛与皮疹。"
+      },
+      "frequency": "common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s05",
+        "s06",
+        "s11",
+        "s12"
+      ],
+      "source_ids": [
+        "src27",
+        "src28",
+        "src29"
+      ]
+    },
+    {
+      "id": "c05",
+      "name": {
+        "zh": "脑膜炎"
+      },
+      "note": {
+        "zh": "覆盖脑和脊髓的保护层发生感染，可迅速进展为危重情况。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s05",
+        "s10",
+        "s13"
+      ],
+      "source_ids": [
+        "src46",
+        "src47",
+        "src37"
+      ]
+    },
+    {
+      "id": "c06",
+      "name": {
+        "zh": "脓毒症"
+      },
+      "note": {
+        "zh": "机体对感染的严重反应，可危及生命并需要紧急住院治疗。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s03",
+        "s13"
+      ],
+      "source_ids": [
+        "src55",
+        "src48",
+        "src53"
+      ]
+    },
+    {
+      "id": "c07",
+      "name": {
+        "zh": "肺炎"
+      },
+      "note": {
+        "zh": "肺部炎症，多由细菌或病毒感染引起，可伴咳嗽与呼吸困难。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s03",
+        "s13"
+      ],
+      "source_ids": [
+        "src58",
+        "src59"
+      ]
+    },
+    {
+      "id": "c08",
+      "name": {
+        "zh": "热相关疾病（中暑、热衰竭）"
+      },
+      "note": {
+        "zh": "暴露于高温环境引起的体温调节失常，重者可致休克和器官衰竭。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s04",
+        "s07"
+      ],
+      "source_ids": [
+        "src10",
+        "src63",
+        "src62"
+      ]
+    },
+    {
+      "id": "c09",
+      "name": {
+        "zh": "药物相关发热"
+      },
+      "note": {
+        "zh": "部分抗生素、降压药或抗癫痫药等药物可引起发热。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [],
+      "source_ids": [
+        "src9"
+      ]
+    },
+    {
+      "id": "c10",
+      "name": {
+        "zh": "肿瘤或自身免疫性疾病"
+      },
+      "note": {
+        "zh": "发热有时可由癌症或自身免疫性疾病引起。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [],
+      "source_ids": [
+        "src11",
+        "src12"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "src1",
+      "title": "High temperature (fever) in adults - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/fever-in-adults/",
+      "quote": "A high temperature is usually considered to be 38C or above.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src2",
+      "title": "High temperature (fever) in adults - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/fever-in-adults/",
+      "quote": "your chest or back feels hotter than usual",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src3",
+      "title": "High temperature (fever) in adults - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/fever-in-adults/",
+      "quote": "you have other symptoms, such as feeling hot or cold, feeling shivery (chills), sweating, or your skin being warm and red (this may be harder to see on black or brown skin)",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src4",
+      "title": "High temperature (fever) in adults - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/fever-in-adults/",
+      "quote": "a thermometer says your temperature is 38C or above",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src5",
+      "title": "High temperature (fever) in adults - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/fever-in-adults/",
+      "quote": "It's often just caused by your body fighting an infection, such as a cold or flu .",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src6",
+      "title": "High temperature (fever) in adults - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/fever-in-adults/",
+      "quote": "a high temperature and you've been treating it at home but it's not getting better or is getting worse",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src7",
+      "title": "Fever: MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/fever.html",
+      "quote": "Infections cause most fevers.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src8",
+      "title": "Fever: MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/fever.html",
+      "quote": "You get a fever because your body is trying to kill the virus or bacteria that caused the infection.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src9",
+      "title": "Fever: MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/fever.html",
+      "quote": "Medicines, including some antibiotics , blood pressure medicines , and anti-seizure medicines",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src10",
+      "title": "Fever: MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/fever.html",
+      "quote": "Heat illness",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src11",
+      "title": "Fever: MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/fever.html",
+      "quote": "Cancers",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src12",
+      "title": "Fever: MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/fever.html",
+      "quote": "Autoimmune diseases",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src13",
+      "title": "Fever: MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/fever.html",
+      "quote": "Some childhood vaccines",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src14",
+      "title": "Fever: MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/fever.html",
+      "quote": "A fever is a body temperature that is higher than normal.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src15",
+      "title": "Malaria - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/malaria/",
+      "quote": "Malaria is a serious infection spread by mosquitoes found in some parts of the world.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src16",
+      "title": "Malaria - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/malaria/",
+      "quote": "The infection is very common in certain parts of the world.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src17",
+      "title": "Malaria - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/malaria/",
+      "quote": "a high temperature, or feeling hot, cold or shivery",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src18",
+      "title": "Malaria - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/malaria/",
+      "quote": "sweating",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src19",
+      "title": "Malaria - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/malaria/",
+      "quote": "headaches and feeling confused",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src20",
+      "title": "Malaria - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/malaria/",
+      "quote": "feeling very tired and sleepy (especially in children)",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src21",
+      "title": "Malaria - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/malaria/",
+      "quote": "feeling and being sick, tummy pain and diarrhoea",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src22",
+      "title": "Malaria - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/malaria/",
+      "quote": "loss of appetite",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src23",
+      "title": "Malaria - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/malaria/",
+      "quote": "muscle pains",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src24",
+      "title": "Malaria - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/malaria/",
+      "quote": "yellow whites of the eyes or skin ( jaundice ), although this may be less noticeable on brown or black skin",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src25",
+      "title": "Malaria - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/malaria/",
+      "quote": "a sore throat, cough and difficulty breathing",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src26",
+      "title": "Malaria - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/malaria/",
+      "quote": "you have malaria symptoms and you've travelled to a country where malaria is found during the last 12 months",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src27",
+      "title": "Dengue - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/dengue/",
+      "quote": "Dengue is very common in certain parts of the world.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src28",
+      "title": "Dengue - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/dengue/",
+      "quote": "pain behind your eyes",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src29",
+      "title": "Dengue - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/dengue/",
+      "quote": "muscle and joint pain",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src30",
+      "title": "Dengue - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/dengue/",
+      "quote": "feeling or being sick",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src31",
+      "title": "Dengue - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/dengue/",
+      "quote": "swollen glands",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src32",
+      "title": "Dengue - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/dengue/",
+      "quote": "a blotchy rash made up of flat or slightly raised spots – this can affect large areas of your body",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src33",
+      "title": "Dengue - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/dengue/",
+      "quote": "severe tummy pain",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src34",
+      "title": "Dengue - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/dengue/",
+      "quote": "bleeding gums or nose",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src35",
+      "title": "Dengue - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/dengue/",
+      "quote": "you have travelled to a country where dengue is found and you have symptoms of severe dengue",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src36",
+      "title": "Dengue - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/dengue/",
+      "quote": "a severe headache",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src37",
+      "title": "Meningitis - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/meningitis/",
+      "quote": "a severe headache that is getting worse",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src38",
+      "title": "Meningitis - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/meningitis/",
+      "quote": "eye pain when looking at bright lights",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src39",
+      "title": "Meningitis - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/meningitis/",
+      "quote": "seizures (fits)",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src40",
+      "title": "Meningitis - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/meningitis/",
+      "quote": "being very sleepy or difficult to wake",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src41",
+      "title": "Meningitis - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/meningitis/",
+      "quote": "has a stiff neck and cannot look at bright lights",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src42",
+      "title": "Meningitis - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/meningitis/",
+      "quote": "has a seizure (fit) for the first time",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src43",
+      "title": "Meningitis - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/meningitis/",
+      "quote": "has a very painful headache",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src44",
+      "title": "Meningitis - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/meningitis/",
+      "quote": "is confused, has slurred speech, or is not making sense",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src45",
+      "title": "Meningitis - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/meningitis/",
+      "quote": "has a rash that does not fade when you press it",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src46",
+      "title": "Meningitis - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/meningitis/",
+      "quote": "Meningitis is an infection of the protective layers that cover the brain and spinal cord.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src47",
+      "title": "Meningitis - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/meningitis/",
+      "quote": "Bacterial meningitis is rarer but more serious.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src48",
+      "title": "Sepsis - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/sepsis/",
+      "quote": "confusion or slurred speech",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src49",
+      "title": "Sepsis - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/sepsis/",
+      "quote": "uncontrollable shivering",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src50",
+      "title": "Sepsis - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/sepsis/",
+      "quote": "difficulty breathing",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src51",
+      "title": "Sepsis - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/sepsis/",
+      "quote": "has blue, pale or blotchy skin – on black or brown skin, this may be easier to see on the palms of the hands or soles of the feet",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src52",
+      "title": "Sepsis - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/sepsis/",
+      "quote": "is breathing very fast",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src53",
+      "title": "Sepsis - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/sepsis/",
+      "quote": "has a very high or very low temperature, feels hot or cold to the touch, or is shivery",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src54",
+      "title": "Sepsis - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/sepsis/",
+      "quote": "has a rash that does not fade when you press it",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src55",
+      "title": "Sepsis - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/sepsis/",
+      "quote": "Sepsis is a serious reaction to an infection that can be life-threatening.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src56",
+      "title": "Pneumonia - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/pneumonia/",
+      "quote": "you're struggling to breathe – you're choking, gasping and unable to speak",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src57",
+      "title": "Pneumonia - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/pneumonia/",
+      "quote": "you have pale, blue or blotchy skin, lips or tongue",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src58",
+      "title": "Pneumonia - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/pneumonia/",
+      "quote": "Pneumonia is inflammation of the lungs, usually caused by an infection.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src59",
+      "title": "Pneumonia - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/pneumonia/",
+      "quote": "shortness of breath",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src60",
+      "title": "Heat emergencies: MedlinePlus Medical Encyclopedia",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/ency/article/000056.htm",
+      "quote": "The person loses consciousness at any time.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src61",
+      "title": "Heat emergencies: MedlinePlus Medical Encyclopedia",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/ency/article/000056.htm",
+      "quote": "There is any other change in the person's alertness (for example, confusion or seizures).",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src62",
+      "title": "Heat emergencies: MedlinePlus Medical Encyclopedia",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/ency/article/000056.htm",
+      "quote": "The person has a fever over 102°F (38.9°C).",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src63",
+      "title": "Heat emergencies: MedlinePlus Medical Encyclopedia",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/ency/article/000056.htm",
+      "quote": "Heat stroke can cause shock, brain damage, organ failure, and even death.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    }
+  ],
+  "children_reserved": true
+}

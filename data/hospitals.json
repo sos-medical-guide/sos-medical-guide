@@ -1,0 +1,1010 @@
+{
+  "schema_version": 1,
+  "cities": [
+    {
+      "id": "vn-hcmc",
+      "country": "VN",
+      "name": {
+        "zh": "胡志明市",
+        "en": "Ho Chi Minh City",
+        "vi": "Thành phố Hồ Chí Minh"
+      },
+      "hospitals": [
+        {
+          "id": "vn-hcmc-003",
+          "name": {
+            "local": "Bệnh viện Mắt",
+            "en": null,
+            "zh": "眼科医院"
+          },
+          "name_source": {
+            "source_url": "http://www.medinet.gov.vn/DSDonvi.aspx?codekhoi=BVQH",
+            "quote": "Bệnh viện Mắt"
+          },
+          "address": {
+            "text": "Địa chỉ: 280 Điện Biên Phủ, Phường Xuân Hòa, TPHCM",
+            "source_url": "http://benhvienmat.com/",
+            "quote": "Địa chỉ: 280 Điện Biên Phủ, Phường Xuân Hòa, TPHCM"
+          },
+          "phone": null,
+          "coordinates": {
+            "lat": 10.778542,
+            "lon": 106.685117,
+            "source_url": "https://vi.wikipedia.org/wiki/B%E1%BB%87nh_vi%E1%BB%87n_M%E1%BA%AFt_(Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh)",
+            "quote": "Tọa độ 10°46'43\"B 106°41'06\"Đ / 10,778542°B 106,685117°Đ / 10.778542; 106.685117"
+          },
+          "ownership": null,
+          "grade": {
+            "value": "hạng I",
+            "source_url": "http://benhvienmat.com/",
+            "quote": "Bệnh viện Mắt Thành phố Hồ Chí Minh là bệnh viện chuyên khoa hạng I chuyên điều trị các bệnh lý về Mắt hàng đầu Việt Nam."
+          },
+          "emergency_department": {
+            "value": true,
+            "source_url": "http://benhvienmat.com/",
+            "quote": "Khoa Cấp cứu"
+          },
+          "night_holiday_emergency": null,
+          "pti_direct_billing": null,
+          "verified": false,
+          "review_status": "待人工复核"
+        },
+        {
+          "id": "vn-hcmc-004",
+          "name": {
+            "local": "Bệnh viện Tai Mũi Họng",
+            "en": null,
+            "zh": "耳鼻喉科医院"
+          },
+          "name_source": {
+            "source_url": "http://www.medinet.gov.vn/DSDonvi.aspx?codekhoi=BVQH",
+            "quote": "Bệnh viện Tai Mũi Họng"
+          },
+          "address": {
+            "text": "số 153 - 155 - 157 Trần Quốc Thảo, Phường Nhiêu Lộc, Tp.Hồ Chí Minh và số 114 - 116 - 118 Trần Quốc Thảo, Phường Xuân Hòa, Tp.Hồ Chí Minh",
+            "source_url": "http://taimuihongtphcm.vn/",
+            "quote": "số 153 - 155 - 157 Trần Quốc Thảo, Phường Nhiêu Lộc, Tp.Hồ Chí Minh và số 114 - 116 - 118 Trần Quốc Thảo, Phường Xuân Hòa, Tp.Hồ Chí Minh"
+          },
+          "phone": null,
+          "coordinates": null,
+          "ownership": null,
+          "grade": {
+            "value": "hạng I",
+            "source_url": "http://taimuihongtphcm.vn/",
+            "quote": "Bệnh viện Tai Mũi Họng Thành phố Hồ Chí Minh là bệnh viện hạng I thuộc Sở Y Tế Thành phố Hồ Chí Minh, với chỉ tiêu 180 giường bệnh nội trú."
+          },
+          "emergency_department": {
+            "value": true,
+            "source_url": "http://taimuihongtphcm.vn/",
+            "quote": "Bệnh viện được phân công khám, chữa bệnh, tiếp nhận và xử lý mọi trường hợp cấp cứu."
+          },
+          "night_holiday_emergency": null,
+          "pti_direct_billing": null,
+          "verified": false,
+          "review_status": "待人工复核"
+        },
+        {
+          "id": "vn-hcmc-005",
+          "name": {
+            "local": "Bệnh viện đa khoa Nguyễn Thị Thập",
+            "en": null,
+            "zh": "阮氏十综合医院"
+          },
+          "name_source": {
+            "source_url": "http://www.medinet.gov.vn/DSDonvi.aspx?codekhoi=BVTP",
+            "quote": "Bệnh viện đa khoa Nguyễn Thị Thập"
+          },
+          "address": {
+            "text": "101 Nguyễn Thị Thập, Phường Tân Mỹ, TP. Hồ Chí Minh, Việt Nam",
+            "source_url": "http://bvdknguyenthithap.vn/",
+            "quote": "101 Nguyễn Thị Thập, Phường Tân Mỹ, TP. Hồ Chí Minh, Việt Nam"
+          },
+          "phone": null,
+          "coordinates": null,
+          "ownership": null,
+          "grade": null,
+          "emergency_department": {
+            "value": true,
+            "source_url": "http://bvdknguyenthithap.vn/",
+            "quote": "Cấp cứu 24/24"
+          },
+          "night_holiday_emergency": {
+            "value": true,
+            "source_url": "http://bvdknguyenthithap.vn/",
+            "quote": "Bệnh Viện Đa Khoa Nguyễn Thị Thập – Quận 7, TP.HCM | Khám & Cấp cứu 24/7"
+          },
+          "pti_direct_billing": null,
+          "verified": false,
+          "review_status": "待人工复核"
+        },
+        {
+          "id": "vn-hcmc-006",
+          "name": {
+            "local": "Bệnh viện đa khoa Thủ Đức",
+            "en": null,
+            "zh": "守德综合医院"
+          },
+          "name_source": {
+            "source_url": "http://www.medinet.gov.vn/DSDonvi.aspx?codekhoi=BVTP",
+            "quote": "Bệnh viện đa khoa Thủ Đức"
+          },
+          "address": {
+            "text": "29 Phú Châu, P. Tam Bình, TP. Hồ Chí Minh",
+            "source_url": "https://benhvienthuduc.vn/",
+            "quote": "29 Phú Châu, P. Tam Bình, TP. Hồ Chí Minh"
+          },
+          "phone": null,
+          "coordinates": null,
+          "ownership": null,
+          "grade": null,
+          "emergency_department": {
+            "value": true,
+            "source_url": "https://benhvienthuduc.vn/",
+            "quote": "Khoa Cấp Cứu"
+          },
+          "night_holiday_emergency": null,
+          "pti_direct_billing": null,
+          "verified": false,
+          "review_status": "待人工复核"
+        },
+        {
+          "id": "vn-hcmc-009",
+          "name": {
+            "local": "Bệnh viện Phạm Ngọc Thạch",
+            "en": null,
+            "zh": "范玉琢医院"
+          },
+          "name_source": {
+            "source_url": "http://www.medinet.gov.vn/DSDonvi.aspx?codekhoi=BVQH",
+            "quote": "Bệnh viện Phạm Ngọc Thạch"
+          },
+          "address": {
+            "text": "120 Hồng Bàng, Phường Chợ Lớn, TP.HCM",
+            "source_url": "http://www.bvpnt.org.vn",
+            "quote": "120 Hồng Bàng, Phường Chợ Lớn, TP.HCM"
+          },
+          "phone": null,
+          "coordinates": null,
+          "ownership": null,
+          "grade": {
+            "value": "hạng I",
+            "source_url": "http://www.bvpnt.org.vn",
+            "quote": "Bệnh viện Phạm Ngọc Thạch là bệnh viện hạng I trực thuộc Sở Y tế thành phố Hồ Chí Minh."
+          },
+          "emergency_department": {
+            "value": true,
+            "source_url": "http://www.bvpnt.org.vn",
+            "quote": "Thực hiện chụp XQ, CT, siêu âm, đo ECG và trả kết quả ngay cho bệnh nhân cấp cứu."
+          },
+          "night_holiday_emergency": null,
+          "pti_direct_billing": null,
+          "verified": false,
+          "review_status": "待人工复核"
+        },
+        {
+          "id": "vn-hcmc-011",
+          "name": {
+            "local": "Bệnh viện Hùng Vương",
+            "en": null,
+            "zh": "雄王医院"
+          },
+          "name_source": {
+            "source_url": "http://www.medinet.gov.vn/DSDonvi.aspx?codekhoi=BVQH",
+            "quote": "Bệnh viện Hùng Vương"
+          },
+          "address": {
+            "text": "Địa chỉ: 128 Hồng Bàng, Phường Chợ Lớn Tp. Hồ Chí Minh",
+            "source_url": "http://bvhungvuong.vn/gioi-thieu-chung/lien-he",
+            "quote": "Địa chỉ: 128 Hồng Bàng, Phường Chợ Lớn Tp. Hồ Chí Minh"
+          },
+          "phone": null,
+          "coordinates": {
+            "lat": 10.755866,
+            "lon": 106.661747,
+            "source_url": "https://vi.wikipedia.org/wiki/B%E1%BB%87nh_vi%E1%BB%87n_H%C3%B9ng_V%C6%B0%C6%A1ng",
+            "quote": "Tọa độ 10°45'21\"B 106°39'42\"Đ / 10,755866°B 106,661747°Đ / 10.755866; 106.661747"
+          },
+          "ownership": null,
+          "grade": {
+            "value": "hạng I",
+            "source_url": "http://bvhungvuong.vn/",
+            "quote": "Bệnh viện Hùng Vương là bệnh viện chuyên sâu chuyên ngành Sản phụ khoa, hạng I, tuyến Trung ương, trực thuộc Sở Y tế Thành phố Hồ Chí Minh."
+          },
+          "emergency_department": {
+            "value": true,
+            "source_url": "http://bvhungvuong.vn/",
+            "quote": "Khoa Cấp cứu - Hồi sức tích cực - Chống độc"
+          },
+          "night_holiday_emergency": null,
+          "pti_direct_billing": null,
+          "verified": false,
+          "review_status": "待人工复核"
+        },
+        {
+          "id": "vn-hcmc-012",
+          "name": {
+            "local": "Bệnh viện Bệnh Nhiệt đới",
+            "en": null,
+            "zh": "热带病医院"
+          },
+          "name_source": {
+            "source_url": "http://www.medinet.gov.vn/DSDonvi.aspx?codekhoi=BVQH",
+            "quote": "Bệnh viện Bệnh Nhiệt đới"
+          },
+          "address": {
+            "text": "764 Võ Văn Kiệt, Phường Chợ Quán, Tp. Hồ Chí Minh",
+            "source_url": "https://bvbnd.vn/gioi-thieu/so-do-benh-vien/",
+            "quote": "764 Võ Văn Kiệt, Phường Chợ Quán, Tp. Hồ Chí Minh"
+          },
+          "phone": null,
+          "coordinates": {
+            "lat": 10.752973,
+            "lon": 106.678499,
+            "source_url": "https://vi.wikipedia.org/wiki/B%E1%BB%87nh_vi%E1%BB%87n_B%E1%BB%87nh_Nhi%E1%BB%87t_%C4%91%E1%BB%9Bi_(Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh)",
+            "quote": "Tọa độ 10°45'11\"B 106°40'43\"Đ / 10,752973°B 106,678499°Đ / 10.752973; 106.678499"
+          },
+          "ownership": null,
+          "grade": null,
+          "emergency_department": {
+            "value": true,
+            "source_url": "http://bvbnd.vn/",
+            "quote": "Khoa Cấp cứu"
+          },
+          "night_holiday_emergency": null,
+          "pti_direct_billing": null,
+          "verified": false,
+          "review_status": "待人工复核"
+        },
+        {
+          "id": "vn-hcmc-101",
+          "name": {
+            "local": "Bệnh viện Nhân dân 115",
+            "en": null,
+            "zh": "人民115医院"
+          },
+          "name_source": {
+            "source_url": "http://www.medinet.gov.vn/DSDonvi.aspx?codekhoi=BVTP",
+            "quote": "Bệnh viện Nhân dân 115"
+          },
+          "address": {
+            "text": "Khu Kỹ thuật cao: 818 Sư Vạn Hạnh, P. Hòa Hưng",
+            "source_url": "https://benhviennhandan115.com",
+            "quote": "Địa chỉ: - Khu Kỹ thuật cao: 818 Sư Vạn Hạnh, P. Hòa Hưng"
+          },
+          "phone": null,
+          "coordinates": {
+            "lat": 10.77476,
+            "lon": 106.66722,
+            "source_url": "https://vi.wikipedia.org/wiki/B%E1%BB%87nh_vi%E1%BB%87n_Nh%C3%A2n_d%C3%A2n_115",
+            "quote": "Tọa độ 10°46'29\"B 106°40'02\"Đ / 10,77476°B 106,66722°Đ / 10.774760; 106.667220"
+          },
+          "ownership": null,
+          "grade": {
+            "value": "hạng I",
+            "source_url": "https://benhviennhandan115.com",
+            "quote": "Bệnh viện Nhân dân 115 là Bệnh viện Đa khoa hạng I tuyến cuối của Thành phố và trực thuộc Sở Y Tế ."
+          },
+          "emergency_department": {
+            "value": true,
+            "source_url": "https://benhviennhandan115.com",
+            "quote": "Cổng cấp cứu (Cổng 4): 527 Sư Vạn Hạnh, P. Hòa Hưng"
+          },
+          "night_holiday_emergency": null,
+          "pti_direct_billing": null,
+          "verified": false,
+          "review_status": "待人工复核"
+        },
+        {
+          "id": "vn-hcmc-102",
+          "name": {
+            "local": "Bệnh viện Chấn thương Chỉnh hình",
+            "en": null,
+            "zh": "创伤整形医院"
+          },
+          "name_source": {
+            "source_url": "http://www.medinet.gov.vn/DSDonvi.aspx?codekhoi=BVQH",
+            "quote": "Bệnh viện Chấn thương Chỉnh hình"
+          },
+          "address": {
+            "text": "929 Trần Hưng Đạo, P.Chợ Quán",
+            "source_url": "http://benhvienchanthuongchinhhinh.vn/",
+            "quote": "Trụ sở chính: 929 Trần Hưng Đạo, P.Chợ Quán"
+          },
+          "phone": null,
+          "coordinates": {
+            "lat": 10.754305,
+            "lon": 106.67828,
+            "source_url": "https://vi.wikipedia.org/wiki/B%E1%BB%87nh_vi%E1%BB%87n_Ch%E1%BA%A5n_th%C6%B0%C6%A1ng_Ch%E1%BB%89nh_h%C3%ACnh",
+            "quote": "Tọa độ 10°45'15\"B 106°40'42\"Đ / 10,754305°B 106,67828°Đ / 10.754305; 106.678280"
+          },
+          "ownership": null,
+          "grade": null,
+          "emergency_department": {
+            "value": true,
+            "source_url": "http://benhvienchanthuongchinhhinh.vn/",
+            "quote": "Cấp cứu 24/24"
+          },
+          "night_holiday_emergency": {
+            "value": true,
+            "source_url": "http://benhvienchanthuongchinhhinh.vn/",
+            "quote": "Cấp cứu 24/24"
+          },
+          "pti_direct_billing": null,
+          "verified": false,
+          "review_status": "待人工复核"
+        },
+        {
+          "id": "vn-hcmc-103",
+          "name": {
+            "local": "Bệnh viện FV",
+            "en": "FV Hospital",
+            "zh": "FV医院（越法医院）"
+          },
+          "name_source": {
+            "source_url": "https://www.fvhospital.com/",
+            "quote": "Bệnh viện FV"
+          },
+          "address": {
+            "text": "6 Nguyễn Lương Bằng, Phường Tân Mỹ (Quận 7 cũ), Thành phố Hồ Chí Minh",
+            "source_url": "https://www.fvhospital.com/",
+            "quote": "Bệnh viện FV 6 Nguyễn Lương Bằng, Phường Tân Mỹ (Quận 7 cũ), Thành phố Hồ Chí Minh"
+          },
+          "phone": null,
+          "coordinates": {
+            "lat": 10.732333,
+            "lon": 106.7185,
+            "source_url": "https://en.wikipedia.org/wiki/FV_Hospital",
+            "quote": "Coordinates : 10°43.940'N 106°43.110'E / 10.732333°N 106.718500°E / 10.732333; 106.718500"
+          },
+          "ownership": null,
+          "grade": null,
+          "emergency_department": {
+            "value": true,
+            "source_url": "https://www.fvhospital.com/",
+            "quote": "Cấp Cứu (028) 35 11 35 00"
+          },
+          "night_holiday_emergency": null,
+          "pti_direct_billing": null,
+          "verified": false,
+          "review_status": "待人工复核"
+        },
+        {
+          "id": "vn-hcmc-105",
+          "name": {
+            "local": "Bệnh viện Nhân dân Gia Định",
+            "en": "Nhan dan Gia Dinh Hospital",
+            "zh": "人民嘉定医院"
+          },
+          "name_source": {
+            "source_url": "https://bvndgiadinh.org.vn/",
+            "quote": "Bệnh viện Nhân dân Gia Định"
+          },
+          "address": {
+            "text": "1 Nơ Trang Long, Gia Định, TPHCM",
+            "source_url": "https://bvndgiadinh.org.vn/",
+            "quote": "Địa chỉ Cở sở chính: 1 Nơ Trang Long, Gia Định, TPHCM"
+          },
+          "phone": null,
+          "coordinates": {
+            "lat": 10.803833,
+            "lon": 106.694284,
+            "source_url": "https://vi.wikipedia.org/wiki/B%E1%BB%87nh_vi%E1%BB%87n_Nh%C3%A2n_d%C3%A2n_Gia_%C4%90%E1%BB%8Bnh",
+            "quote": "Tọa độ 10°48'14\"B 106°41'39\"Đ / 10,803833°B 106,694284°Đ / 10.803833; 106.694284"
+          },
+          "ownership": null,
+          "grade": {
+            "value": "hạng I",
+            "source_url": "https://bvndgiadinh.org.vn/",
+            "quote": "Bệnh viện Nhân dân Gia Định (TP.HCM) là bệnh viện đa khoa hạng I với gần 120 năm hình thành, đạt nhiều thành tựu vượt trội trong chuyên môn kỹ thuật sâu, ứng dụng công nghệ số và nghiên cứu khoa học."
+          },
+          "emergency_department": {
+            "value": true,
+            "source_url": "https://bvndgiadinh.org.vn/",
+            "quote": "Cấp Cứu 0283 551 0063"
+          },
+          "night_holiday_emergency": null,
+          "pti_direct_billing": null,
+          "verified": false,
+          "review_status": "待人工复核"
+        }
+      ]
+    },
+    {
+      "id": "hanoi",
+      "country": "VN",
+      "name": {
+        "zh": "河内",
+        "en": "Hanoi"
+      },
+      "hospitals": [
+        {
+          "id": "hanoi-001",
+          "name": {
+            "local": "Bệnh viện Bạch Mai",
+            "en": null,
+            "zh": "白梅医院"
+          },
+          "name_source": {
+            "source_url": "https://bachmai.gov.vn/",
+            "quote": "Cổng thông tin điện tử bệnh viện Bạch Mai"
+          },
+          "address": {
+            "text": "Địa chỉ: Số 78 Đường Giải Phóng, P. Kim Li&ecirc;n, TP Hà Nội",
+            "source_url": "https://bachmai.gov.vn/",
+            "quote": "Địa chỉ: Số 78 Đường Giải Phóng, P. Kim Li&ecirc;n, TP Hà Nội"
+          },
+          "phone": null,
+          "coordinates": {
+            "lat": 21.001,
+            "lon": 105.8407,
+            "source_url": "https://en.wikipedia.org/wiki/Bach_Mai_Hospital",
+            "quote": "21.0010°N 105.8407°E"
+          },
+          "ownership": null,
+          "grade": {
+            "value": "hạng đặc biệt",
+            "source_url": "https://bachmai.gov.vn/",
+            "quote": "Bệnh viện Bạch Mai là bệnh viện Đa khoa hoàn chỉnh hạng đặc biệt đầu tiên tại Việt Nam, với tầm nhìn trở thành bệnh viện uy tín trong khu vực và trên thế giới."
+          },
+          "emergency_department": {
+            "value": true,
+            "source_url": "https://bachmai.gov.vn/",
+            "quote": "Trung Tâm Cấp Cứu A9"
+          },
+          "night_holiday_emergency": null,
+          "pti_direct_billing": null,
+          "verified": false,
+          "review_status": "待人工复核"
+        },
+        {
+          "id": "hanoi-003",
+          "name": {
+            "local": "Bệnh viện Nhi Trung ương",
+            "en": null,
+            "zh": "中央儿童医院"
+          },
+          "name_source": {
+            "source_url": "https://benhviennhitrunguong.gov.vn/",
+            "quote": "Bệnh viện Nhi Trung ương"
+          },
+          "address": {
+            "text": "18/879 đường La Thành, phường Láng, TP. Hà Nội",
+            "source_url": "https://benhviennhitrunguong.gov.vn/",
+            "quote": "18/879 đường La Thành, phường Láng, TP. Hà Nội"
+          },
+          "phone": null,
+          "coordinates": null,
+          "ownership": null,
+          "grade": null,
+          "emergency_department": {
+            "value": true,
+            "source_url": "https://benhviennhitrunguong.gov.vn/",
+            "quote": "Khám & Cấp cứu 24/24"
+          },
+          "night_holiday_emergency": {
+            "value": true,
+            "source_url": "https://benhviennhitrunguong.gov.vn/",
+            "quote": "Khám & Cấp cứu: 24/24"
+          },
+          "pti_direct_billing": null,
+          "verified": false,
+          "review_status": "待人工复核"
+        },
+        {
+          "id": "hanoi-005",
+          "name": {
+            "local": "Bệnh viện Đa khoa Đức Giang",
+            "en": null,
+            "zh": "德江综合医院"
+          },
+          "name_source": {
+            "source_url": "http://benhvienducgiang.com/",
+            "quote": "BỆNH VIỆN ĐA KHOA ĐỨC GIANG"
+          },
+          "address": {
+            "text": "54 Trường Lâm, Việt Hưng, Hà Nội",
+            "source_url": "http://benhvienducgiang.com/",
+            "quote": "54 Trường Lâm, Việt Hưng, Hà Nội"
+          },
+          "phone": null,
+          "coordinates": null,
+          "ownership": null,
+          "grade": null,
+          "emergency_department": {
+            "value": true,
+            "source_url": "http://benhvienducgiang.com/",
+            "quote": "Trực Cấp cứu 24/7: 0243.652.3299"
+          },
+          "night_holiday_emergency": {
+            "value": true,
+            "source_url": "http://benhvienducgiang.com/",
+            "quote": "Trực Cấp cứu 24/7: 0243.652.3299"
+          },
+          "pti_direct_billing": null,
+          "verified": false,
+          "review_status": "待人工复核"
+        },
+        {
+          "id": "hanoi-006",
+          "name": {
+            "local": "Bệnh viện Trung ương Quân đội 108",
+            "en": null,
+            "zh": "军队中央108医院"
+          },
+          "name_source": {
+            "source_url": "https://benhvien108.vn/home.htm",
+            "quote": "Bệnh viện Trung ương Quân đội 108"
+          },
+          "address": {
+            "text": "Địa chỉ: Số 1 Trần Hưng Đạo, phường Hai Bà Trưng, Hà Nội",
+            "source_url": "https://benhvien108.vn/home.htm",
+            "quote": "Địa chỉ: Số 1 Trần Hưng Đạo, phường Hai Bà Trưng, Hà Nội"
+          },
+          "phone": null,
+          "coordinates": null,
+          "ownership": null,
+          "grade": null,
+          "emergency_department": {
+            "value": true,
+            "source_url": "https://benhvien108.vn/home.htm",
+            "quote": "Trực cấp cứu 24/7"
+          },
+          "night_holiday_emergency": {
+            "value": true,
+            "source_url": "https://benhvien108.vn/home.htm",
+            "quote": "Trực cấp cứu 24/7"
+          },
+          "pti_direct_billing": null,
+          "verified": false,
+          "review_status": "待人工复核"
+        }
+      ]
+    },
+    {
+      "id": "danang",
+      "country": "VN",
+      "name": {
+        "zh": "岘港",
+        "en": "Da Nang"
+      },
+      "hospitals": []
+    },
+    {
+      "id": "beijing",
+      "country": "CN",
+      "name": {
+        "zh": "北京",
+        "en": "Beijing"
+      },
+      "hospitals": [
+        {
+          "id": "beijing-001",
+          "name": {
+            "local": "北京协和医院",
+            "en": null,
+            "zh": "北京协和医院"
+          },
+          "name_source": {
+            "source_url": "https://www.pumch.cn/patient.html",
+            "quote": "北京协和医院"
+          },
+          "address": {
+            "text": "（东单院区）北京市东城区帅府园一号，100730；（西单院区）北京市西城区大木仓胡同41号，100032",
+            "source_url": "https://www.pumch.cn/patient.html",
+            "quote": "北京市东城区帅府园一号"
+          },
+          "phone": null,
+          "coordinates": null,
+          "ownership": null,
+          "grade": null,
+          "emergency_department": {
+            "source_url": "https://www.pumch.cn/patient.html",
+            "quote": "急诊科",
+            "value": true
+          },
+          "night_holiday_emergency": null,
+          "pti_direct_billing": null,
+          "verified": false,
+          "review_status": "待人工复核"
+        },
+        {
+          "id": "beijing-004",
+          "name": {
+            "local": "首都医科大学附属北京安贞医院",
+            "en": null,
+            "zh": "首都医科大学附属北京安贞医院"
+          },
+          "name_source": {
+            "source_url": "http://www.anzhen.org/",
+            "quote": "首都医科大学附属北京安贞医院"
+          },
+          "address": {
+            "text": "朝阳院区：北京市朝阳区安贞路2号，邮编100029；通州院区：北京市通州区宋庄南一街225号，邮编101118",
+            "source_url": "http://www.anzhen.org/",
+            "quote": "北京市朝阳区安贞路2号"
+          },
+          "phone": null,
+          "coordinates": null,
+          "ownership": null,
+          "grade": null,
+          "emergency_department": {
+            "source_url": "http://www.anzhen.org/",
+            "quote": "急诊危重症中心",
+            "value": true
+          },
+          "night_holiday_emergency": null,
+          "pti_direct_billing": null,
+          "verified": false,
+          "review_status": "待人工复核"
+        },
+        {
+          "id": "beijing-005",
+          "name": {
+            "local": "首都医科大学附属北京朝阳医院",
+            "en": null,
+            "zh": "首都医科大学附属北京朝阳医院"
+          },
+          "name_source": {
+            "source_url": "http://www.bjcyh.com.cn/",
+            "quote": "首都医科大学附属北京朝阳医院"
+          },
+          "address": {
+            "text": "东大桥院区地址：北京市朝阳区工人体育场南路8号；石景山院区地址：北京市石景山区京原路5号；常营院区地址：北京市朝阳区东十里堡路3号院",
+            "source_url": "http://www.bjcyh.com.cn/",
+            "quote": "北京市朝阳区工人体育场南路8号"
+          },
+          "phone": null,
+          "coordinates": null,
+          "ownership": {
+            "source_url": "http://www.bjcyh.com.cn/",
+            "quote": "类型:公立",
+            "value": "public"
+          },
+          "grade": {
+            "source_url": "http://www.bjcyh.com.cn/",
+            "quote": "综合医院等级:三级甲等",
+            "value": "三级甲等"
+          },
+          "emergency_department": {
+            "source_url": "http://www.bjcyh.com.cn/",
+            "quote": "急诊医学中心",
+            "value": true
+          },
+          "night_holiday_emergency": null,
+          "pti_direct_billing": null,
+          "verified": false,
+          "review_status": "待人工复核"
+        },
+        {
+          "id": "beijing-006",
+          "name": {
+            "local": "中日友好医院",
+            "en": null,
+            "zh": "中日友好医院"
+          },
+          "name_source": {
+            "source_url": "https://www.zryhyy.com.cn/",
+            "quote": "中日友好医院"
+          },
+          "address": {
+            "text": "本部：朝阳区樱花园东街2号（100029）；西区：朝阳区双泉堡甲2号（100192）；北区：朝阳区文学馆路47号（100029）",
+            "source_url": "https://www.zryhyy.com.cn/",
+            "quote": "朝阳区樱花园东街2号(100029)"
+          },
+          "phone": null,
+          "coordinates": null,
+          "ownership": null,
+          "grade": null,
+          "emergency_department": {
+            "source_url": "https://www.zryhyy.com.cn/",
+            "quote": "急诊科",
+            "value": true
+          },
+          "night_holiday_emergency": null,
+          "pti_direct_billing": null,
+          "verified": false,
+          "review_status": "待人工复核"
+        }
+      ]
+    },
+    {
+      "id": "shanghai",
+      "country": "CN",
+      "name": {
+        "zh": "上海",
+        "en": "Shanghai"
+      },
+      "hospitals": [
+        {
+          "id": "shanghai-001",
+          "name": {
+            "local": "复旦大学附属华山医院",
+            "en": null,
+            "zh": "复旦大学附属华山医院"
+          },
+          "name_source": {
+            "source_url": "https://www.huashan.org.cn/yygk/hsyyjs.htm",
+            "quote": "复旦大学附属华山医院创建"
+          },
+          "address": {
+            "text": "上海市乌鲁木齐中路12号，邮编200040",
+            "source_url": "https://www.huashan.org.cn/mzdh/lyjt.htm",
+            "quote": "上海市乌鲁木齐中路12号"
+          },
+          "phone": null,
+          "coordinates": null,
+          "ownership": null,
+          "grade": {
+            "source_url": "https://www.huashan.org.cn/yygk/hsyyjs.htm",
+            "quote": "1992年,医院首批通过国家三级甲等医院评审",
+            "value": "三级甲等"
+          },
+          "emergency_department": {
+            "source_url": "https://www.huashan.org.cn/",
+            "quote": "急诊科",
+            "value": true
+          },
+          "night_holiday_emergency": null,
+          "pti_direct_billing": null,
+          "verified": false,
+          "review_status": "待人工复核"
+        },
+        {
+          "id": "shanghai-002",
+          "name": {
+            "local": "上海交通大学医学院附属新华医院",
+            "en": null,
+            "zh": "上海交通大学医学院附属新华医院"
+          },
+          "name_source": {
+            "source_url": "http://www.xinhuamed.com.cn/about/index.html",
+            "quote": "上海交通大学医学院附属新华医院"
+          },
+          "address": {
+            "text": "杨浦院区：控江路1665号，邮编200092；奉贤院区：奉贤区东方美谷大道6688号，邮编201400",
+            "source_url": "http://www.xinhuamed.com.cn/about/index.html",
+            "quote": "新华医院杨浦院区:控江路1665号"
+          },
+          "phone": null,
+          "coordinates": null,
+          "ownership": null,
+          "grade": {
+            "source_url": "http://www.xinhuamed.com.cn/about/index.html",
+            "quote": "现已发展为儿科与成人学科协同并进,特色鲜明的三级甲等医院",
+            "value": "三级甲等医院"
+          },
+          "emergency_department": {
+            "source_url": "http://www.xinhuamed.com.cn/about/index.html",
+            "quote": "急诊医学科",
+            "value": true
+          },
+          "night_holiday_emergency": null,
+          "pti_direct_billing": null,
+          "verified": false,
+          "review_status": "待人工复核"
+        },
+        {
+          "id": "shanghai-003",
+          "name": {
+            "local": "上海市同济医院",
+            "en": null,
+            "zh": "上海市同济医院"
+          },
+          "name_source": {
+            "source_url": "http://www.tongjihospital.com.cn/",
+            "quote": "上海市同济医院"
+          },
+          "address": {
+            "text": "上海市普陀区新村路389号",
+            "source_url": "http://www.tongjihospital.com.cn/",
+            "quote": "上海市普陀区新村路389号"
+          },
+          "phone": null,
+          "coordinates": null,
+          "ownership": null,
+          "grade": null,
+          "emergency_department": {
+            "source_url": "http://www.tongjihospital.com.cn/",
+            "quote": "同济大学附属同济医院急诊医学科主任",
+            "value": true
+          },
+          "night_holiday_emergency": null,
+          "pti_direct_billing": null,
+          "verified": false,
+          "review_status": "待人工复核"
+        },
+        {
+          "id": "shanghai-005",
+          "name": {
+            "local": "上海市精神卫生中心",
+            "en": null,
+            "zh": "上海市精神卫生中心"
+          },
+          "name_source": {
+            "source_url": "https://www.smhc.org.cn/jzzn/lxwm.htm",
+            "quote": "上海市精神卫生中心"
+          },
+          "address": {
+            "text": "徐汇院区：上海市徐汇区宛平南路600号（零陵路口），邮编200030；闵行院区：上海市沪闵路3210号，邮编201108",
+            "source_url": "https://www.smhc.org.cn/jzzn/lxwm.htm",
+            "quote": "徐汇院区 地址:上海市徐汇区宛平南路600号"
+          },
+          "phone": null,
+          "coordinates": null,
+          "ownership": null,
+          "grade": null,
+          "emergency_department": {
+            "source_url": "https://www.smhc.org.cn/jzzn/lxwm.htm",
+            "quote": "急诊就诊流程",
+            "value": true
+          },
+          "night_holiday_emergency": null,
+          "pti_direct_billing": null,
+          "verified": false,
+          "review_status": "待人工复核"
+        },
+        {
+          "id": "shanghai-007",
+          "name": {
+            "local": "上海市儿童医院",
+            "en": null,
+            "zh": "上海市儿童医院"
+          },
+          "name_source": {
+            "source_url": "https://www.shchildren.com.cn/channels/9.html",
+            "quote": "上海市儿童医院"
+          },
+          "address": {
+            "text": "泸定路院区：上海市泸定路355号，邮编200062",
+            "source_url": "https://www.shchildren.com.cn/channels/9.html",
+            "quote": "上海市泸定路355号"
+          },
+          "phone": null,
+          "coordinates": null,
+          "ownership": null,
+          "grade": null,
+          "emergency_department": {
+            "source_url": "http://www.shchildren.com.cn/",
+            "quote": "急诊科",
+            "value": true
+          },
+          "night_holiday_emergency": null,
+          "pti_direct_billing": null,
+          "verified": false,
+          "review_status": "待人工复核"
+        }
+      ]
+    },
+    {
+      "id": "guangzhou",
+      "country": "CN",
+      "name": {
+        "zh": "广州",
+        "en": "Guangzhou"
+      },
+      "hospitals": [
+        {
+          "id": "guangzhou-001",
+          "name": {
+            "local": "广东省人民医院",
+            "en": null,
+            "zh": "广东省人民医院"
+          },
+          "name_source": {
+            "source_url": "http://www.e5413.com/",
+            "quote": "广东省人民医院"
+          },
+          "address": {
+            "text": "广州市中山二路106号",
+            "source_url": "http://www.e5413.com/",
+            "quote": "地址:广州市中山二路106号"
+          },
+          "phone": null,
+          "coordinates": null,
+          "ownership": null,
+          "grade": null,
+          "emergency_department": {
+            "source_url": "http://www.e5413.com/",
+            "quote": "急诊科",
+            "value": true
+          },
+          "night_holiday_emergency": null,
+          "pti_direct_billing": null,
+          "verified": false,
+          "review_status": "待人工复核"
+        },
+        {
+          "id": "guangzhou-005",
+          "name": {
+            "local": "广州市胸科医院",
+            "en": null,
+            "zh": "广州市胸科医院"
+          },
+          "name_source": {
+            "source_url": "https://www.xkyy.com.cn/",
+            "quote": "广州市胸科医院"
+          },
+          "address": {
+            "text": "广州市横枝岗路62号",
+            "source_url": "https://www.xkyy.com.cn/",
+            "quote": "地址:广州市横枝岗路62号"
+          },
+          "phone": null,
+          "coordinates": null,
+          "ownership": null,
+          "grade": null,
+          "emergency_department": {
+            "source_url": "https://www.xkyy.com.cn/",
+            "quote": "急诊24小时",
+            "value": true
+          },
+          "night_holiday_emergency": {
+            "source_url": "https://www.xkyy.com.cn/",
+            "quote": "急诊24小时",
+            "value": true
+          },
+          "pti_direct_billing": null,
+          "verified": false,
+          "review_status": "待人工复核"
+        },
+        {
+          "id": "guangzhou-006",
+          "name": {
+            "local": "广州市第十二人民医院",
+            "en": null,
+            "zh": "广州市第十二人民医院"
+          },
+          "name_source": {
+            "source_url": "https://www.gz12hospital.cn/index.html",
+            "quote": "广州市第十二人民医院天河总院"
+          },
+          "address": {
+            "text": "天河总院：广东省广州市天河区天强路1号，邮编510620；广园分院：广州市白云区广园新村景泰直街35号",
+            "source_url": "https://www.gz12hospital.cn/index.html",
+            "quote": "地址:广东省广州市天河区天强路1号510620"
+          },
+          "phone": null,
+          "coordinates": null,
+          "ownership": null,
+          "grade": null,
+          "emergency_department": {
+            "source_url": "https://www.gz12hospital.cn/index.html",
+            "quote": "急诊指引",
+            "value": true
+          },
+          "night_holiday_emergency": null,
+          "pti_direct_billing": null,
+          "verified": false,
+          "review_status": "待人工复核"
+        }
+      ]
+    },
+    {
+      "id": "shenzhen",
+      "country": "CN",
+      "name": {
+        "zh": "深圳",
+        "en": "Shenzhen"
+      },
+      "hospitals": []
+    },
+    {
+      "id": "chengdu",
+      "country": "CN",
+      "name": {
+        "zh": "成都",
+        "en": "Chengdu"
+      },
+      "hospitals": []
+    },
+    {
+      "id": "kunming",
+      "country": "CN",
+      "name": {
+        "zh": "昆明",
+        "en": "Kunming"
+      },
+      "hospitals": []
+    }
+  ]
+}

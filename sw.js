@@ -8,8 +8,8 @@
  * fetched network-first and successful responses are stored in a separate
  * runtime cache, so all data read once stays readable offline.
  */
-var CACHE_NAME = 'sosmg-shell-v4';
-var DATA_CACHE = 'sosmg-data-v4';
+var CACHE_NAME = 'sosmg-shell-v5';
+var DATA_CACHE = 'sosmg-data-v5';
 
 var SHELL = [
   './',
@@ -25,6 +25,21 @@ var SHELL = [
   './js/location.js',
   './js/sw-register.js',
   './js/symptom.js',
+  './js/hospital.js',
+  './vendor/leaflet/leaflet.js',
+  './vendor/leaflet/leaflet.css',
+  './vendor/leaflet/images/marker-icon.png',
+  './vendor/leaflet/images/marker-icon-2x.png',
+  './vendor/leaflet/images/marker-shadow.png',
+  './vendor/leaflet/images/layers.png',
+  './vendor/leaflet/images/layers-2x.png',
+  './icons/hospital/pti.svg',
+  './icons/hospital/grade-3a.svg',
+  './icons/hospital/grade-2a.svg',
+  './icons/hospital/public.svg',
+  './icons/hospital/private.svg',
+  './icons/hospital/emergency.svg',
+  './icons/hospital/night-holiday.svg',
   './i18n/zh.json',
   './i18n/en.json',
   './i18n/vi.json',
@@ -65,12 +80,18 @@ self.addEventListener('fetch', function (event) {
     return;
   }
 
-  var pathname = '';
+  var requestUrl = null;
   try {
-    pathname = new URL(event.request.url).pathname;
+    requestUrl = new URL(event.request.url);
   } catch (err) {
-    pathname = '';
+    return;
   }
+  // Cross-origin requests (including map tiles) bypass the SW entirely:
+  // never respondWith them and never write them into a cache.
+  if (requestUrl.origin !== self.location.origin) {
+    return;
+  }
+  var pathname = requestUrl.pathname;
 
   if (pathname.indexOf('/data/') !== -1) {
     event.respondWith(

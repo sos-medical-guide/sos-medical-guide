@@ -1,0 +1,1102 @@
+{
+  "schema_version": 1,
+  "id": "syncope",
+  "name": {
+    "zh": "晕厥"
+  },
+  "intro": {
+    "zh": "这里整理成人晕厥（短暂意识丧失）的常见特征、需要立即呼叫急救的情形以及公开资料中提到的可能原因。本页仅为公开资料摘录，不用于自我诊断，也不能替代医疗评估。"
+  },
+  "symptoms": [
+    {
+      "id": "s01",
+      "label": {
+        "zh": "突然短暂失去意识"
+      },
+      "source_ids": [
+        "src1",
+        "src22"
+      ],
+      "children": []
+    },
+    {
+      "id": "s02",
+      "label": {
+        "zh": "头晕或头重脚轻"
+      },
+      "source_ids": [
+        "src8",
+        "src23"
+      ],
+      "children": []
+    },
+    {
+      "id": "s03",
+      "label": {
+        "zh": "出汗"
+      },
+      "source_ids": [
+        "src9"
+      ],
+      "children": []
+    },
+    {
+      "id": "s04",
+      "label": {
+        "zh": "身体发热或皮肤湿冷"
+      },
+      "source_ids": [
+        "src10",
+        "src24"
+      ],
+      "children": []
+    },
+    {
+      "id": "s05",
+      "label": {
+        "zh": "恶心"
+      },
+      "source_ids": [
+        "src11",
+        "src23"
+      ],
+      "children": []
+    },
+    {
+      "id": "s06",
+      "label": {
+        "zh": "视觉改变，眼前发白或发黑"
+      },
+      "source_ids": [
+        "src12",
+        "src25"
+      ],
+      "children": []
+    },
+    {
+      "id": "s07",
+      "label": {
+        "zh": "站起过快时诱发"
+      },
+      "source_ids": [
+        "src2",
+        "src28"
+      ],
+      "children": []
+    },
+    {
+      "id": "s08",
+      "label": {
+        "zh": "未进食或饮水不足时诱发"
+      },
+      "source_ids": [
+        "src3"
+      ],
+      "children": []
+    },
+    {
+      "id": "s09",
+      "label": {
+        "zh": "炎热环境中诱发"
+      },
+      "source_ids": [
+        "src4",
+        "src26"
+      ],
+      "children": []
+    },
+    {
+      "id": "s10",
+      "label": {
+        "zh": "情绪激动、愤怒或剧痛时诱发"
+      },
+      "source_ids": [
+        "src5",
+        "src27"
+      ],
+      "children": []
+    },
+    {
+      "id": "s11",
+      "label": {
+        "zh": "心悸或心跳不规则"
+      },
+      "source_ids": [
+        "src40",
+        "src41"
+      ],
+      "children": []
+    },
+    {
+      "id": "s12",
+      "label": {
+        "zh": "乏力或虚弱感"
+      },
+      "source_ids": [
+        "src36",
+        "src47"
+      ],
+      "children": []
+    },
+    {
+      "id": "s13",
+      "label": {
+        "zh": "视物模糊"
+      },
+      "source_ids": [
+        "src35"
+      ],
+      "children": []
+    },
+    {
+      "id": "s14",
+      "label": {
+        "zh": "意识模糊"
+      },
+      "source_ids": [
+        "src37",
+        "src50"
+      ],
+      "children": []
+    }
+  ],
+  "red_flags": [
+    {
+      "id": "r01",
+      "label": {
+        "zh": "没有呼吸"
+      },
+      "source_ids": [
+        "src13"
+      ],
+      "children": []
+    },
+    {
+      "id": "r02",
+      "label": {
+        "zh": "1 分钟内无法唤醒"
+      },
+      "source_ids": [
+        "src14"
+      ],
+      "children": []
+    },
+    {
+      "id": "r03",
+      "label": {
+        "zh": "未完全恢复，或言语、活动困难"
+      },
+      "source_ids": [
+        "src15"
+      ],
+      "children": []
+    },
+    {
+      "id": "r04",
+      "label": {
+        "zh": "胸痛或心跳剧烈、扑动、不规则"
+      },
+      "source_ids": [
+        "src16"
+      ],
+      "children": []
+    },
+    {
+      "id": "r05",
+      "label": {
+        "zh": "晕厥前或晕厥后严重受伤"
+      },
+      "source_ids": [
+        "src17"
+      ],
+      "children": []
+    },
+    {
+      "id": "r06",
+      "label": {
+        "zh": "身体摇晃或抽动（抽搐）"
+      },
+      "source_ids": [
+        "src18"
+      ],
+      "children": []
+    },
+    {
+      "id": "r07",
+      "label": {
+        "zh": "运动中晕厥"
+      },
+      "source_ids": [
+        "src19"
+      ],
+      "children": []
+    },
+    {
+      "id": "r08",
+      "label": {
+        "zh": "平卧时晕厥"
+      },
+      "source_ids": [
+        "src20"
+      ],
+      "children": []
+    },
+    {
+      "id": "r09",
+      "label": {
+        "zh": "心跳快或不规则，并伴晕厥、胸痛或呼吸困难"
+      },
+      "source_ids": [
+        "src43",
+        "src44",
+        "src16"
+      ],
+      "children": []
+    },
+    {
+      "id": "r10",
+      "label": {
+        "zh": "首次癫痫发作，或持续超过 5 分钟、24 小时内发作 3 次以上"
+      },
+      "source_ids": [
+        "src54",
+        "src55",
+        "src56"
+      ],
+      "children": []
+    }
+  ],
+  "causes": [
+    {
+      "id": "c01",
+      "name": {
+        "zh": "血管迷走性晕厥"
+      },
+      "note": {
+        "zh": "情绪困扰、剧痛或炎热等触发的短暂意识丧失。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s10",
+        "s09",
+        "s02"
+      ],
+      "source_ids": [
+        "src5",
+        "src27",
+        "src4"
+      ]
+    },
+    {
+      "id": "c02",
+      "name": {
+        "zh": "直立性低血压"
+      },
+      "note": {
+        "zh": "站起或体位突然改变时血压偏低，可导致头晕或晕厥。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s07",
+        "s13"
+      ],
+      "source_ids": [
+        "src2",
+        "src38",
+        "src32"
+      ]
+    },
+    {
+      "id": "c03",
+      "name": {
+        "zh": "脱水或高温相关"
+      },
+      "note": {
+        "zh": "体液不足或高温环境可引起头晕，严重时可与休克相关。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s09",
+        "s02",
+        "s12"
+      ],
+      "source_ids": [
+        "src26",
+        "src45",
+        "src49"
+      ]
+    },
+    {
+      "id": "c04",
+      "name": {
+        "zh": "心律失常（如心房颤动）"
+      },
+      "note": {
+        "zh": "心跳不规则或过快，可伴头晕、乏力或近乎晕厥。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s11",
+        "s02",
+        "s12"
+      ],
+      "source_ids": [
+        "src39",
+        "src40",
+        "src42"
+      ]
+    },
+    {
+      "id": "c05",
+      "name": {
+        "zh": "低血糖"
+      },
+      "note": {
+        "zh": "血糖下降被列为晕厥的可能原因之一。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s12"
+      ],
+      "source_ids": [
+        "src30"
+      ]
+    },
+    {
+      "id": "c06",
+      "name": {
+        "zh": "药物或酒精相关"
+      },
+      "note": {
+        "zh": "某些药物或饮酒过量被列为晕厥的可能原因。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s02"
+      ],
+      "source_ids": [
+        "src7",
+        "src29"
+      ]
+    },
+    {
+      "id": "c07",
+      "name": {
+        "zh": "癫痫发作样事件"
+      },
+      "note": {
+        "zh": "发作时可出现肢体抽动和意识丧失，首次发作或持续时间异常时需紧急处理。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s06",
+        "s14"
+      ],
+      "source_ids": [
+        "src51",
+        "src52",
+        "src18"
+      ]
+    },
+    {
+      "id": "c08",
+      "name": {
+        "zh": "其他心脏问题"
+      },
+      "note": {
+        "zh": "公开资料将心脏问题列为晕厥的原因之一。"
+      },
+      "frequency": "less_common",
+      "ratio": null,
+      "supporting_symptoms": [
+        "s11"
+      ],
+      "source_ids": [
+        "src6",
+        "src31"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "src1",
+      "title": "Fainting - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/fainting/",
+      "quote": "Fainting is when you pass out for a short time.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src2",
+      "title": "Fainting - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/fainting/",
+      "quote": "standing up too quickly – this could be a sign of low blood pressure",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src3",
+      "title": "Fainting - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/fainting/",
+      "quote": "not eating or drinking enough",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src4",
+      "title": "Fainting - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/fainting/",
+      "quote": "being too hot",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src5",
+      "title": "Fainting - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/fainting/",
+      "quote": "being very upset, angry or in severe pain",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src6",
+      "title": "Fainting - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/fainting/",
+      "quote": "heart problems",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src7",
+      "title": "Fainting - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/fainting/",
+      "quote": "taking drugs or drinking too much alcohol",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src8",
+      "title": "Fainting - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/fainting/",
+      "quote": "dizziness",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src9",
+      "title": "Fainting - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/fainting/",
+      "quote": "sweating",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src10",
+      "title": "Fainting - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/fainting/",
+      "quote": "feeling warm or hot",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src11",
+      "title": "Fainting - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/fainting/",
+      "quote": "feeling sick",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src12",
+      "title": "Fainting - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/fainting/",
+      "quote": "changes to your vision",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src13",
+      "title": "Fainting - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/fainting/",
+      "quote": "is not breathing",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src14",
+      "title": "Fainting - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/fainting/",
+      "quote": "cannot be woken up within 1 minute",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src15",
+      "title": "Fainting - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/fainting/",
+      "quote": "has not fully recovered or has difficulty with speech or movement",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src16",
+      "title": "Fainting - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/fainting/",
+      "quote": "has chest pain or a pounding, fluttering or irregular heartbeat (heart palpitations)",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src17",
+      "title": "Fainting - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/fainting/",
+      "quote": "has seriously hurt themselves before or after fainting",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src18",
+      "title": "Fainting - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/fainting/",
+      "quote": "is shaking or jerking (having a seizure or fit)",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src19",
+      "title": "Fainting - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/fainting/",
+      "quote": "fainted while exercising",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src20",
+      "title": "Fainting - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/fainting/",
+      "quote": "fainted while lying down",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src21",
+      "title": "Fainting - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/fainting/",
+      "quote": "Usually, the person who has fainted will wake up within 30 seconds.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src22",
+      "title": "Syncope | Fainting | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/fainting.html",
+      "quote": "Fainting is a temporary loss of consciousness.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src23",
+      "title": "Syncope | Fainting | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/fainting.html",
+      "quote": "If you're about to faint, you'll feel dizzy, lightheaded, or nauseous.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src24",
+      "title": "Syncope | Fainting | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/fainting.html",
+      "quote": "Your skin may be cold and clammy.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src25",
+      "title": "Syncope | Fainting | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/fainting.html",
+      "quote": "Your field of vision may \"white out\" or \"black out.\"",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src26",
+      "title": "Syncope | Fainting | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/fainting.html",
+      "quote": "Heat or dehydration",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src27",
+      "title": "Syncope | Fainting | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/fainting.html",
+      "quote": "Emotional distress",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src28",
+      "title": "Syncope | Fainting | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/fainting.html",
+      "quote": "Standing up too quickly",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src29",
+      "title": "Syncope | Fainting | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/fainting.html",
+      "quote": "Certain medicines",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src30",
+      "title": "Syncope | Fainting | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/fainting.html",
+      "quote": "Drop in blood sugar",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src31",
+      "title": "Syncope | Fainting | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/fainting.html",
+      "quote": "Heart problems",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src32",
+      "title": "Syncope | Fainting | MedlinePlus",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "year": "2025",
+      "url": "https://medlineplus.gov/fainting.html",
+      "quote": "Fainting usually happens when your blood pressure drops suddenly, causing a decrease in blood flow to your brain.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src33",
+      "title": "Low blood pressure (hypotension) - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/conditions/low-blood-pressure-hypotension/",
+      "quote": "lightheadedness or dizziness",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src34",
+      "title": "Low blood pressure (hypotension) - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/conditions/low-blood-pressure-hypotension/",
+      "quote": "feeling sick",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src35",
+      "title": "Low blood pressure (hypotension) - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/conditions/low-blood-pressure-hypotension/",
+      "quote": "blurred vision",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src36",
+      "title": "Low blood pressure (hypotension) - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/conditions/low-blood-pressure-hypotension/",
+      "quote": "generally feeling weak",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src37",
+      "title": "Low blood pressure (hypotension) - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/conditions/low-blood-pressure-hypotension/",
+      "quote": "confusion",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src38",
+      "title": "Low blood pressure (hypotension) - NHS",
+      "org": "NHS",
+      "year": "2023",
+      "url": "https://www.nhs.uk/conditions/low-blood-pressure-hypotension/",
+      "quote": "If you get symptoms when you stand up or suddenly change position, you may have a type of low blood pressure called postural hypotension.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src39",
+      "title": "Atrial fibrillation - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/atrial-fibrillation/",
+      "quote": "Atrial fibrillation (sometimes called afib or AF) is a type of heart rhythm problem where your heartbeat is not steady.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src40",
+      "title": "Atrial fibrillation - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/atrial-fibrillation/",
+      "quote": "an irregular heartbeat, where your pulse is not steady",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src41",
+      "title": "Atrial fibrillation - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/atrial-fibrillation/",
+      "quote": "suddenly feeling like your heart is pounding, racing, fluttering, skipping or missing a beat ( heart palpitations ) – this may last for a few seconds up to a few minutes",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src42",
+      "title": "Atrial fibrillation - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/atrial-fibrillation/",
+      "quote": "feeling short of breath, lightheaded, dizzy or like you might faint",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src43",
+      "title": "Atrial fibrillation - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/atrial-fibrillation/",
+      "quote": "You currently have a fast or irregular heartbeat, and any of these symptoms:",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src44",
+      "title": "Atrial fibrillation - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/atrial-fibrillation/",
+      "quote": "fainting, feeling dizzy or falling over",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src45",
+      "title": "Dehydration - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/dehydration/",
+      "quote": "feeling dizzy or lightheaded",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src46",
+      "title": "Dehydration - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/dehydration/",
+      "quote": "feeling thirsty",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src47",
+      "title": "Dehydration - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/dehydration/",
+      "quote": "feeling tired",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src48",
+      "title": "Dehydration - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/dehydration/",
+      "quote": "dark yellow, strong-smelling pee",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src49",
+      "title": "Dehydration - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/dehydration/",
+      "quote": "These could be signs of shock, which is a serious complication of dehydration.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src50",
+      "title": "Dehydration - NHS",
+      "org": "NHS",
+      "year": "2026",
+      "url": "https://www.nhs.uk/conditions/dehydration/",
+      "quote": "are confused",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src51",
+      "title": "Epilepsy - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/epilepsy/",
+      "quote": "Usually the only symptom of epilepsy is having seizures.",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src52",
+      "title": "Epilepsy - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/epilepsy/",
+      "quote": "jerking or twitching movements in your body",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src53",
+      "title": "Epilepsy - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/epilepsy/",
+      "quote": "losing awareness of what's around you – you may stare into space and not be able to respond normally",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src54",
+      "title": "Epilepsy - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/epilepsy/",
+      "quote": "it's the first time it's happened",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src55",
+      "title": "Epilepsy - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/epilepsy/",
+      "quote": "it lasts longer than is usual for them, or longer than 5 minutes if you do not know how long their seizures usually last",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "id": "src56",
+      "title": "Epilepsy - NHS",
+      "org": "NHS",
+      "year": "2025",
+      "url": "https://www.nhs.uk/conditions/epilepsy/",
+      "quote": "they've now had 3 or more seizures in 24 hours",
+      "quote_lang": "en",
+      "retrieved": "2026-12-09",
+      "verified": false,
+      "review_status": "待人工复核"
+    }
+  ],
+  "children_reserved": true
+}

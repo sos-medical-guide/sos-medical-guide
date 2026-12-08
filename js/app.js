@@ -11,6 +11,7 @@
   var location = window.SOSMG.location;
   var card = window.SOSMG.card;
   var symptom = window.SOSMG.symptom;
+  var hospital = window.SOSMG.hospital;
 
   var appRoot = null;
   var overlayRoot = null;
@@ -19,6 +20,7 @@
   var regionsData = null;
   var overlayState = null;
   var locationPrompted = false;
+  var sessionPosition = null;
 
   function t(key, params) {
     return i18n.t(key, params);
@@ -189,6 +191,8 @@
 
     frag.appendChild(renderDial());
 
+    frag.appendChild(navButton(t('home.hospitals.button'), 'btn btn-secondary home-hospitals-button', '#/hospitals'));
+
     var cardSection = el('section', 'section');
     cardSection.appendChild(el('h2', '', t('home.card.section')));
     cardSection.appendChild(el('p', 'section-sub', t('home.card.desc')));
@@ -247,6 +251,7 @@
   function render(options) {
     var keepScroll = !!(options && options.keepScroll);
     var scrollY = window.scrollY;
+    hospital.onLeave();
     appRoot.textContent = '';
     var hash = window.location.hash;
     var route = matchSymptomRoute(hash);
@@ -266,6 +271,21 @@
       makeDialLink: makeDialLink,
       chooseLocation: function () {
         showOverlay({ type: 'consent' });
+      }
+    };
+    var hospitalCtx = {
+      navigate: navigate,
+      refresh: function () {
+        render({ keepScroll: true });
+      },
+      t: t,
+      lang: i18n.getLang(),
+      makeDialBar: renderDial,
+      getSavedLocation: function () {
+        return location.readLocation(window.localStorage);
+      },
+      getUserPosition: function () {
+        return sessionPosition;
       }
     };
 
@@ -288,6 +308,8 @@
       }
     } else if (!hash || hash === '#' || hash === '#/') {
       renderHome(main);
+    } else if (hash === '#/hospitals') {
+      main.appendChild(hospital.renderPage(hospitalCtx));
     } else if (hash === '#/card') {
       card.renderView(main, cardCtx);
     } else if (hash === '#/card/edit') {
@@ -374,6 +396,7 @@
       var resolved = null;
       if (typeof lat === 'number' && typeof lng === 'number') {
         resolved = location.resolve(regionsData, lat, lng);
+        sessionPosition = { lat: lat, lng: lng };
       }
       lat = null;
       lng = null;
@@ -398,6 +421,43 @@
     }
     locationPrompted = true;
     showOverlay({ type: 'consent' });
+  }
+
+  /* 首次访问时 SW 可能尚未接管页面，等接管后补一次同源数据请求，
+   * 让数据进入运行时缓存，从而一次在线访问即可离线读取。 */
+  function warmDataCache() {
+    if (!('serviceWorker' in navigator)) {
+      return;
+    }
+    function controlled() {
+      if (navigator.serviceWorker.controller) {
+        return Promise.resolve();
+      }
+      return new Promise(function (resolve) {
+        navigator.serviceWorker.addEventListener('controllerchange', function changed() {
+          navigator.serviceWorker.removeEventListener('controllerchange', changed);
+          resolve();
+        });
+      });
+    }
+    navigator.serviceWorker.ready.then(controlled).then(function () {
+      var urls = [
+        './data/emergency-numbers.json',
+        './data/regions.json',
+        './data/hospitals.json',
+        './data/symptoms/index.json'
+      ];
+      symptom.categories().forEach(function (item) {
+        urls.push('./data/symptoms/' + item.id + '.json');
+      });
+      urls.forEach(function (url) {
+        fetch(url).catch(function () {
+          return;
+        });
+      });
+    }).catch(function () {
+      return;
+    });
   }
 
   function buildSwitcher() {
@@ -434,7 +494,8 @@
       }),
       symptom.loadIndex().then(function () {
         return symptom.loadAll();
-      })
+      }),
+      hospital.load()
     ]).then(function () {
       i18n.applyStatic(document);
       buildSwitcher();
@@ -445,6 +506,7 @@
         renderOverlay();
       });
       render();
+      warmDataCache();
     });
   }
 

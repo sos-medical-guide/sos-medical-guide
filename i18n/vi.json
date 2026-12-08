@@ -9,7 +9,6 @@
   "common.ok": "知道了",
   "common.cancel": "取消",
   "common.back": "返回首页",
-
   "home.title": "急救信息与就医导航",
   "home.subtitle": "本机离线可用，信息来自公开资料",
   "home.disclaimer": "仅供了解，不是诊断，紧急情况请直接拨打急救。本页信息来自公开资料，尚未经人工复核；不构成医疗建议。",
@@ -21,7 +20,6 @@
   "home.location.change": "更改",
   "footer.version": "版本：{version}",
   "footer.rules": "规则版本：{version}",
-
   "dial.button": "立即拨打急救",
   "dial.location_line": "当前所在地：{place}，急救电话 {number}",
   "dial.verify_tag": "待人工复核",
@@ -30,7 +28,6 @@
   "dial.choose_location": "选择所在地",
   "dial.others.title": "其他紧急号码",
   "dial.source": "来源",
-
   "loc.consent.title": "使用位置信息",
   "loc.consent.purpose": "用于选择所在国家/城市的急救电话，并给附近医院排序。",
   "loc.consent.privacy": "位置只在本机计算，不上传、不保存。",
@@ -42,7 +39,6 @@
   "loc.country.confirm": "确认",
   "loc.country.cancel": "取消",
   "loc.locating": "正在定位，请稍候…",
-
   "card.notice": "仅保存在本机，不上传",
   "card.view.title": "本机急救卡",
   "card.edit.title": "编辑本机急救卡",
@@ -68,7 +64,6 @@
   "card.load.readFail": "本机急救卡数据读取失败，已按空卡显示，原数据仍保留在本机。",
   "card.load.migrateFail": "本机旧版急救卡数据迁移未完成，已按空卡显示，原数据仍保留在本机。",
   "card.migration.contactName": "{name}（{relation}）",
-
   "card.group.blood": "血型与 Rh",
   "card.field.bloodType": "血型",
   "card.field.rh": "Rh",
@@ -95,7 +90,6 @@
   "card.field.contactPhone": "电话",
   "card.placeholder.phone": "电话",
   "card.hint.contactPhone": "普通文本，不校验、不生成链接",
-
   "card.opt.select": "请选择",
   "card.opt.blood.A": "A",
   "card.opt.blood.B": "B",
@@ -142,7 +136,6 @@
   "card.opt.lang.en": "英文",
   "card.opt.lang.vi": "越南语",
   "card.opt.lang.other": "其他",
-
   "card.readout.bloodType": "血型（含 Rh）",
   "card.readout.allergy": "过敏",
   "card.readout.chronic": "慢性病",
@@ -162,9 +155,7 @@
   "card.readout.weightEmpty": "体重：未填写",
   "card.join.comma": "，",
   "card.join.enum": "、",
-
   "frame.cover": "此页面不允许被嵌入显示。",
-
   "symptom.empty": "资料整理中",
   "symptom.zh_only": "症状资料暂仅提供中文",
   "tag.machine": "机器翻译·待复核",
@@ -182,5 +173,33 @@
   "symptom.ratio.population": "范围：{population}",
   "symptom.ratio.quote": "来源原文：{quote}",
   "symptom.result.source_ref": "来源 {id}",
-  "source.quote": "原文：{quote}"
+  "source.quote": "原文：{quote}",
+  "home.hospitals.button": "附近医院",
+  "hospital.title": "附近医院",
+  "hospital.legend.title": "图例",
+  "hospital.legend.pti": "PTI 直付（保险直付）",
+  "hospital.legend.grade3a": "三级甲等",
+  "hospital.legend.grade2a": "二级甲等",
+  "hospital.legend.public": "公立",
+  "hospital.legend.private": "私立",
+  "hospital.legend.emergency": "设有急诊",
+  "hospital.legend.night": "夜间/节假日急诊",
+  "hospital.fact.pti": "PTI 直付",
+  "hospital.fact.grade3a": "三级甲等",
+  "hospital.fact.grade2a": "二级甲等",
+  "hospital.fact.public": "公立",
+  "hospital.fact.private": "私立",
+  "hospital.fact.emergency": "设有急诊",
+  "hospital.fact.night": "夜间/节假日急诊",
+  "hospital.source": "来源",
+  "hospital.address": "地址",
+  "hospital.city.label": "城市",
+  "hospital.view.list": "列表",
+  "hospital.view.map": "地图",
+  "hospital.map.on_card": "在地图上查看",
+  "hospital.distance": "{value} 公里",
+  "hospital.map.fallback": "地图暂时无法加载，已为你显示列表",
+  "hospital.map.no_coords": "该城市暂无可在地图上显示的医院坐标",
+  "hospital.map.osm": "© OpenStreetMap contributors",
+  "hospital.empty": "资料整理中"
 }

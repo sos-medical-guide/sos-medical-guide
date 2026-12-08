@@ -1,6 +1,6 @@
 # 急救信息与就医导航 · 静态骨架
 
-版本 `0.4.0-symptoms`。纯 HTML / CSS / 原生 JS，无构建步骤、无外部请求。本版本在四种语言界面、拨号入口、本机定位落地、手动选国家与本机急救卡之上，新增症状两级菜单、危险信号横幅与公开资料原因/来源结果页。
+版本 `0.5.0-hospitals`。纯 HTML / CSS / 原生 JS，无构建步骤、无外部请求（地图瓦片除外，且只在用户打开地图视图后请求）。本版本在四种语言界面、拨号入口、本机定位落地、本机急救卡、症状两级菜单与危险信号横幅之上，新增附近医院列表、来源链接、手绘 SVG 图例与 Leaflet / OSM 地图视图。
 
 页面固定文案一律从 `i18n/*.json` 取值。来自公开资料的内容逐条附小字标签「依据公开资料·待复核」。首页说明条载明：仅供了解，不是诊断，紧急情况请直接拨打急救；本页信息来自公开资料，尚未经人工复核；不构成医疗建议。
 
@@ -28,7 +28,10 @@ python3 -m http.server 8000
 | `js/config.js` | 应用版本与规则版本标识；不配置号码 |
 | `js/data.js` | 旧版症状入口数据槽，已不再使用，保留仅为兼容预缓存清单 |
 | `js/symptom.js` | 症状索引/类别数据加载、内存勾选状态、勾选页与结果页渲染、危险信号横幅 |
-| `data/` | 调度方核对数据：`emergency-numbers.json`、`regions.json`、`symptoms/index.json` 与 `symptoms/*.json` |
+| `js/hospital.js` | 医院数据加载、城市下拉与列表卡片、来源链接、内存距离排序、图例与 Leaflet 地图视图 |
+| `data/` | 调度方核对数据：`emergency-numbers.json`、`regions.json`、`hospitals.json`、`symptoms/index.json` 与 `symptoms/*.json` |
+| `icons/hospital/` | 7 个手绘单色线条 SVG 事实图标（当前颜色，24×24） |
+| `vendor/leaflet/` | Leaflet 1.9.4 官方 dist 文件、许可证与 SHA-256 清单 |
 | `js/card.js` | 急救卡 v2 的读写、v1 迁移、填写页与查看页渲染 |
 | `js/app.js` | 路由、首页拨号区、语言切换、定位说明层与选国家层 |
 | `js/guard.js` | 防嵌入脚本，提示文字由 i18n 填充 |
@@ -123,6 +126,41 @@ python3 -m http.server 8000
 - `sources` 条目：`id`、`title`、`org`、`year`、`url`、`quote`、`quote_lang`、`retrieved`、`verified`、`review_status`；URL 仅在用户点击时打开。
 - 多语言字段按 `field[lang]` 读取，缺失回退 `field.zh`；命中非中文字段时在对应块旁显示复核标签。勾选状态只存内存，不写本机存储、不进 URL。
 
+`data/hospitals.json`：
+
+```json
+{
+  "schema_version": 1,
+  "cities": [
+    {
+      "id": "vn-hcmc",
+      "country": "VN",
+      "name": { "zh": "...", "en": "...", "vi": "..." },
+      "hospitals": [
+        {
+          "id": "vn-hcmc-003",
+          "name": { "local": "...", "en": null, "zh": "..." },
+          "name_source": { "source_url": "...", "quote": "..." },
+          "address": { "text": "...", "source_url": "...", "quote": "..." },
+          "coordinates": null,
+          "ownership": null,
+          "grade": null,
+          "emergency_department": { "value": true, "source_url": "...", "quote": "..." },
+          "night_holiday_emergency": null,
+          "pti_direct_billing": null
+        }
+      ]
+    }
+  ]
+}
+```
+
+- 城市顺序按数据来源排列，城市内保持文件原顺序；只保留官方页面明确写有急诊的医院。
+- 医院名称：中文取 `name.zh`，英文取 `name.en`（缺失回退 `name.local`），越南文取 `name.local`，泰文取 `name.en` 或 `name.local`；`name.local` 作为小字显示。地址使用 `address.text` 原文。
+- 事实图标（PTI 直付、三甲、两甲、公立、私立、急诊、夜间/节假日急诊）只在对应事实存在且为真时显示，并且始终伴随文字；其他等级原文以文字标签显示，不配图标。每条事实后有「来源」外链，指向该事实的 `source_url`。
+- 默认城市取已保存所在地的 `entityId` 对应城市；对应不上时取当前国家第一个城市；没有所在地时取第一个城市。用户选城市只留内存。
+- 距离只在本会话同意定位成功且医院有来源坐标时计算，单位公里、保留一位小数，无坐标医院排在后面；坐标不写入存储、URL 或日志。
+
 ## 定位与隐私
 
 - 首次使用且没有已保存的所在地时，先显示页面内说明层；只有用户点「同意并定位」后才调用 `navigator.geolocation.getCurrentPosition`，参数为 `timeout: 8000`、`enableHighAccuracy: false`、`maximumAge: 0`。
@@ -160,9 +198,10 @@ python3 -m http.server 8000
 
 ## 离线与安全约束
 
-- service worker：`sosmg-shell-v4` 预缓存外壳、四个词库与全部 JS；数据文件不进预缓存清单，整个 `data/` 路径的 GET 走网络优先、成功响应写入 `sosmg-data-v4`，离线回退缓存。启动时会预读症状索引及其中全部类别，因此离线时首页号码、症状卡片、勾选页与已缓存数据均可用。
-- meta CSP：`default-src 'self'`，`script-src 'self'`；无内联脚本、无内联样式、无内联事件属性；DOM 输出只用 `textContent`，不使用 `eval` / `innerHTML`。
-- 无 CDN、无第三方请求、无外部字体；所有路径相对，可部署在 `/sos-medical-guide/` 子路径下。
+- service worker：`sosmg-shell-v5` 预缓存外壳、四个词库、全部 JS、医院页 SVG 图标与 `vendor/leaflet/` 文件；数据文件不进预缓存清单，整个 `data/` 路径的 GET 走网络优先、成功响应写入 `sosmg-data-v5`，离线回退缓存。启动时会预读症状索引及其中全部类别与医院数据，因此离线时首页号码、症状卡片、勾选页与已缓存数据均可用。
+- fetch 处理对非同源请求直接返回，不调用 `respondWith`、不写入任何缓存；地图瓦片不进入 CacheStorage。
+- meta CSP：`default-src 'self'`，`script-src 'self'`，`img-src 'self' data: https://tile.openstreetmap.org`；无内联脚本、无内联样式、无内联事件属性；DOM 输出只用 `textContent`，不使用 `eval` / `innerHTML`。
+- 无 CDN、无外部字体；除用户打开地图视图后请求的 OSM 瓦片外，页面加载期间没有跨域请求。所有路径相对，可部署在 `/sos-medical-guide/` 子路径下。
 - 不接后端、不做登录、不上传数据；急救卡与语言/所在地偏好只写浏览器本机存储。
 - 防嵌入：`js/guard.js` 检测到页面被嵌入时隐藏主体。
 
@@ -174,9 +213,15 @@ SVG 源文件为手写医疗十字示意；PNG 由脚本生成，仅用 Python �
 python3 tools/gen_icons.py
 ```
 
+## 第三方：Leaflet
+
+- 版本：Leaflet 1.9.4（官方发布：`https://github.com/Leaflet/Leaflet/releases/tag/v1.9.4`；官网：`https://leafletjs.com`）。
+- 许可证：BSD-2-Clause，文本见 `vendor/leaflet/LICENSE`。
+- 文件与 SHA-256 清单：`vendor/leaflet/VERSION.txt`。其中每个哈希都在复制后的项目文件上用 `shasum -a 256` 实算，并与官方原件逐一比对一致。
+- 瓦片使用 `https://tile.openstreetmap.org/{z}/{x}/{y}.png`，无 API key、无子域名；署名「© OpenStreetMap contributors」链接到 `https://www.openstreetmap.org/copyright`。只有进入地图视图才会请求瓦片；5 秒内没有成功瓦片、出现瓦片错误且无成功瓦片，或 `navigator.onLine` 为 false 时自动回到列表并提示。
+
 ## 后续待办
 
-- 调度方放入核对过的号码与区域数据后，验证拨号与定位落地的真实表现。
 - 翻译工具逐 key 处理 `en` / `vi` / `th` 词库。
 - 症状数据当前只有中文字段；翻译工具补齐 en/vi/th 字段后，机器翻译复核标签会随命中情况显示。
 - 实现本地加密导出与恢复码；当前两个按钮禁用。
