@@ -1,15 +1,15 @@
 'use strict';
 
 /*
- * 防嵌入脚本：meta CSP 不支持 frame-ancestors，因此用脚本处理。
- * 若页面被放进 iframe 等框架，则隐藏主体并显示提示。
+ * meta CSP cannot express frame-ancestors, so frame detection is done here.
+ * The visible text is filled by i18n.applyStatic after dictionaries load.
  */
 (function () {
   if (window.top !== window.self) {
     document.documentElement.classList.add('is-framed');
     var cover = document.createElement('div');
     cover.className = 'frame-cover';
-    cover.textContent = '此页面不允许被嵌入显示。';
+    cover.setAttribute('data-i18n', 'frame.cover');
     document.body.appendChild(cover);
   }
 })();

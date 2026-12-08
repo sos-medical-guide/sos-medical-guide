@@ -1,9 +1,9 @@
 'use strict';
 
 /*
- * 本机急救卡（v2）：仅使用 localStorage，不上传、不联网、不预置任何数据。
- * 所有写入 DOM 的内容都通过 textContent，避免拼接 HTML。
- * 迁移函数写成纯函数，便于在无浏览器环境下做单元测试。
+ * Local emergency card (v2). Only localStorage is used; no upload, no network.
+ * All DOM text goes through textContent and the i18n dictionary.
+ * Pure helpers are exposed for testing and avoid any browser globals.
  */
 (function () {
   window.SOSMG = window.SOSMG || {};
@@ -12,74 +12,78 @@
   var KEY_V1 = 'sosmg.v1.card';
   var SCHEMA = 2;
   var MAX_CONTACTS = 5;
+  var ctxRef = null;
 
-  // ---------- 固定选项（均为示例占位文案） ----------
+  function T(key, params) {
+    return ctxRef && typeof ctxRef.t === 'function' ? ctxRef.t(key, params) : key;
+  }
+
+  // ---------- Fixed option values; display labels come from i18n ----------
   var BLOOD_TYPES = [
-    { value: '', label: '请选择' },
-    { value: 'A', label: 'A' },
-    { value: 'B', label: 'B' },
-    { value: 'AB', label: 'AB' },
-    { value: 'O', label: 'O' },
-    { value: 'unknown', label: '不清楚' }
+    { value: '', key: 'card.opt.select' },
+    { value: 'A', key: 'card.opt.blood.A' },
+    { value: 'B', key: 'card.opt.blood.B' },
+    { value: 'AB', key: 'card.opt.blood.AB' },
+    { value: 'O', key: 'card.opt.blood.O' },
+    { value: 'unknown', key: 'card.opt.blood.unknown' }
   ];
   var RH_TYPES = [
-    { value: '', label: '请选择' },
-    { value: 'positive', label: '阳性' },
-    { value: 'negative', label: '阴性' },
-    { value: 'unknown', label: '不清楚' }
+    { value: '', key: 'card.opt.select' },
+    { value: 'positive', key: 'card.opt.rh.positive' },
+    { value: 'negative', key: 'card.opt.rh.negative' },
+    { value: 'unknown', key: 'card.opt.rh.unknown' }
   ];
   var CHRONIC_OPTIONS = [
-    { value: 'hypertension', label: '高血压' },
-    { value: 'heart', label: '心脏病' },
-    { value: 'diabetes', label: '糖尿病' },
-    { value: 'asthma', label: '哮喘/慢阻肺' },
-    { value: 'epilepsy', label: '癫痫' },
-    { value: 'stroke', label: '中风史' },
-    { value: 'kidney', label: '肾病' },
-    { value: 'liver', label: '肝病' },
-    { value: 'bleeding', label: '出血性疾病或正在抗凝' },
-    { value: 'pregnancy', label: '怀孕（可选）' },
-    { value: 'other', label: '其他' }
+    { value: 'hypertension', key: 'card.opt.chronic.hypertension' },
+    { value: 'heart', key: 'card.opt.chronic.heart' },
+    { value: 'diabetes', key: 'card.opt.chronic.diabetes' },
+    { value: 'asthma', key: 'card.opt.chronic.asthma' },
+    { value: 'epilepsy', key: 'card.opt.chronic.epilepsy' },
+    { value: 'stroke', key: 'card.opt.chronic.stroke' },
+    { value: 'kidney', key: 'card.opt.chronic.kidney' },
+    { value: 'liver', key: 'card.opt.chronic.liver' },
+    { value: 'bleeding', key: 'card.opt.chronic.bleeding' },
+    { value: 'pregnancy', key: 'card.opt.chronic.pregnancy' },
+    { value: 'other', key: 'card.opt.chronic.other' }
   ];
   var HEART_SUB_OPTIONS = [
-    { value: 'coronary', label: '冠心病' },
-    { value: 'heartFailure', label: '心衰' },
-    { value: 'arrhythmia', label: '心律失常' }
+    { value: 'coronary', key: 'card.opt.heart.coronary' },
+    { value: 'heartFailure', key: 'card.opt.heart.heartFailure' },
+    { value: 'arrhythmia', key: 'card.opt.heart.arrhythmia' }
   ];
   var ALLERGY_OPTIONS = [
-    { value: 'penicillin', label: '青霉素' },
-    { value: 'cephalosporin', label: '头孢' },
-    { value: 'sulfonamide', label: '磺胺' },
-    { value: 'nsaid', label: '阿司匹林/止痛药' },
-    { value: 'contrast', label: '造影剂' },
-    { value: 'latex', label: '乳胶' },
-    { value: 'food', label: '花生/海鲜等食物' },
-    { value: 'none', label: '无已知过敏' },
-    { value: 'other', label: '其他' }
+    { value: 'penicillin', key: 'card.opt.allergy.penicillin' },
+    { value: 'cephalosporin', key: 'card.opt.allergy.cephalosporin' },
+    { value: 'sulfonamide', key: 'card.opt.allergy.sulfonamide' },
+    { value: 'nsaid', key: 'card.opt.allergy.nsaid' },
+    { value: 'contrast', key: 'card.opt.allergy.contrast' },
+    { value: 'latex', key: 'card.opt.allergy.latex' },
+    { value: 'food', key: 'card.opt.allergy.food' },
+    { value: 'none', key: 'card.opt.allergy.none' },
+    { value: 'other', key: 'card.opt.allergy.other' }
   ];
   var MEDICATION_OPTIONS = [
-    { value: 'antihypertensive', label: '降压药' },
-    { value: 'antidiabetic', label: '降糖药/胰岛素' },
-    { value: 'anticoagulant', label: '抗凝药' },
-    { value: 'antiplatelet', label: '抗血小板药' },
-    { value: 'asthmaInhaler', label: '哮喘吸入剂' },
-    { value: 'antiepileptic', label: '抗癫痫药' }
+    { value: 'antihypertensive', key: 'card.opt.med.antihypertensive' },
+    { value: 'antidiabetic', key: 'card.opt.med.antidiabetic' },
+    { value: 'anticoagulant', key: 'card.opt.med.anticoagulant' },
+    { value: 'antiplatelet', key: 'card.opt.med.antiplatelet' },
+    { value: 'asthmaInhaler', key: 'card.opt.med.asthmaInhaler' },
+    { value: 'antiepileptic', key: 'card.opt.med.antiepileptic' }
   ];
   var IMPLANT_OPTIONS = [
-    { value: 'pacemaker', label: '心脏起搏器' },
-    { value: 'stent', label: '心脏支架' },
-    { value: 'joint', label: '人工关节' },
-    { value: 'transplant', label: '器官移植' }
+    { value: 'pacemaker', key: 'card.opt.implant.pacemaker' },
+    { value: 'stent', key: 'card.opt.implant.stent' },
+    { value: 'joint', key: 'card.opt.implant.joint' },
+    { value: 'transplant', key: 'card.opt.implant.transplant' }
   ];
   var LANGUAGE_OPTIONS = [
-    { value: 'zh', label: '中文' },
-    { value: 'en', label: '英文' },
-    { value: 'vi', label: '越南语' },
-    { value: 'other', label: '其他' }
+    { value: 'zh', key: 'card.opt.lang.zh' },
+    { value: 'en', key: 'card.opt.lang.en' },
+    { value: 'vi', key: 'card.opt.lang.vi' },
+    { value: 'other', key: 'card.opt.lang.other' }
   ];
 
-  // ---------- 纯数据函数（可测试） ----------
-
+  // ---------- Pure data helpers ----------
   function emptyCard() {
     return {
       schemaVersion: SCHEMA,
@@ -115,7 +119,6 @@
     });
   }
 
-  /* 宽松读取：字段缺失、类型不对都不抛异常，缺失当未填写。 */
   function normalizeV2(raw) {
     var card = emptyCard();
     if (!raw || typeof raw !== 'object') {
@@ -148,8 +151,6 @@
     if (card.contacts.length === 0) {
       card.contacts = [{ name: '', phone: '' }];
     }
-
-    // 兜底：无已知过敏与其他选项不能共存。
     if (card.allergies.indexOf('none') !== -1 && card.allergies.length > 1) {
       card.allergies = ['none'];
       card.allergiesOtherText = '';
@@ -157,32 +158,35 @@
     return card;
   }
 
-  /*
-   * 识别旧版血型自由文本：ABO 字母可在前，允许「型」「血」「Rh」与正负号/阳性/阴性。
-   * 识别成功返回 { bloodType, rh, note:'' }；否则放进「不清楚」并保留原文到备注。
-   */
+  var CJK_XING = '\u578B';
+  var CJK_XUE = '\u8840';
+  var CJK_YANG = '\u9633\u6027';
+  var CJK_YIN = '\u9634\u6027';
+  var FULL_PLUS = '\uFF0B';
+  var FULL_MINUS = '\uFF0D';
+  var BLOOD_RE = new RegExp('^(AB|A|B|O)(' + CJK_XING + ')?(' + CJK_XUE + ')?(Rh)?([+\uFF0B\\-\uFF0D]|' + CJK_YANG + '|' + CJK_YIN + ')?$', 'i');
+
   function parseBloodType(raw) {
     var text = typeof raw === 'string' ? raw.trim() : '';
     if (!text) {
       return { bloodType: '', rh: '', note: '' };
     }
     var compact = text.replace(/[\s\u3000]/g, '');
-    var match = /^(AB|A|B|O)(型)?(血)?(Rh)?([+＋\-－]|阳性|阴性)?$/i.exec(compact);
+    var match = BLOOD_RE.exec(compact);
     if (!match) {
       return { bloodType: 'unknown', rh: 'unknown', note: text };
     }
     var sign = match[5] || '';
     var rh = 'unknown';
-    if (sign === '+' || sign === '＋' || sign === '阳性') {
+    if (sign === '+' || sign === FULL_PLUS || sign === CJK_YANG) {
       rh = 'positive';
-    } else if (sign === '-' || sign === '－' || sign === '阴性') {
+    } else if (sign === '-' || sign === FULL_MINUS || sign === CJK_YIN) {
       rh = 'negative';
     }
     return { bloodType: match[1].toUpperCase(), rh: rh, note: '' };
   }
 
-  /* v1 -> v2 纯迁移：不读写存储、不碰 DOM。 */
-  function migrateV1(oldCard) {
+  function migrateV1(oldCard, translate) {
     var next = emptyCard();
     var source = oldCard && typeof oldCard === 'object' ? oldCard : {};
 
@@ -207,7 +211,9 @@
     var method = asString(source.contactMethod).trim();
     var displayName = name;
     if (name && relation) {
-      displayName = name + '（' + relation + '）';
+      displayName = typeof translate === 'function'
+        ? translate('card.migration.contactName', { name: name, relation: relation })
+        : name + ' ' + relation;
     } else if (!name && relation) {
       displayName = relation;
     }
@@ -217,7 +223,7 @@
     return next;
   }
 
-  /* 身高/体重校验：允许留空；超范围返回逐项提示。 */
+  /* Returns i18n keys, not display strings, so the pure helper stays language-neutral. */
   function validateNumbers(height, weight) {
     var errors = {};
     var h = typeof height === 'string' ? height.trim() : '';
@@ -225,19 +231,19 @@
     if (h) {
       var hValid = /^\d+$/.test(h) && Number(h) >= 30 && Number(h) <= 250;
       if (!hValid) {
-        errors.height = '身高需为 30–250 之间的整数（cm），或留空。';
+        errors.height = 'card.error.height';
       }
     }
     if (w) {
       var wValid = /^\d+(\.\d)?$/.test(w) && Number(w) >= 2 && Number(w) <= 400;
       if (!wValid) {
-        errors.weight = '体重需为 2–400 之间、最多一位小数（kg），或留空。';
+        errors.weight = 'card.error.weight';
       }
     }
     return errors;
   }
 
-  // ---------- localStorage 封装 ----------
+  // ---------- localStorage wrappers ----------
   function safeGet(key) {
     try {
       return window.localStorage.getItem(key);
@@ -264,18 +270,12 @@
     }
   }
 
-  /*
-   * 读取策略：
-   * 1) v2 存在 -> 容错解析后返回；
-   * 2) v2 不存在且 v1 存在 -> 迁移；写入 v2 并读回校验成功后删除 v1；
-   * 3) 迁移/解析失败 -> 按空卡处理、给出温和提示，且不删除 v1。
-   */
   function load() {
-    var result = { card: null, notice: '' };
+    var result = { card: null, noticeKey: '' };
     var rawV2 = safeGet(KEY_V2);
     if (rawV2 !== null) {
       if (!rawV2) {
-        result.notice = '本机急救卡数据为空，已按空卡显示。';
+        result.noticeKey = 'card.load.empty';
         return result;
       }
       try {
@@ -283,10 +283,10 @@
         if (parsedV2 && typeof parsedV2 === 'object' && parsedV2.schemaVersion === SCHEMA) {
           result.card = normalizeV2(parsedV2);
         } else {
-          result.notice = '本机急救卡数据格式无法识别，已按空卡显示，原数据仍保留在本机。';
+          result.noticeKey = 'card.load.badFormat';
         }
       } catch (err) {
-        result.notice = '本机急救卡数据读取失败，已按空卡显示，原数据仍保留在本机。';
+        result.noticeKey = 'card.load.readFail';
       }
       return result;
     }
@@ -300,7 +300,7 @@
       if (!old || typeof old !== 'object') {
         throw new Error('bad v1');
       }
-      var migrated = migrateV1(old);
+      var migrated = migrateV1(old, T);
       if (!safeSet(KEY_V2, JSON.stringify(migrated))) {
         throw new Error('write failed');
       }
@@ -313,15 +313,14 @@
       result.card = normalizeV2(back);
       return result;
     } catch (err) {
-      // 清理本次迁移可能写入的坏数据，保留 v1，允许下次重试。
       safeRemove(KEY_V2);
-      result.notice = '本机旧版急救卡数据迁移未完成，已按空卡显示，原数据仍保留在本机。';
+      result.noticeKey = 'card.load.migrateFail';
       return result;
     }
   }
 
-  function save(card) {
-    var payload = normalizeV2(card);
+  function save(cardValue) {
+    var payload = normalizeV2(cardValue);
     payload.schemaVersion = SCHEMA;
     var errors = validateNumbers(payload.height, payload.weight);
     if (Object.keys(errors).length > 0) {
@@ -332,11 +331,10 @@
 
   function clear() {
     safeRemove(KEY_V2);
-    // 一并删除 v1，避免清空后重新加载时旧数据被再次迁移（复活）。
     safeRemove(KEY_V1);
   }
 
-  // ---------- DOM 小工具 ----------
+  // ---------- DOM helpers ----------
   function el(tag, cls, text) {
     var node = document.createElement(tag);
     if (cls) {
@@ -361,7 +359,7 @@
         if (skipEmpty && value === '') {
           return '';
         }
-        return options[i].label;
+        return T(options[i].key);
       }
     }
     return '';
@@ -418,7 +416,7 @@
     select.id = id;
     select.className = 'text-input';
     options.forEach(function (option) {
-      var item = el('option', '', option.label);
+      var item = el('option', '', T(option.key));
       item.value = option.value;
       select.appendChild(item);
     });
@@ -446,7 +444,7 @@
       });
       inputs[option.value] = input;
       wrap.appendChild(input);
-      wrap.appendChild(el('span', '', option.label));
+      wrap.appendChild(el('span', '', T(option.key)));
       grid.appendChild(wrap);
     });
     fieldset.appendChild(grid);
@@ -454,7 +452,7 @@
   }
 
   function addNotice(root) {
-    root.appendChild(el('div', 'card-notice', '仅保存在本机，不上传'));
+    root.appendChild(el('div', 'card-notice', T('card.notice')));
   }
 
   function addNoticeSoft(root, message) {
@@ -465,10 +463,10 @@
 
   function addSoonRow(root) {
     var row = el('div', 'soon-row');
-    var exportBtn = el('button', 'btn btn-quiet', '加密导出（即将推出）');
+    var exportBtn = el('button', 'btn btn-quiet', T('card.soon.export'));
     exportBtn.type = 'button';
     exportBtn.disabled = true;
-    var codeBtn = el('button', 'btn btn-quiet', '恢复码（即将推出）');
+    var codeBtn = el('button', 'btn btn-quiet', T('card.soon.code'));
     codeBtn.type = 'button';
     codeBtn.disabled = true;
     row.appendChild(exportBtn);
@@ -483,20 +481,24 @@
       return;
     }
     var panel = el('div', 'confirm-panel');
-    panel.appendChild(el('p', '', '确认清空本机急救卡？此操作不可撤销。'));
+    panel.appendChild(el('p', '', T('card.clear.confirm')));
     var actions = el('div', 'soon-row');
-    actions.appendChild(button('确认清空', 'btn btn-secondary', function () {
+    actions.appendChild(button(T('card.clear.ok'), 'btn btn-secondary', function () {
       clear();
-      ctx.navigate('#/card');
+      if (typeof ctx.refresh === 'function') {
+        ctx.refresh();
+      } else {
+        ctx.navigate('#/card');
+      }
     }));
-    actions.appendChild(button('取消', 'btn btn-quiet', function () {
+    actions.appendChild(button(T('card.clear.cancel'), 'btn btn-quiet', function () {
       panel.remove();
     }));
     panel.appendChild(actions);
     root.appendChild(panel);
   }
 
-  // ---------- 查看页 ----------
+  // ---------- View ----------
   function readout(title, valueNodes, big) {
     var item = el('div', 'card-readout');
     var titleClass = big ? 'readout-title readout-title-big' : 'readout-title';
@@ -522,186 +524,183 @@
   }
 
   function renderView(root, ctx) {
+    ctxRef = ctx;
     root.textContent = '';
-    root.appendChild(el('h1', 'page-title', '本机急救卡'));
+    root.appendChild(el('h1', 'page-title', T('card.view.title')));
     addNotice(root);
 
     var loaded = load();
-    addNoticeSoft(root, loaded.notice);
+    addNoticeSoft(root, loaded.noticeKey ? T(loaded.noticeKey) : '');
+    var c = loaded.card || emptyCard();
 
-    if (!loaded.card) {
-      var empty = el('div', 'card-empty');
-      empty.appendChild(el('p', '', '尚未填写'));
-      empty.appendChild(button('去填写', 'btn btn-secondary', function () {
-        ctx.navigate('#/card/edit');
-      }));
-      root.appendChild(empty);
+    var view = el('div', 'card-view');
+
+    var bloodParts = [];
+    var bloodLabel = labelOf(BLOOD_TYPES, c.bloodType, true);
+    var rhLabel = labelOf(RH_TYPES, c.rh, true);
+    if (bloodLabel) {
+      bloodParts.push(bloodLabel);
+    }
+    if (rhLabel) {
+      bloodParts.push(T('card.readout.rh', { rh: rhLabel }));
+    }
+    var bloodNodes = [line(bloodParts.length ? bloodParts.join(T('card.join.comma')) : T('card.notFilled'))];
+    if (c.bloodNote) {
+      bloodNodes.push(line(T('card.readout.bloodNote', { note: c.bloodNote })));
+    }
+    view.appendChild(readout(T('card.readout.bloodType'), bloodNodes, true));
+
+    var allergyTexts = [];
+    if (c.allergies.indexOf('none') !== -1) {
+      allergyTexts.push(T('card.opt.allergy.none'));
     } else {
-      var c = loaded.card;
-      var view = el('div', 'card-view');
-
-      // 1) 血型（含 Rh）
-      var bloodParts = [];
-      var bloodLabel = labelOf(BLOOD_TYPES, c.bloodType, true);
-      var rhLabel = labelOf(RH_TYPES, c.rh, true);
-      if (bloodLabel) {
-        bloodParts.push(bloodLabel);
-      }
-      if (rhLabel) {
-        bloodParts.push('Rh ' + rhLabel);
-      }
-      var bloodNodes = [line(bloodParts.length ? bloodParts.join('，') : '未填写')];
-      if (c.bloodNote) {
-        bloodNodes.push(line('备注：' + c.bloodNote));
-      }
-      view.appendChild(readout('血型（含 Rh）', bloodNodes, true));
-
-      // 2) 过敏
-      var allergyTexts = [];
-      if (c.allergies.indexOf('none') !== -1) {
-        allergyTexts.push('无已知过敏');
-      } else {
-        c.allergies.forEach(function (value) {
-          if (value === 'other') {
-            allergyTexts.push(c.allergiesOtherText ? '其他：' + c.allergiesOtherText : '其他');
-          } else {
-            var label = labelOf(ALLERGY_OPTIONS, value, true);
-            if (label) {
-              allergyTexts.push(label);
-            }
-          }
-        });
-      }
-      view.appendChild(readout('过敏', [allergyTexts.length ? tagList(allergyTexts) : line('未填写')], true));
-
-      // 3) 慢性病
-      var chronicTexts = [];
-      c.chronic.forEach(function (value) {
-        if (value === 'heart') {
-          var subTexts = c.chronicHeart.map(function (sub) {
-            return labelOf(HEART_SUB_OPTIONS, sub, true);
-          }).filter(function (text) {
-            return text;
-          });
-          chronicTexts.push(subTexts.length ? '心脏病（' + subTexts.join('、') + '）' : '心脏病');
-        } else if (value === 'other') {
-          chronicTexts.push(c.chronicOtherText ? '其他：' + c.chronicOtherText : '其他');
-        } else {
-          var chronicLabel = labelOf(CHRONIC_OPTIONS, value, true);
-          if (chronicLabel) {
-            chronicTexts.push(chronicLabel);
-          }
-        }
-      });
-      view.appendChild(readout('慢性病', [chronicTexts.length ? tagList(chronicTexts) : line('未填写')], false));
-
-      // 4) 用药
-      var medTexts = c.medications.map(function (value) {
-        return labelOf(MEDICATION_OPTIONS, value, true);
-      }).filter(function (text) {
-        return text;
-      });
-      if (c.medicationsSupplement) {
-        medTexts.push('补充：' + c.medicationsSupplement);
-      }
-      view.appendChild(readout('用药', [medTexts.length ? tagList(medTexts) : line('未填写')], false));
-
-      // 5) 植入物/特殊情况
-      var implantTexts = c.implants.map(function (value) {
-        return labelOf(IMPLANT_OPTIONS, value, true);
-      }).filter(function (text) {
-        return text;
-      });
-      view.appendChild(readout('植入物/特殊情况', [implantTexts.length ? tagList(implantTexts) : line('未填写')], false));
-
-      // 6) 紧急联系人
-      var contactNodes = [];
-      c.contacts.forEach(function (contact) {
-        var name = asString(contact.name).trim();
-        var phone = asString(contact.phone).trim();
-        if (name || phone) {
-          contactNodes.push(line(name && phone ? name + '　' + phone : (name || phone)));
-        }
-      });
-      view.appendChild(readout('紧急联系人', [contactNodes.length ? contactNodes[0] : line('未填写')].concat(contactNodes.slice(1)), false));
-
-      // 7) 身高体重
-      var bodyNodes = [line('身高：' + (c.height ? c.height + ' cm' : '未填写'))];
-      bodyNodes.push(line('体重：' + (c.weight ? c.weight + ' kg' : '未填写')));
-      view.appendChild(readout('身高体重', bodyNodes, false));
-
-      // 8) 沟通语言
-      var languageTexts = c.languages.map(function (value) {
+      c.allergies.forEach(function (value) {
         if (value === 'other') {
-          return c.languagesOtherText ? '其他：' + c.languagesOtherText : '其他';
+          allergyTexts.push(c.allergiesOtherText
+            ? T('card.readout.other', { text: c.allergiesOtherText })
+            : T('card.opt.allergy.other'));
+        } else {
+          var label = labelOf(ALLERGY_OPTIONS, value, true);
+          if (label) {
+            allergyTexts.push(label);
+          }
         }
-        return labelOf(LANGUAGE_OPTIONS, value, true);
-      }).filter(function (text) {
-        return text;
       });
-      view.appendChild(readout('沟通语言', [languageTexts.length ? tagList(languageTexts) : line('未填写')], false));
+    }
+    view.appendChild(readout(T('card.readout.allergy'), [allergyTexts.length ? tagList(allergyTexts) : line(T('card.notFilled'))], true));
 
-      root.appendChild(view);
+    var chronicTexts = [];
+    c.chronic.forEach(function (value) {
+      if (value === 'heart') {
+        var subTexts = c.chronicHeart.map(function (sub) {
+          return labelOf(HEART_SUB_OPTIONS, sub, true);
+        }).filter(function (text) {
+          return text;
+        });
+        chronicTexts.push(subTexts.length
+          ? T('card.readout.chronicHeart', { subs: subTexts.join(T('card.join.enum')) })
+          : T('card.opt.chronic.heart'));
+      } else if (value === 'other') {
+        chronicTexts.push(c.chronicOtherText
+          ? T('card.readout.other', { text: c.chronicOtherText })
+          : T('card.opt.chronic.other'));
+      } else {
+        var chronicLabel = labelOf(CHRONIC_OPTIONS, value, true);
+        if (chronicLabel) {
+          chronicTexts.push(chronicLabel);
+        }
+      }
+    });
+    view.appendChild(readout(T('card.readout.chronic'), [chronicTexts.length ? tagList(chronicTexts) : line(T('card.notFilled'))], false));
 
-      var actions = el('div', 'soon-row');
-      actions.appendChild(button('编辑', 'btn btn-secondary', function () {
+    var medTexts = c.medications.map(function (value) {
+      return labelOf(MEDICATION_OPTIONS, value, true);
+    }).filter(function (text) {
+      return text;
+    });
+    if (c.medicationsSupplement) {
+      medTexts.push(T('card.readout.supplement', { text: c.medicationsSupplement }));
+    }
+    view.appendChild(readout(T('card.readout.medication'), [medTexts.length ? tagList(medTexts) : line(T('card.notFilled'))], false));
+
+    var implantTexts = c.implants.map(function (value) {
+      return labelOf(IMPLANT_OPTIONS, value, true);
+    }).filter(function (text) {
+      return text;
+    });
+    view.appendChild(readout(T('card.readout.implant'), [implantTexts.length ? tagList(implantTexts) : line(T('card.notFilled'))], false));
+
+    var contactNodes = [];
+    c.contacts.forEach(function (contact) {
+      var name = asString(contact.name).trim();
+      var phone = asString(contact.phone).trim();
+      if (name || phone) {
+        contactNodes.push(line(name && phone ? name + ' ' + phone : (name || phone)));
+      }
+    });
+    var contactViewNodes = contactNodes.length > 0 ? contactNodes : [line(T('card.notFilled'))];
+    view.appendChild(readout(T('card.readout.contact'), contactViewNodes, false));
+
+    var bodyNodes = [line(c.height ? T('card.readout.height', { value: c.height }) : T('card.readout.heightEmpty'))];
+    bodyNodes.push(line(c.weight ? T('card.readout.weight', { value: c.weight }) : T('card.readout.weightEmpty')));
+    view.appendChild(readout(T('card.readout.body'), bodyNodes, false));
+
+    var languageTexts = c.languages.map(function (value) {
+      if (value === 'other') {
+        return c.languagesOtherText
+          ? T('card.readout.other', { text: c.languagesOtherText })
+          : T('card.opt.lang.other');
+      }
+      return labelOf(LANGUAGE_OPTIONS, value, true);
+    }).filter(function (text) {
+      return text;
+    });
+    view.appendChild(readout(T('card.readout.language'), [languageTexts.length ? tagList(languageTexts) : line(T('card.notFilled'))], false));
+
+    root.appendChild(view);
+
+    var actions = el('div', 'soon-row');
+    if (loaded.card) {
+      actions.appendChild(button(T('card.btn.edit'), 'btn btn-secondary', function () {
         ctx.navigate('#/card/edit');
       }));
-      actions.appendChild(button('清空', 'btn btn-quiet', function () {
+      actions.appendChild(button(T('card.btn.clear'), 'btn btn-quiet', function () {
         addClearConfirm(root, ctx);
       }));
-      root.appendChild(actions);
+    } else {
+      actions.appendChild(button(T('card.goEdit'), 'btn btn-secondary', function () {
+        ctx.navigate('#/card/edit');
+      }));
     }
+    root.appendChild(actions);
 
     addSoonRow(root);
-    root.appendChild(button('返回首页', 'btn btn-secondary', function () {
+    root.appendChild(button(T('common.back'), 'btn btn-secondary', function () {
       ctx.navigate('#/');
     }));
   }
 
-  // ---------- 填写页 ----------
+  // ---------- Edit ----------
   function renderEdit(root, ctx) {
+    ctxRef = ctx;
     root.textContent = '';
-    root.appendChild(el('h1', 'page-title', '编辑本机急救卡'));
+    root.appendChild(el('h1', 'page-title', T('card.edit.title')));
     addNotice(root);
 
     var loaded = load();
     var values = loaded.card || emptyCard();
     var form = el('div', 'card-form');
-    addNoticeSoft(form, loaded.notice);
+    addNoticeSoft(form, loaded.noticeKey ? T(loaded.noticeKey) : '');
 
-    // 血型 / Rh / 备注
     var bloodFs = el('fieldset', 'card-group');
-    bloodFs.appendChild(el('legend', '', '血型与 Rh'));
+    bloodFs.appendChild(el('legend', '', T('card.group.blood')));
     var bloodRow = el('div', 'inline-fields');
-    var bloodSel = selectField('血型', 'card-bloodType', BLOOD_TYPES, values.bloodType);
-    var rhSel = selectField('Rh', 'card-rh', RH_TYPES, values.rh);
+    var bloodSel = selectField(T('card.field.bloodType'), 'card-bloodType', BLOOD_TYPES, values.bloodType);
+    var rhSel = selectField(T('card.field.rh'), 'card-rh', RH_TYPES, values.rh);
     bloodRow.appendChild(bloodSel.wrap);
     bloodRow.appendChild(rhSel.wrap);
     bloodFs.appendChild(bloodRow);
-    var bloodNoteField = textField('血型备注', 'card-bloodNote', values.bloodNote, {
-      hint: '无法识别旧数据时保留的原文，可清空'
+    var bloodNoteField = textField(T('card.field.bloodNote'), 'card-bloodNote', values.bloodNote, {
+      hint: T('card.hint.bloodNote')
     });
     bloodFs.appendChild(bloodNoteField.wrap);
     form.appendChild(bloodFs);
 
-    // 身高 / 体重
     var bodyFs = el('fieldset', 'card-group');
-    bodyFs.appendChild(el('legend', '', '身高与体重'));
+    bodyFs.appendChild(el('legend', '', T('card.group.body')));
     var bodyRow = el('div', 'inline-fields');
-    var heightField = textField('身高（cm）', 'card-height', values.height, {
-      type: 'number', inputMode: 'numeric', min: 30, max: 250, step: 1, hint: '整数，可留空'
+    var heightField = textField(T('card.field.height'), 'card-height', values.height, {
+      type: 'number', inputMode: 'numeric', min: 30, max: 250, step: 1, hint: T('card.hint.height')
     });
-    var weightField = textField('体重（kg）', 'card-weight', values.weight, {
-      type: 'number', inputMode: 'decimal', min: 2, max: 400, step: 0.1, hint: '可一位小数，可留空'
+    var weightField = textField(T('card.field.weight'), 'card-weight', values.weight, {
+      type: 'number', inputMode: 'decimal', min: 2, max: 400, step: 0.1, hint: T('card.hint.weight')
     });
     bodyRow.appendChild(heightField.wrap);
     bodyRow.appendChild(weightField.wrap);
     bodyFs.appendChild(bodyRow);
     form.appendChild(bodyFs);
 
-    // 慢性病
-    var chronicGroup = makeCheckGroup('慢性病（可多选）', CHRONIC_OPTIONS, values.chronic, function (value, inputs) {
+    var chronicGroup = makeCheckGroup(T('card.group.chronic'), CHRONIC_OPTIONS, values.chronic, function (value, inputs) {
       if (value === 'heart') {
         var isOn = inputs.heart.checked;
         heartBox.hidden = !isOn;
@@ -722,7 +721,7 @@
     form.appendChild(chronicGroup.fs);
 
     var heartBox = el('div', 'sub-checks');
-    heartBox.appendChild(el('div', 'sub-title', '心脏病细分（可多选）'));
+    heartBox.appendChild(el('div', 'sub-title', T('card.chronic.heartSub')));
     var heartSubs = {};
     HEART_SUB_OPTIONS.forEach(function (option) {
       var wrap = el('label', 'check-item');
@@ -732,14 +731,14 @@
       input.checked = values.chronicHeart.indexOf(option.value) !== -1;
       heartSubs[option.value] = input;
       wrap.appendChild(input);
-      wrap.appendChild(el('span', '', option.label));
+      wrap.appendChild(el('span', '', T(option.key)));
       heartBox.appendChild(wrap);
     });
     heartBox.hidden = chronicGroup.inputs.heart.checked !== true;
     chronicGroup.fs.appendChild(heartBox);
 
     var chronicOtherWrap = el('div', 'sub-text');
-    var chronicOtherLabel = el('label', '', '其他慢性病补充说明');
+    var chronicOtherLabel = el('label', '', T('card.chronic.otherNote'));
     var chronicOtherInput = el('input');
     chronicOtherLabel.htmlFor = 'card-chronicOther';
     chronicOtherInput.id = 'card-chronicOther';
@@ -751,8 +750,7 @@
     chronicOtherWrap.hidden = chronicGroup.inputs.other.checked !== true;
     chronicGroup.fs.appendChild(chronicOtherWrap);
 
-    // 过敏（「无已知过敏」与其他所有项互斥）
-    var allergyGroup = makeCheckGroup('过敏（可多选）', ALLERGY_OPTIONS, values.allergies, function (value, inputs) {
+    var allergyGroup = makeCheckGroup(T('card.group.allergy'), ALLERGY_OPTIONS, values.allergies, function (value, inputs) {
       if (value === 'none') {
         if (inputs.none.checked) {
           ALLERGY_OPTIONS.forEach(function (option) {
@@ -778,7 +776,7 @@
     form.appendChild(allergyGroup.fs);
 
     var allergyOtherWrap = el('div', 'sub-text');
-    var allergyOtherLabel = el('label', '', '其他过敏补充说明');
+    var allergyOtherLabel = el('label', '', T('card.allergy.otherNote'));
     var allergyOtherInput = el('input');
     allergyOtherLabel.htmlFor = 'card-allergyOther';
     allergyOtherInput.id = 'card-allergyOther';
@@ -790,20 +788,17 @@
     allergyOtherWrap.hidden = allergyGroup.inputs.other.checked !== true && allergyGroup.inputs.none.checked !== true;
     allergyGroup.fs.appendChild(allergyOtherWrap);
 
-    // 在用药
-    var medicationGroup = makeCheckGroup('在用药（类别可多选）', MEDICATION_OPTIONS, values.medications, null);
+    var medicationGroup = makeCheckGroup(T('card.group.medication'), MEDICATION_OPTIONS, values.medications, null);
     form.appendChild(medicationGroup.fs);
-    var medSupplement = textField('补充（药名等）', 'card-medicationsSupplement', values.medicationsSupplement, {
-      textarea: true, hint: '始终可见，可填写具体药名'
+    var medSupplement = textField(T('card.field.medSupplement'), 'card-medicationsSupplement', values.medicationsSupplement, {
+      textarea: true, hint: T('card.hint.medSupplement')
     });
     medicationGroup.fs.appendChild(medSupplement.wrap);
 
-    // 植入物/特殊情况
-    var implantGroup = makeCheckGroup('植入物/特殊情况（可多选）', IMPLANT_OPTIONS, values.implants, null);
+    var implantGroup = makeCheckGroup(T('card.group.implant'), IMPLANT_OPTIONS, values.implants, null);
     form.appendChild(implantGroup.fs);
 
-    // 沟通语言
-    var languageGroup = makeCheckGroup('沟通语言（可多选）', LANGUAGE_OPTIONS, values.languages, function (value, inputs) {
+    var languageGroup = makeCheckGroup(T('card.group.language'), LANGUAGE_OPTIONS, values.languages, function (value, inputs) {
       if (value === 'other') {
         languageOtherWrap.hidden = !inputs.other.checked;
         if (!inputs.other.checked) {
@@ -813,7 +808,7 @@
     });
     form.appendChild(languageGroup.fs);
     var languageOtherWrap = el('div', 'sub-text');
-    var languageOtherLabel = el('label', '', '其他语言补充说明');
+    var languageOtherLabel = el('label', '', T('card.language.otherNote'));
     var languageOtherInput = el('input');
     languageOtherLabel.htmlFor = 'card-languageOther';
     languageOtherInput.id = 'card-languageOther';
@@ -825,9 +820,8 @@
     languageOtherWrap.hidden = languageGroup.inputs.other.checked !== true;
     languageGroup.fs.appendChild(languageOtherWrap);
 
-    // 紧急联系人
     var contactFs = el('fieldset', 'card-group');
-    contactFs.appendChild(el('legend', '', '紧急联系人（最多 5 位）'));
+    contactFs.appendChild(el('legend', '', T('card.group.contact')));
     var contactList = el('div', 'contact-list');
     contactFs.appendChild(contactList);
     var contacts = values.contacts.map(function (contact) {
@@ -840,14 +834,14 @@
       contacts.forEach(function (contact, index) {
         var row = el('div', 'contact-row');
         var fields = el('div', 'contact-fields');
-        var nameField = textField('姓名', 'contact-name-' + index, contact.name, {});
+        var nameField = textField(T('card.field.contactName'), 'contact-name-' + index, contact.name, {});
         nameField.input.addEventListener('input', function () {
           contact.name = nameField.input.value;
         });
-        var phoneField = textField('电话', 'contact-phone-' + index, contact.phone, {
+        var phoneField = textField(T('card.field.contactPhone'), 'contact-phone-' + index, contact.phone, {
           inputMode: 'tel',
-          placeholder: '示例：000-0000',
-          hint: '普通文本，不校验、不生成链接'
+          placeholder: T('card.placeholder.phone'),
+          hint: T('card.hint.contactPhone')
         });
         phoneField.input.addEventListener('input', function () {
           contact.phone = phoneField.input.value;
@@ -855,7 +849,7 @@
         fields.appendChild(nameField.wrap);
         fields.appendChild(phoneField.wrap);
         row.appendChild(fields);
-        row.appendChild(button('删除', 'btn btn-quiet btn-small', function () {
+        row.appendChild(button(T('card.btn.delete'), 'btn btn-quiet btn-small', function () {
           contacts.splice(index, 1);
           if (contacts.length === 0) {
             contacts.push({ name: '', phone: '' });
@@ -872,7 +866,7 @@
     }
 
     renderContactRows();
-    addBtn = button('添加联系人', 'btn btn-secondary', function () {
+    addBtn = button(T('card.btn.addContact'), 'btn btn-secondary', function () {
       if (contacts.length >= MAX_CONTACTS) {
         return;
       }
@@ -887,7 +881,7 @@
     root.appendChild(form);
 
     var status = el('p', 'field-status', '');
-    var saveBtn = button('保存', 'btn btn-emergency', function () {
+    var saveBtn = button(T('card.btn.save'), 'btn btn-emergency', function () {
       var next = emptyCard();
       next.height = heightField.input.value.trim();
       next.weight = weightField.input.value.trim();
@@ -921,24 +915,23 @@
       if (keys.length > 0) {
         status.className = 'field-status is-error';
         status.textContent = keys.map(function (key) {
-          return errors[key];
+          return T(errors[key]);
         }).join(' ');
         return;
       }
 
-      // 保存前兜底：无已知过敏不能与其他项共存。
       if (next.allergies.indexOf('none') !== -1 && next.allergies.length > 1) {
         next.allergies = ['none'];
         next.allergiesOtherText = '';
       }
 
       status.className = 'field-status';
-      status.textContent = save(next) ? '已保存到本机。' : '保存失败，本机存储不可用。';
+      status.textContent = save(next) ? T('card.saved') : T('card.save_failed');
     });
 
     var actions = el('div', 'soon-row');
     actions.appendChild(saveBtn);
-    actions.appendChild(button('清空', 'btn btn-quiet', function () {
+    actions.appendChild(button(T('card.btn.clear'), 'btn btn-quiet', function () {
       addClearConfirm(root, ctx);
     }));
     root.appendChild(actions);
@@ -946,10 +939,10 @@
 
     addSoonRow(root);
     var nav = el('div', 'soon-row');
-    nav.appendChild(button('查看急救卡', 'btn btn-secondary', function () {
+    nav.appendChild(button(T('card.btn.view'), 'btn btn-secondary', function () {
       ctx.navigate('#/card');
     }));
-    nav.appendChild(button('返回首页', 'btn btn-secondary', function () {
+    nav.appendChild(button(T('common.back'), 'btn btn-secondary', function () {
       ctx.navigate('#/');
     }));
     root.appendChild(nav);

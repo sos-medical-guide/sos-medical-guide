@@ -1,7 +1,7 @@
 {
-  "name": "急救信息与就医导航（示例）",
+  "name": "急救信息与就医导航",
   "short_name": "急救导航",
-  "description": "急救信息与就医导航的静态骨架示例，规则内容依据公开指南，待核实。",
+  "description": "本机离线可用的急救信息与本机急救卡。",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

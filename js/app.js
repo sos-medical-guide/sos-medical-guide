@@ -1,16 +1,28 @@
 'use strict';
 
 /*
- * 单页路由与首页渲染。
- * 路由：#/ 首页、#/entry/<id> 症状入口占位页、#/card 急救卡查看、#/card/edit 急救卡编辑。
- * 所有 DOM 文本均通过 textContent 写入，不使用内联事件或 eval。
+ * 单页路由、首页拨号区、语言切换与定位交互。
+ * 所有界面文字都来自 i18n 词库，DOM 输出只用 textContent。
  */
 (function () {
   var config = window.SOSMG.config;
-  var data = window.SOSMG.data;
+  var i18n = window.SOSMG.i18n;
+  var dial = window.SOSMG.dial;
+  var location = window.SOSMG.location;
   var card = window.SOSMG.card;
-  var appRoot = document.getElementById('app');
-  var overlayRoot = document.getElementById('overlay-root');
+  var data = window.SOSMG.data;
+
+  var appRoot = null;
+  var overlayRoot = null;
+  var switcher = null;
+  var numbersData = null;
+  var regionsData = null;
+  var overlayState = null;
+  var locationPrompted = false;
+
+  function t(key, params) {
+    return i18n.t(key, params);
+  }
 
   function el(tag, cls, text) {
     var node = document.createElement(tag);
@@ -26,48 +38,137 @@
   function button(label, cls, handler) {
     var node = el('button', cls, label);
     node.type = 'button';
-    node.addEventListener('click', handler);
+    if (handler) {
+      node.addEventListener('click', handler);
+    }
     return node;
+  }
+
+  function navButton(label, cls, hash) {
+    return button(label, cls, function () {
+      navigate(hash);
+    });
   }
 
   function navigate(hash) {
     window.location.hash = hash;
   }
 
-  function showNotice(message) {
-    overlayRoot.textContent = '';
-    var mask = el('div', 'overlay-mask');
-    var panel = el('div', 'overlay-panel');
-    panel.setAttribute('role', 'dialog');
-    panel.setAttribute('aria-modal', 'true');
-    panel.appendChild(el('p', 'overlay-text', message));
-    panel.appendChild(button('知道了', 'btn btn-primary', function () {
-      overlayRoot.textContent = '';
-    }));
-    mask.appendChild(panel);
-    overlayRoot.appendChild(mask);
-  }
-
-  function onEmergency() {
-    var number = config.emergencyNumber;
-    if (typeof number === 'string' && number.length > 0) {
-      window.location.href = 'tel:' + number;
-      return;
-    }
-    showNotice('号码：【待核实】（占位，上线前由人工核实后填入配置文件）');
-  }
-
-  function makeRedGroup(group) {
-    var box = el('div', 'red-group');
-    box.appendChild(el('h3', '', group.label));
-    var list = el('ul', 'red-list');
-    group.items.forEach(function (item) {
-      var li = el('li');
-      li.appendChild(el('span', '', item));
-      li.appendChild(el('span', 'tag', '示例，待核实'));
-      list.appendChild(li);
+  function loadJson(url) {
+    return fetch(url).then(function (response) {
+      if (!response.ok) {
+        console.debug('[data] unavailable:', url, response.status);
+        return null;
+      }
+      return response.json();
+    }).catch(function () {
+      console.debug('[data] unavailable:', url);
+      return null;
     });
-    box.appendChild(list);
+  }
+
+  function reviewTag() {
+    return el('span', 'tag tag-review', t('tag.review'));
+  }
+
+  function countryDisplay(country) {
+    if (!country) {
+      return '';
+    }
+    var lang = i18n.getLang();
+    if (country.name && typeof country.name === 'object') {
+      return country.name[lang] || country.name.zh || country.name.en || '';
+    }
+    return '';
+  }
+
+  function countryName(code) {
+    return t(code === 'CN' ? 'loc.country.CN' : 'loc.country.VN');
+  }
+
+  function placeName(saved) {
+    var lang = i18n.getLang();
+    if (saved.entityId && regionsData && Array.isArray(regionsData.entities)) {
+      var found = null;
+      regionsData.entities.forEach(function (entity) {
+        if (entity && entity.id === saved.entityId) {
+          found = entity;
+        }
+      });
+      if (found && found.level !== 'country' && found.name && typeof found.name === 'object') {
+        return found.name[lang] || found.name.zh || found.name.en || '';
+      }
+    }
+    return countryDisplay(dial.findCountry(numbersData, saved.country));
+  }
+
+  function makeDialLink(number, text, cls) {
+    var link = el('a', cls, text);
+    link.href = 'tel:' + number;
+    return link;
+  }
+
+  function renderDial() {
+    var box = el('section', 'call-bar');
+    var saved = location.readLocation(window.localStorage);
+
+    if (!saved) {
+      box.appendChild(el('p', 'call-hint', t('dial.need_location')));
+      box.appendChild(button(t('dial.choose_location'), 'btn btn-secondary', function () {
+        showOverlay({ type: 'consent' });
+      }));
+      return box;
+    }
+
+    var country = dial.findCountry(numbersData, saved.country);
+    var primary = dial.pickPrimary(country);
+    var numberText = primary ? primary.number : t('dial.number_pending');
+
+    var line = el('div', 'call-location');
+    line.appendChild(el('span', 'call-location-text', t('dial.location_line', {
+      place: placeName(saved),
+      number: numberText
+    })));
+    if (primary) {
+      line.appendChild(el('span', 'tag tag-review', t('dial.verify_tag')));
+    }
+    var change = button(t('home.location.change'), 'link-btn', function () {
+      showOverlay({ type: 'country', fromChange: true });
+    });
+    line.appendChild(change);
+    box.appendChild(line);
+
+    if (primary) {
+      box.appendChild(makeDialLink(primary.number, t('dial.button'), 'btn btn-emergency dial-link'));
+    } else {
+      var pending = button(t('dial.number_pending'), 'btn btn-emergency');
+      pending.disabled = true;
+      box.appendChild(pending);
+    }
+
+    var others = dial.otherNumbers(country, primary ? primary.id : null);
+    if (others.length > 0) {
+      var details = el('details', 'other-numbers');
+      details.appendChild(el('summary', '', t('dial.others.title')));
+      others.forEach(function (item) {
+        var row = el('div', 'other-number-row');
+        var lang = i18n.getLang();
+        var label = item.label && typeof item.label === 'object'
+          ? (item.label[lang] || item.label.zh || item.label.en || item.service || '')
+          : (item.service || '');
+        row.appendChild(makeDialLink(item.number, label, 'other-number-link'));
+        row.appendChild(el('span', 'tag tag-review', t('dial.verify_tag')));
+        if (typeof item.source_url === 'string' && item.source_url.length > 0) {
+          var source = el('a', 'other-number-source', t('dial.source'));
+          source.href = item.source_url;
+          source.target = '_blank';
+          source.rel = 'noopener noreferrer';
+          row.appendChild(source);
+        }
+        details.appendChild(row);
+      });
+      box.appendChild(details);
+    }
     return box;
   }
 
@@ -75,102 +176,219 @@
     var frag = document.createDocumentFragment();
 
     var top = el('header', 'topbar');
-    top.appendChild(el('h1', '', '急救信息与就医导航'));
-    top.appendChild(el('p', 'sub', '示例骨架 · 依据公开指南，待核实'));
+    top.appendChild(el('h1', '', t('home.title')));
+    var sub = el('p', 'sub', t('home.subtitle'));
+    sub.appendChild(document.createTextNode(' '));
+    sub.appendChild(reviewTag());
+    top.appendChild(sub);
     frag.appendChild(top);
 
     var notice = el('div', 'notice');
-    notice.appendChild(el('strong', '', '示例，待核实'));
-    notice.appendChild(el('p', '', '规则内容均为占位，依据公开指南，待核实，不构成医疗建议，紧急情况请直接求助当地急救服务。'));
+    notice.appendChild(el('p', '', t('home.disclaimer')));
     frag.appendChild(notice);
 
-    var callBar = el('div', 'call-bar');
-    callBar.appendChild(button('立即拨打急救', 'btn btn-emergency', onEmergency));
-    callBar.appendChild(el('span', 'call-hint', '号码：待核实（占位）'));
-    frag.appendChild(callBar);
+    frag.appendChild(renderDial());
 
     var cardSection = el('section', 'section');
-    cardSection.appendChild(el('h2', '', '本机急救卡'));
-    cardSection.appendChild(el('p', 'section-sub', '仅保存在本机，不上传。'));
-    cardSection.appendChild(button('查看或填写急救卡', 'btn btn-secondary', function () {
-      navigate('#/card');
-    }));
+    cardSection.appendChild(el('h2', '', t('home.card.section')));
+    cardSection.appendChild(el('p', 'section-sub', t('home.card.desc')));
+    cardSection.appendChild(navButton(t('home.card.button'), 'btn btn-secondary', '#/card'));
     frag.appendChild(cardSection);
 
-    var red = el('section', 'section');
-    red.appendChild(el('h2', '', '红线检查'));
-    red.appendChild(el('p', 'section-sub', '示例，待核实；仅为列表占位，不代表判断结论。'));
-    red.appendChild(makeRedGroup(data.redLines.groupA));
-    red.appendChild(makeRedGroup(data.redLines.groupB));
-    frag.appendChild(red);
-
-    var entries = el('section', 'section');
-    entries.appendChild(el('h2', '', '症状入口'));
-    entries.appendChild(el('p', 'section-sub', '示例，待核实；点开后显示结构占位，不含判断规则。'));
-    var grid = el('div', 'entry-grid');
-    data.entries.forEach(function (entry) {
-      grid.appendChild(button(entry.label, 'btn btn-secondary entry-btn', function () {
-        navigate('#/entry/' + entry.id);
-      }));
-    });
-    entries.appendChild(grid);
-    frag.appendChild(entries);
+    if (data && Array.isArray(data.entries) && data.entries.length > 0) {
+      var entries = el('section', 'section');
+      entries.appendChild(el('h2', '', t('home.symptom.section')));
+      entries.appendChild(el('p', 'section-sub', t('home.symptom.desc')));
+      var grid = el('div', 'entry-grid');
+      data.entries.forEach(function (entry) {
+        grid.appendChild(navButton(t(entry.labelKey), 'btn btn-secondary entry-btn', '#/entry/' + entry.id));
+      });
+      entries.appendChild(grid);
+      frag.appendChild(entries);
+    }
 
     var foot = el('footer', 'footer');
-    foot.appendChild(el('div', '', '版本：' + config.appVersion));
-    foot.appendChild(el('div', '', '规则版本：' + config.rulesVersion));
+    foot.appendChild(el('div', '', t('footer.version', { version: config.appVersion })));
+    foot.appendChild(el('div', '', t('footer.rules', { version: config.rulesVersion })));
+    if (i18n.getLang() !== 'zh') {
+      foot.appendChild(el('div', '', t('i18n.machine_note')));
+    }
     frag.appendChild(foot);
 
     appRoot.appendChild(frag);
-  }
-
-  function renderEntry(id) {
-    var found = null;
-    data.entries.forEach(function (entry) {
-      if (entry.id === id) {
-        found = entry;
-      }
-    });
-    if (!found) {
-      renderHome();
-      return;
-    }
-
-    var frag = document.createDocumentFragment();
-    frag.appendChild(el('h1', 'page-title', found.label));
-    frag.appendChild(el('p', 'notice', '规则内容依据公开指南，待核实（示例）'));
-    data.levels.forEach(function (level) {
-      var item = el('article', 'level-card');
-      item.appendChild(el('div', 'level-code', level.code));
-      item.appendChild(el('div', 'level-label', level.label));
-      item.appendChild(el('div', 'level-placeholder', '规则待填入'));
-      frag.appendChild(item);
-    });
-    frag.appendChild(button('返回首页', 'btn btn-secondary', function () {
-      navigate('#/');
-    }));
-    appRoot.appendChild(frag);
+    maybePromptLocation();
   }
 
   function render() {
-    var hash = window.location.hash;
-    overlayRoot.textContent = '';
     appRoot.textContent = '';
-
+    var hash = window.location.hash;
+    var cardCtx = {
+      navigate: navigate,
+      refresh: render,
+      t: t
+    };
     if (!hash || hash === '#' || hash === '#/') {
       renderHome();
-    } else if (hash.indexOf('#/entry/') === 0) {
-      renderEntry(hash.slice('#/entry/'.length));
     } else if (hash === '#/card') {
-      card.renderView(appRoot, { navigate: navigate });
+      card.renderView(appRoot, cardCtx);
     } else if (hash === '#/card/edit') {
-      card.renderEdit(appRoot, { navigate: navigate });
+      card.renderEdit(appRoot, cardCtx);
     } else {
       renderHome();
     }
     window.scrollTo(0, 0);
   }
 
+  function closeOverlay() {
+    overlayState = null;
+    overlayRoot.textContent = '';
+  }
+
+  function showOverlay(state) {
+    overlayState = state;
+    renderOverlay();
+  }
+
+  function renderOverlay() {
+    overlayRoot.textContent = '';
+    if (!overlayState) {
+      return;
+    }
+    var mask = el('div', 'overlay-mask');
+    var panel = el('div', 'overlay-panel');
+    panel.setAttribute('role', 'dialog');
+    panel.setAttribute('aria-modal', 'true');
+
+    if (overlayState.type === 'consent') {
+      panel.appendChild(el('h2', 'overlay-title', t('loc.consent.title')));
+      panel.appendChild(el('p', 'overlay-text', t('loc.consent.purpose')));
+      panel.appendChild(el('p', 'overlay-text', t('loc.consent.privacy')));
+      panel.appendChild(button(t('loc.consent.agree'), 'btn btn-primary', startGeolocation));
+      panel.appendChild(button(t('loc.consent.manual'), 'btn btn-secondary', function () {
+        showOverlay({ type: 'country' });
+      }));
+    } else if (overlayState.type === 'country') {
+      panel.appendChild(el('h2', 'overlay-title', t('loc.country.title')));
+      var select = el('select', 'country-select');
+      select.setAttribute('aria-label', t('loc.country.title'));
+      ['VN', 'CN'].forEach(function (code) {
+        var option = el('option', '', countryName(code));
+        option.value = code;
+        select.appendChild(option);
+      });
+      panel.appendChild(select);
+      panel.appendChild(button(t('loc.country.confirm'), 'btn btn-primary', function () {
+        location.writeLocation(window.localStorage, {
+          country: select.value,
+          source: 'manual'
+        });
+        closeOverlay();
+        render();
+      }));
+      if (overlayState.fromChange) {
+        panel.appendChild(button(t('loc.country.cancel'), 'btn btn-quiet', closeOverlay));
+      }
+    } else if (overlayState.type === 'locating') {
+      panel.appendChild(el('p', 'overlay-text', t('loc.locating')));
+    } else if (overlayState.type === 'notice') {
+      panel.appendChild(el('p', 'overlay-text', overlayState.message || ''));
+      panel.appendChild(button(t('common.ok'), 'btn btn-primary', closeOverlay));
+    }
+
+    mask.appendChild(panel);
+    overlayRoot.appendChild(mask);
+  }
+
+  function startGeolocation() {
+    showOverlay({ type: 'locating' });
+    function failed() {
+      showOverlay({ type: 'country' });
+    }
+    if (!navigator.geolocation || typeof navigator.geolocation.getCurrentPosition !== 'function') {
+      failed();
+      return;
+    }
+    navigator.geolocation.getCurrentPosition(function (position) {
+      var lat = position && position.coords ? position.coords.latitude : null;
+      var lng = position && position.coords ? position.coords.longitude : null;
+      var resolved = null;
+      if (typeof lat === 'number' && typeof lng === 'number') {
+        resolved = location.resolve(regionsData, lat, lng);
+      }
+      lat = null;
+      lng = null;
+      position = null;
+      if (resolved) {
+        location.writeLocation(window.localStorage, {
+          country: resolved.country,
+          entityId: resolved.entityId,
+          source: 'geo'
+        });
+        closeOverlay();
+        render();
+      } else {
+        failed();
+      }
+    }, failed, { timeout: 8000, enableHighAccuracy: false, maximumAge: 0 });
+  }
+
+  function maybePromptLocation() {
+    if (locationPrompted || location.readLocation(window.localStorage)) {
+      return;
+    }
+    locationPrompted = true;
+    showOverlay({ type: 'consent' });
+  }
+
+  function buildSwitcher() {
+    if (switcher) {
+      switcher.remove();
+    }
+    var wrap = el('div', 'lang-switch');
+    var select = el('select', 'lang-select');
+    select.setAttribute('aria-label', t('lang.label'));
+    i18n.LANGS.forEach(function (code) {
+      var option = el('option', '', t('lang.' + code));
+      option.value = code;
+      select.appendChild(option);
+    });
+    select.value = i18n.getLang();
+    select.addEventListener('change', function () {
+      i18n.setLang(select.value, true);
+    });
+    wrap.appendChild(select);
+    document.body.appendChild(wrap);
+    switcher = wrap;
+  }
+
+  function start() {
+    appRoot = document.getElementById('app');
+    overlayRoot = document.getElementById('overlay-root');
+    Promise.all([
+      i18n.init(),
+      loadJson('./data/emergency-numbers.json').then(function (value) {
+        numbersData = value;
+      }),
+      loadJson('./data/regions.json').then(function (value) {
+        regionsData = value;
+      })
+    ]).then(function () {
+      i18n.applyStatic(document);
+      buildSwitcher();
+      i18n.onChange(function () {
+        i18n.applyStatic(document);
+        buildSwitcher();
+        render();
+        renderOverlay();
+      });
+      render();
+    });
+  }
+
   window.addEventListener('hashchange', render);
-  render();
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', start);
+  } else {
+    start();
+  }
 })();

@@ -1,6 +1,8 @@
-# 急救信息与就医导航 · 静态骨架（示例）
+# 急救信息与就医导航 · 静态骨架
 
-第二轮：本机急救卡升级为 v2 数据结构，填写页改为以下拉和勾选为主，查看页按急救人员阅读顺序排版（大字号、高对比）。所有规则内容均为占位并标注「示例，待核实」，依据公开指南，待核实，不构成医疗建议；紧急情况请直接求助当地急救服务。本版本不含任何电话号码，拨号入口只显示占位说明。
+版本 `0.3.0-skeleton`。纯 HTML / CSS / 原生 JS，无构建步骤、无外部请求。本版本新增四种语言界面、拨号入口、本机定位落地与手动选国家，并继续提供本机急救卡。
+
+页面固定文案一律从 `i18n/*.json` 取值。来自公开资料的内容逐条附小字标签「依据公开资料·待复核」。首页说明条载明：仅供了解，不是诊断，紧急情况请直接拨打急救；本页信息来自公开资料，尚未经人工复核；不构成医疗建议。
 
 ## 本地预览
 
@@ -10,82 +12,141 @@
 python3 -m http.server 8000
 ```
 
-然后浏览器打开 `http://localhost:8000/`。说明：service worker 与 manifest 需要通过 HTTP 访问，直接以 `file://` 方式打开可能无法安装或离线工作。
-
-## 安装与部署
-
-- 支持 PWA 的浏览器可用「添加到主屏幕」安装。
-- `manifest.webmanifest` 的 `start_url` 与 `scope` 均为 `./`，service worker 用相对路径注册，缓存清单也全是相对路径，可直接部署到站点子路径 `/sos-medical-guide/` 下。
-- 浏览器需要安全上下文；`localhost` 视为安全上下文，线上请使用 HTTPS。
-- 离线时走 service worker 缓存的页面 shell，急救卡数据来自本机存储，首页、填写页、查看页均可打开。
+然后浏览器打开 `http://localhost:8000/`。service worker 与 manifest 需经 HTTP 访问；直接以 `file://` 打开可能无法安装或离线工作。调度方负责启动服务，本仓库不含任何服务启动脚本。
 
 ## 文件说明
 
 | 文件 | 作用 |
 | --- | --- |
-| `index.html` | 页面外壳，含 meta CSP 与外部脚本引用 |
-| `css/app.css` | 全部样式，浅色、手机竖屏优先；含大字号查看页样式 |
-| `js/config.js` | 号码与版本配置；号码当前为空字符串，版本为 `0.2.0-skeleton` |
-| `js/data.js` | 红线条目与症状入口的示例数据 |
+| `index.html` | 页面外壳，meta CSP、外部脚本与样式引用；静态文字使用 `data-i18n`，由 JS 启动后填充 |
+| `css/app.css` | 全部样式；系统字体栈含中文、泰文、越南文系统字体；`[hidden]` 强制 `display:none` |
+| `i18n/zh.json` | 中文完整词库，扁平 key→文字，支持 `{param}` 参数 |
+| `i18n/en.json` / `vi.json` / `th.json` | 与中文相同的 key 集合，值暂为中文，待翻译工具逐 key 处理 |
+| `js/i18n.js` | 同源相对路径加载词库、内存缓存、`t(key, params)`、语言匹配与切换 |
+| `js/dial.js` | 号码格式校验、主号码选择、其余号码筛选（纯函数，不含号码） |
+| `js/location.js` | bbox 最小面积匹配、所在地白名单读写（纯函数，不写坐标） |
+| `js/config.js` | 应用版本与规则版本标识；不配置号码 |
+| `js/data.js` | 症状入口数据槽；当前为空数组，因此整个入口区不渲染 |
 | `js/card.js` | 急救卡 v2 的读写、v1 迁移、填写页与查看页渲染 |
-| `js/app.js` | hash 路由与首页、入口占位页渲染 |
-| `js/guard.js` | 防嵌入脚本 |
+| `js/app.js` | 路由、首页拨号区、语言切换、定位说明层与选国家层 |
+| `js/guard.js` | 防嵌入脚本，提示文字由 i18n 填充 |
 | `js/sw-register.js` | 以相对路径注册 service worker |
-| `sw.js` | 缓存名 `sosmg-shell-v2` 的离线外壳，激活时清理旧缓存 |
+| `sw.js` | 缓存名 `sosmg-shell-v3`；`data/` 请求网络优先并运行时缓存 |
 | `manifest.webmanifest` | PWA 安装信息 |
 | `icons/` | SVG 源文件与生成的 PNG 图标 |
 | `tools/gen_icons.py` | 图标生成脚本（仅标准库） |
 
+## 多语言规则
+
+- 语言顺序：`localStorage` 的 `sosmg.lang`（用户手动选过）→ `navigator.languages` 依次匹配 `zh*` / `en*` / `vi*` / `th*` → 中文。
+- 右上角固定选择器有四个选项；触控目标不小于 44px。切换后立即重渲染当前页面与已打开的弹层，不刷新，并同步 `<html lang>`（中文写 `zh-CN`）。
+- `t(key, params)` 缺 key 时先回退中文词库，仍缺则显示 key 本身；只用 `console.debug`，不产生 error / warn。
+- 非中文界面在页脚显示「部分文字为机器翻译，待复核」。
+- 界面文案不写在 JS / HTML 里；新增文案必须先加 key 再到四个词库补齐同 key。
+- 系统字体栈：`-apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans Thai", "Thonburi", "Noto Sans Vietnamese", sans-serif`，不引入字体文件。
+
+## 数据文件结构
+
+这两个文件由调度方后续放入核对过的版本；仓库当前不含它们。代码在文件缺失时安静降级，不报错。
+
+`data/emergency-numbers.json`：
+
+```json
+{
+  "schema_version": 1,
+  "countries": [
+    {
+      "code": "VN",
+      "name": { "zh": "...", "en": "...", "vi": "...", "th": "..." },
+      "numbers": [
+        {
+          "id": "vn-ambulance",
+          "service": "ambulance",
+          "label": { "zh": "...", "en": "...", "vi": "...", "th": "..." },
+          "number": "...",
+          "source_url": "...",
+          "quote": "...",
+          "verified": false,
+          "review_status": "..."
+        }
+      ]
+    }
+  ]
+}
+```
+
+- 只支持 `VN` 与 `CN` 两个国家代码。
+- 主按钮取该国第一条 `service === "ambulance"` 且号码格式合法的记录；没有则取第一条 `unified`；都没有时按钮显示「号码待核实」且禁用，不生成拨号链接。
+- 号码写入 `href` 前必须匹配 `^[0-9]{2,6}$`，否则按无号码处理。
+- 其余合法号码列在「其他紧急号码」折叠区，每条含拨号链接、「待人工复核」小字与「来源」外链；外链仅在用户点击后打开，带 `rel="noopener noreferrer"` 与 `target="_blank"`。
+
+`data/regions.json`：
+
+```json
+{
+  "schema_version": 1,
+  "entities": [
+    {
+      "id": "vn-hcmc",
+      "country": "VN",
+      "level": "city",
+      "name": { "zh": "...", "en": "...", "vi": "...", "th": "..." },
+      "bbox": { "south": 0, "west": 0, "north": 0, "east": 0 }
+    }
+  ]
+}
+```
+
+- `level` 为 `city` / `province` / `country`；越南细到胡志明市与河内，中国到省级。
+- 坐标落入多个 bbox 时取面积最小者；只落入国家级 bbox 时仅显示国家名。
+- 不做反向地理编码，不调用任何在线或付费接口。
+
+## 定位与隐私
+
+- 首次使用且没有已保存的所在地时，先显示页面内说明层；只有用户点「同意并定位」后才调用 `navigator.geolocation.getCurrentPosition`，参数为 `timeout: 8000`、`enableHighAccuracy: false`、`maximumAge: 0`。
+- 拒绝、超时、出错或无法落到 VN / CN 时显示「选择国家」层，下拉只有越南、中国两项。
+- 所在地只保存 `{ country, entityId, source }` 到 `localStorage` 的 `sosmg.loc.v1`（手动选择时不含 `entityId`）。坐标只作为函数入参参与计算，用完即弃：不写入存储、不写日志、不放 URL、不上传。
+- 首页「当前所在地」旁的「更改」可随时重新进入选择流程。没有选择过且未定位时，拨号区显示「请先选择所在地」且不显示任何号码。
+
 ## 急救卡 v2 数据结构
 
-存储键 `sosmg.v2.card`，`schemaVersion` 为 2。读取时容错：字段缺失或类型不对一律按未填写处理，不抛异常。
+存储键 `sosmg.v2.card`，`schemaVersion` 为 2。读取容错：字段缺失或类型不对一律按未填写处理，不抛异常。查看页即使完全没有存储数据，也逐项列出八项（血型含 Rh、过敏、慢性病、用药、植入物/特殊情况、紧急联系人、身高体重、沟通语言），每项显示「未填写」，并附「去填写」入口。
 
 | 字段 | 说明 |
 | --- | --- |
-| `height` / `weight` | 数字字符串；身高整数 30–250 cm，体重 2–400 kg 且最多一位小数，可留空；超范围不允许保存 |
-| `bloodType` | `A` / `B` / `AB` / `O` / `unknown`（不清楚）/ 空（请选择） |
-| `rh` | `positive`（阳性）/ `negative`（阴性）/ `unknown`（不清楚）/ 空（请选择） |
-| `bloodNote` | 血型备注；迁移时无法识别旧文本保留的原文，查看页一并显示 |
-| `chronic` | 慢性病多选值：`hypertension`、`heart`、`diabetes`、`asthma`、`epilepsy`、`stroke`、`kidney`、`liver`、`bleeding`、`pregnancy`、`other` |
+| `height` / `weight` | 数字字符串；身高整数 30–250 cm，体重 2–400 kg 且最多一位小数，可留空 |
+| `bloodType` | `A` / `B` / `AB` / `O` / `unknown` / 空 |
+| `rh` | `positive` / `negative` / `unknown` / 空 |
+| `bloodNote` | 迁移时无法识别的旧文本原文 |
+| `chronic` | 慢性病多选值，含 `heart` 与 `other` |
 | `chronicHeart` | 心脏病细分：`coronary`、`heartFailure`、`arrhythmia` |
 | `chronicOtherText` | 慢性病「其他」补充文字 |
-| `allergies` | 过敏多选值：`penicillin`、`cephalosporin`、`sulfonamide`、`nsaid`、`contrast`、`latex`、`food`、`none`（无已知过敏）、`other`；`none` 与其他所有值互斥 |
+| `allergies` | 过敏多选值；`none` 与其他所有值互斥 |
 | `allergiesOtherText` | 过敏「其他」补充文字 |
-| `medications` | 用药类别：`antihypertensive`、`antidiabetic`、`anticoagulant`、`antiplatelet`、`asthmaInhaler`、`antiepileptic` |
-| `medicationsSupplement` | 用药「补充」文字，始终可见 |
-| `implants` | 植入物/特殊情况：`pacemaker`、`stent`、`joint`、`transplant` |
-| `languages` | 沟通语言：`zh`、`en`、`vi`、`other`，可多选 |
+| `medications` | 用药类别多选值 |
+| `medicationsSupplement` | 用药补充文字，始终可见 |
+| `implants` | 植入物/特殊情况多选值 |
+| `languages` | 沟通语言多选值：`zh`、`en`、`vi`、`other` |
 | `languagesOtherText` | 语言「其他」补充文字 |
-| `contacts` | 联系人数组，每项 `{ name, phone }`，最多 5 位；姓名与电话都为空的行不保存 |
+| `contacts` | 联系人数组，每项 `{ name, phone }`，最多 5 位；空行不保存 |
 
-过敏「无已知过敏」在勾选时自动取消其他所有项（并清空/隐藏「其他」补充文字），勾选其他项时自动取消它；保存前再做一次兜底校验。所有占位示例电话均为 `000-0000` 这类明显非真实号码，电话是普通文本，不校验、不生成链接。
+「无已知过敏」与其他项互斥；保存前再做一次兜底校验。联系人电话是普通文本，不校验、不生成链接。清空同时删除 v2 与 v1 键，避免旧数据被再次迁移；清空确认后直接重渲染当前查看页。
 
 ## v1 迁移规则
 
-页面加载时，仅当 v2 键不存在且 v1 键（`sosmg.v1.card`）存在时执行一次迁移：
+仅当 v2 键不存在且 v1 键存在时执行一次：旧过敏自由文本进入「其他」补充；旧用药自由文本进入用药补充；旧血型文本按 ABO 字母与 Rh 记号解析，识别失败选「不清楚」并保留原文到 `bloodNote`；旧联系人姓名/关系/联系方式合并为第一位联系人。先写入 v2 并读回校验成功后再删除 v1；失败则保留 v1 并按空卡显示。
 
-- 旧 `allergies` 自由文本 → v2 过敏「其他」补充文字，并勾选「其他」。
-- 旧 `medications` 自由文本 → v2 用药「补充」文字。
-- 旧 `bloodType` 文本：能精确识别 ABO 字母（可带「型」「血」「Rh」以及正负号/阳性/阴性）则映射到血型与 Rh 下拉；无法识别则选「不清楚」，并把原文保留到 `bloodNote`，查看页一并显示。
-- 旧联系人（姓名/关系/联系方式）→ v2 联系人第一项：关系并入姓名（「姓名（关系）」），联系方式放入电话；空字段不生成内容。
-- 先把迁移结果写入 v2、读回校验成功后，再删除 v1 键。迁移失败（如旧数据不是合法 JSON）时不删除 v1，按空卡处理并在页面给出温和提示，不影响页面正常使用。
-- 「清空」会同时删除 v2 与 v1，避免清空后重新加载时旧数据被再次迁移（复活）。
+## 离线与安全约束
 
-## 首页文案
-
-首页副标题与说明条统一为「依据公开指南，待核实」；症状入口占位页文案为「规则内容依据公开指南，待核实（示例）」。急救号码保持「待核实（占位）」，配置中为空字符串，不生成拨号链接。
-
-## 安全约束
-
-- meta CSP：`default-src 'self'`，脚本与样式仅同源外部文件；无内联脚本、无内联样式、无内联事件属性，DOM 输出只使用 textContent；不使用 `eval` / `innerHTML`。
-- 无外部请求：不加载外部资源、字体文件或第三方统计；字体使用系统字体栈；无 CDN。
-- 不接后端、不做登录、不上传数据；急救卡只写入浏览器本机存储。
-- 防嵌入：`js/guard.js` 检测到页面被嵌入时隐藏页面主体。
-- 所有号码集中在 `js/config.js`，当前为空字符串；界面不显示任何具体号码。
+- service worker：`sosmg-shell-v3` 预缓存外壳与四个词库；数据文件不进预缓存清单，`data/` 下的 GET 走网络优先、成功响应写入 `sosmg-data-v3`，离线回退缓存。离线时首页、急救卡、语言切换与已缓存数据可用。
+- meta CSP：`default-src 'self'`，`script-src 'self'`；无内联脚本、无内联样式、无内联事件属性；DOM 输出只用 `textContent`，不使用 `eval` / `innerHTML`。
+- 无 CDN、无第三方请求、无外部字体；所有路径相对，可部署在 `/sos-medical-guide/` 子路径下。
+- 不接后端、不做登录、不上传数据；急救卡与语言/所在地偏好只写浏览器本机存储。
+- 防嵌入：`js/guard.js` 检测到页面被嵌入时隐藏主体。
 
 ## 图标生成
 
-SVG 源文件为手写的医疗十字示意；PNG 由脚本生成，仅使用 Python 标准库，无第三方依赖：
+SVG 源文件为手写医疗十字示意；PNG 由脚本生成，仅用 Python 标准库：
 
 ```
 python3 tools/gen_icons.py
@@ -93,7 +154,7 @@ python3 tools/gen_icons.py
 
 ## 后续待办
 
-- 公开指南规则核实后，把通过核实的内容填入结构占位。
-- 号码经人工核实后写入 `js/config.js`，再由页面生成拨号链接。
-- 实现本地加密导出与恢复码；当前两个按钮禁用并标「即将推出」。
-- 补医院表 schema、真机安装与离线测试。
+- 调度方放入核对过的号码与区域数据后，验证拨号与定位落地的真实表现。
+- 翻译工具逐 key 处理 `en` / `vi` / `th` 词库。
+- 下一段接入带来源的症状入口数据；当前无数据时整个入口区不渲染。
+- 实现本地加密导出与恢复码；当前两个按钮禁用。

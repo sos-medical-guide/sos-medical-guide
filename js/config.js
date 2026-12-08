@@ -3,12 +3,10 @@
 window.SOSMG = window.SOSMG || {};
 
 /*
- * 急救号码集中配置。当前值为空字符串，界面只显示占位说明。
- * 上线前由人工核实后填入；有值时才由页面生成拨号链接。
- * 本文件中不得写入任何未经核实的号码。
+ * 应用版本与规则版本标识。号码不在本文件配置，
+ * 一律来自 data/emergency-numbers.json。
  */
 window.SOSMG.config = Object.freeze({
-  emergencyNumber: '',
-  appVersion: '0.2.0-skeleton',
-  rulesVersion: 'draft / 未审核'
+  appVersion: '0.3.0-skeleton',
+  rulesVersion: 'draft'
 });

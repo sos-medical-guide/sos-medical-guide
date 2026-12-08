@@ -1,10 +1,14 @@
 'use strict';
 
 /*
- * 离线外壳缓存。缓存名带版本号，升级后自动清理旧缓存。
- * 所有路径均为相对路径，可部署在站点子路径下。
+ * Offline shell cache. Versioned name upgrade drops the previous shell.
+ * All paths are relative so the app can live under a site subpath.
+ * data/*.json files are not pre-cached: they may not ship yet, and a 404
+ * during install must not break the shell. They are fetched network-first
+ * and successful responses are stored in a separate runtime cache.
  */
-var CACHE_NAME = 'sosmg-shell-v2';
+var CACHE_NAME = 'sosmg-shell-v3';
+var DATA_CACHE = 'sosmg-data-v3';
 
 var SHELL = [
   './',
@@ -14,8 +18,15 @@ var SHELL = [
   './js/card.js',
   './js/config.js',
   './js/data.js',
+  './js/dial.js',
   './js/guard.js',
+  './js/i18n.js',
+  './js/location.js',
   './js/sw-register.js',
+  './i18n/zh.json',
+  './i18n/en.json',
+  './i18n/vi.json',
+  './i18n/th.json',
   './manifest.webmanifest',
   './icons/icon.svg',
   './icons/icon-192.png',
@@ -36,7 +47,7 @@ self.addEventListener('activate', function (event) {
   event.waitUntil(
     caches.keys().then(function (names) {
       return Promise.all(names.map(function (name) {
-        if (name !== CACHE_NAME) {
+        if (name !== CACHE_NAME && name !== DATA_CACHE) {
           return caches.delete(name);
         }
         return undefined;
@@ -51,6 +62,33 @@ self.addEventListener('fetch', function (event) {
   if (event.request.method !== 'GET') {
     return;
   }
+
+  var pathname = '';
+  try {
+    pathname = new URL(event.request.url).pathname;
+  } catch (err) {
+    pathname = '';
+  }
+
+  if (pathname.indexOf('/data/') !== -1) {
+    event.respondWith(
+      fetch(event.request).then(function (response) {
+        if (response && response.ok) {
+          var copy = response.clone();
+          caches.open(DATA_CACHE).then(function (cache) {
+            cache.put(event.request, copy);
+          });
+        }
+        return response;
+      }).catch(function () {
+        return caches.match(event.request).then(function (cached) {
+          return cached || new Response('', { status: 503, statusText: 'offline' });
+        });
+      })
+    );
+    return;
+  }
+
   event.respondWith(
     caches.match(event.request).then(function (cached) {
       if (cached) {
