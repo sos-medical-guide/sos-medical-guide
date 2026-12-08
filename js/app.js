@@ -76,12 +76,12 @@
 
     var top = el('header', 'topbar');
     top.appendChild(el('h1', '', '急救信息与就医导航'));
-    top.appendChild(el('p', 'sub', '示例骨架 · 规则内容待医生审核'));
+    top.appendChild(el('p', 'sub', '示例骨架 · 依据公开指南，待核实'));
     frag.appendChild(top);
 
     var notice = el('div', 'notice');
     notice.appendChild(el('strong', '', '示例，待核实'));
-    notice.appendChild(el('p', '', '规则内容均为占位，尚未经医生审核，不构成医疗建议，紧急情况请直接求助当地急救服务。'));
+    notice.appendChild(el('p', '', '规则内容均为占位，依据公开指南，待核实，不构成医疗建议，紧急情况请直接求助当地急救服务。'));
     frag.appendChild(notice);
 
     var callBar = el('div', 'call-bar');
@@ -138,7 +138,7 @@
 
     var frag = document.createDocumentFragment();
     frag.appendChild(el('h1', 'page-title', found.label));
-    frag.appendChild(el('p', 'notice', '规则内容待医生审核（示例，待核实）'));
+    frag.appendChild(el('p', 'notice', '规则内容依据公开指南，待核实（示例）'));
     data.levels.forEach(function (level) {
       var item = el('article', 'level-card');
       item.appendChild(el('div', 'level-code', level.code));

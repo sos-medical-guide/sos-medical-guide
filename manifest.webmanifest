@@ -1,7 +1,7 @@
 {
   "name": "急救信息与就医导航（示例）",
   "short_name": "急救导航",
-  "description": "急救信息与就医导航的静态骨架示例，规则内容待医生审核。",
+  "description": "急救信息与就医导航的静态骨架示例，规则内容依据公开指南，待核实。",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

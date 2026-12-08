@@ -4,7 +4,7 @@ window.SOSMG = window.SOSMG || {};
 
 /*
  * 首页与占位页的入口数据。
- * 所有内容均为示例占位，待医生审核，不代表任何判断结论。
+ * 所有内容均为示例占位，依据公开指南，待核实，不代表任何判断结论。
  */
 window.SOSMG.data = Object.freeze({
   redLines: Object.freeze({

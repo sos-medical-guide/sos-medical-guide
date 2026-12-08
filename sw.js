@@ -4,7 +4,7 @@
  * 离线外壳缓存。缓存名带版本号，升级后自动清理旧缓存。
  * 所有路径均为相对路径，可部署在站点子路径下。
  */
-var CACHE_NAME = 'sosmg-shell-v1';
+var CACHE_NAME = 'sosmg-shell-v2';
 
 var SHELL = [
   './',
