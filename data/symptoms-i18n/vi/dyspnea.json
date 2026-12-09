@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "dyspnea",
+  "lang": "vi",
+  "machine_translated": true,
+  "name": "Khó thở",
+  "intro": "Nhóm này đề cập đến cảm giác hụt hơi, thở gắng sức hoặc không đủ không khí ở người lớn, có thể kèm thở khò khè, ho, tức ngực, và có thể nặng hơn sau vận động hoặc khi nằm xuống. Dưới đây chỉ là trích đoạn các biểu hiện đi kèm, dấu hiệu nguy hiểm và nguyên nhân có thể được mô tả trong nguồn công khai, không dùng để chẩn đoán.",
+  "symptoms": {
+    "s01": "Hụt hơi nặng hơn khi vận động hàng ngày hoặc nằm xuống",
+    "s02": "Thở khò khè",
+    "s03": "Ho",
+    "s04": "Ngực cảm giác thắt chặt hoặc nặng nề",
+    "s05": "Triệu chứng nặng hơn vào ban đêm hoặc sáng sớm",
+    "s06": "Ho ra đờm màu hồng dạng bọt",
+    "s07": "Đau ngực nặng hơn khi hít vào",
+    "s08": "Đau hoặc sưng ở một bên chân",
+    "s09": "Hồi hộp hoặc tim đập bất thường",
+    "s10": "Chóng mặt hoặc cảm giác đầu nặng chân nhẹ",
+    "s11": "Sưng ở mắt cá chân, chân hoặc bụng",
+    "s12": "Mệt mỏi, thiếu sức sống",
+    "s13": "Da tái nhợt hơn bình thường",
+    "s14": "Ho ra máu"
+  },
+  "red_flags": {
+    "r01": "Khó thở nặng, thở khò khè, ngột ngạt hoặc không nói được",
+    "r02": "Ngực cảm giác thắt chặt hoặc nặng nề",
+    "r03": "Cơn đau lan sang cánh tay, lưng, cổ hoặc hàm",
+    "r04": "Môi hoặc da trở nên tái nhợt, xanh hoặc xám",
+    "r05": "Ý thức trở nên lú lẫn đột ngột",
+    "r06": "Khó thở xuất hiện đột ngột",
+    "r07": "Đau ở ngực hoặc lưng trên",
+    "r08": "Tim đập rất nhanh",
+    "r09": "Có người ngất đi và đáp ứng bất thường",
+    "r10": "Ho ra máu"
+  },
+  "causes": {
+    "c01": {
+      "name": "Hen suyễn",
+      "note": "Các nguồn công khai xếp hen suyễn vào một trong những nguyên nhân thường gặp của hụt hơi, thường kèm thở khò khè, ho hoặc tức ngực."
+    },
+    "c02": {
+      "name": "Nhiễm trùng ngực / viêm phổi",
+      "note": "Nhiễm trùng ngực được xếp vào nguyên nhân thường gặp của hụt hơi; viêm phổi có thể biểu hiện bằng ho, hụt hơi và đau ngực."
+    },
+    "c03": {
+      "name": "Bệnh phổi tắc nghẽn mạn tính (COPD)",
+      "note": "Được xếp vào một trong những nguyên nhân có thể nghiêm trọng hơn; nguồn tài liệu cho rằng bệnh gây ho và hụt hơi."
+    },
+    "c04": {
+      "name": "Suy tim",
+      "note": "Được xếp vào một trong những nguyên nhân có thể nghiêm trọng hơn; có thể kèm hụt hơi khi vận động hoặc nằm xuống, sưng mắt cá chân."
+    },
+    "c05": {
+      "name": "Thuyên tắc phổi",
+      "note": "Nguồn tài liệu cho rằng có thể xảy ra khi mạch máu ở phổi bị tắc; nếu không điều trị kịp thời có thể đe dọa tính mạng."
+    },
+    "c06": {
+      "name": "Thiếu máu do thiếu sắt",
+      "note": "Các triệu chứng được liệt kê gồm mệt mỏi, hụt hơi và hồi hộp, thường liên quan đến thiếu sắt."
+    },
+    "c07": {
+      "name": "Cơn hoảng loạn / lo âu",
+      "note": "Cơn hoảng loạn được xếp vào một trong những nguyên nhân thường gặp của hụt hơi; tài liệu về lo âu có nhắc đến hồi hộp và chóng mặt."
+    },
+    "c08": {
+      "name": "Ung thư phổi",
+      "note": "Được xếp vào một trong những bệnh nghiêm trọng hơn mà hụt hơi có thể gợi ý."
+    }
+  }
+}

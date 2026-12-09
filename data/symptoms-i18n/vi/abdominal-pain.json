@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "id": "abdominal-pain",
+  "lang": "vi",
+  "machine_translated": true,
+  "name": "Đau bụng",
+  "intro": "Trang này tổng hợp các đặc điểm thường gặp của đau bụng ở người lớn, những tình huống cần gọi cấp cứu ngay, và các nguyên nhân có thể được nhắc đến trong các nguồn công khai. Trang này chỉ là trích đoạn từ các nguồn công khai, không dùng để tự chẩn đoán và không thay thế được đánh giá y tế.",
+  "symptoms": {
+    "s01": "Đau hoặc cảm giác nóng rát ở bụng trên",
+    "s02": "Đau ở bụng dưới bên phải",
+    "s03": "Cơn đau lan từ quanh rốn sang bụng dưới bên phải",
+    "s04": "Đau nặng hơn khi vận động, ho hoặc ấn vào",
+    "s05": "Buồn nôn, nôn hoặc chán ăn",
+    "s06": "Đầy bụng, đánh hơi nhiều",
+    "s07": "Phân lỏng hoặc tiêu chảy",
+    "s08": "Đại tiện khó khăn hoặc số lần đi cầu giảm",
+    "s09": "Cơn đau lan lên bụng trên, dưới sườn phải hoặc hai bên, và lưng",
+    "s10": "Đau dữ dội, sắc nhọn hoặc như dao cắt, có thể tăng từng cơn",
+    "s11": "Cơn đau lan xuống háng, hoặc kèm đi tiểu nhiều lần",
+    "s12": "Sốt hoặc ớn lạnh run rẩy",
+    "s13": "Đau giảm khi cúi người hoặc gập đầu gối",
+    "s14": "Da hoặc lòng trắng mắt vàng (vàng da)"
+  },
+  "red_flags": {
+    "r01": "Đau bụng dữ dội đột ngột",
+    "r02": "Nôn ra máu, hoặc chất nôn có màu xanh lục hoặc như bã cà phê",
+    "r03": "Đại tiện ra nhiều máu, hoặc phân đen, phân nhầy dính",
+    "r04": "Hoàn toàn không đi tiểu được, hoặc không đi cầu, không đánh hơi được",
+    "r05": "Phát ban không mờ đi khi ấn vào",
+    "r06": "Khó thở",
+    "r07": "Ý thức lú lẫn hoặc đáp ứng bất thường",
+    "r08": "Bụng cứng, căng và đau khi ấn vào",
+    "r09": "Nghi ngờ vỡ thai ngoài tử cung: đau bụng dữ dội đột ngột, chóng mặt hoặc ngất, mặt tái nhợt",
+    "r10": "Nghi ngờ vỡ phình động mạch chủ bụng: đau dữ dội đột ngột ở lưng và bụng, da tái nhợt hoặc mất ý thức"
+  },
+  "causes": {
+    "c01": {
+      "name": "Viêm ruột thừa",
+      "note": "Đau bụng do ruột thừa bị nhiễm trùng và sưng, thường bắt đầu quanh rốn rồi lan sang bụng dưới bên phải."
+    },
+    "c02": {
+      "name": "Sỏi túi mật và bệnh đường mật",
+      "note": "Sỏi trong túi mật hoặc ống mật có thể chặn dòng mật, gây đau ở bụng trên bên phải hoặc giữa bụng trên."
+    },
+    "c03": {
+      "name": "Viêm tụy cấp",
+      "note": "Tụy bị viêm và sưng đột ngột, cơn đau thường lan ra lưng, có thể giảm bớt khi cúi người hoặc gập đầu gối."
+    },
+    "c04": {
+      "name": "Viêm dạ dày ruột cấp hoặc ngộ độc thực phẩm",
+      "note": "Xuất hiện phân lỏng, buồn nôn và nôn sau khi nhiễm trùng đường ruột hoặc ăn phải thực phẩm bị ô nhiễm."
+    },
+    "c05": {
+      "name": "Loét dạ dày (loét tiêu hóa)",
+      "note": "Vết loét hình thành khi niêm mạc dạ dày bị tổn thương, thường gây đau nóng rát ở bụng trên, rõ hơn vào ban đêm."
+    },
+    "c06": {
+      "name": "Sỏi thận",
+      "note": "Khối cứng hình thành trong thận, khi di chuyển có thể gây đau quặn dữ dội từ lưng, bụng xuống háng."
+    },
+    "c07": {
+      "name": "Thai ngoài tử cung",
+      "note": "Trứng đã thụ tinh làm tổ ngoài tử cung (thường ở ống dẫn trứng), có thể gây đau bụng dưới một bên và chảy máu âm đạo."
+    },
+    "c08": {
+      "name": "Phình động mạch chủ bụng",
+      "note": "Động mạch chủ bị phình ra, khi lớn dần có thể gây đau bụng hoặc lưng và cảm giác đập nhảy ở bụng."
+    },
+    "c09": {
+      "name": "Tắc ruột",
+      "note": "Dòng nội dung đường ruột bị cản trở, có thể gây đau bụng, đầy bụng và ngừng đánh hơi, đi cầu."
+    },
+    "c10": {
+      "name": "Đầy hơi hoặc táo bón",
+      "note": "Khí tích tụ trong ruột hoặc đi cầu khó khăn, có thể xuất hiện cùng với đau bụng."
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "chest-pain",
+  "lang": "en",
+  "machine_translated": true,
+  "name": "Chest pain",
+  "intro": "This section covers the common features of chest pain in adults, situations that require seeking help right away, and possible causes mentioned in public sources. This page is only an excerpt of public information; it is not for self-diagnosis and cannot replace a medical evaluation.",
+  "symptoms": {
+    "s01": "Crushing, tightening, or heavy pressure in the chest",
+    "s02": "Pain spreading to the arms, neck, jaw, stomach, or back",
+    "s03": "With heavy sweating, nausea, or shortness of breath",
+    "s04": "Heartburn or burning behind the breastbone after eating",
+    "s05": "Acid reflux, belching, or fullness after meals",
+    "s06": "Chest pain that gets worse when breathing in deeply or coughing",
+    "s07": "Tenderness when pressing on the chest wall, or triggered by injury or exercise",
+    "s08": "Triggered by activity, emotional stress, or cold",
+    "s09": "Cough with yellow-green phlegm or fever",
+    "s10": "Abnormally fast or irregular heartbeat",
+    "s11": "Sudden severe, sharp stabbing chest pain, worse when breathing in deeply or lying flat",
+    "s12": "Pale, bluish, or grey skin",
+    "s13": "Discomfort behind the breastbone that can recur or return after easing"
+  },
+  "red_flags": {
+    "r01": "Chest pain that does not go away, or pain that feels like crushing pressure",
+    "r02": "Chest pain with a tightening or squeezing feeling",
+    "r03": "Chest pain spreading to the arms, neck, or jaw",
+    "r04": "Difficulty breathing, wheezing, or being unable to speak full sentences",
+    "r05": "Pale, bluish, or grey lips or skin",
+    "r06": "Fainting, not responding when spoken to, or altered consciousness",
+    "r07": "Sudden chest pain lasting 15 minutes or more",
+    "r08": "Coughing up blood",
+    "r09": "Very fast heartbeat",
+    "r10": "Call emergency services right away if symptoms suggest a heart attack"
+  },
+  "causes": {
+    "c01": {
+      "name": "Angina",
+      "note": "Brief chest pain or chest tightness that occurs when the heart does not get enough blood, often triggered by activity, emotion, or cold."
+    },
+    "c02": {
+      "name": "Myocardial infarction (heart attack)",
+      "note": "Blocked blood flow causes the heart muscle to lack oxygen; this is a serious condition that needs urgent treatment."
+    },
+    "c03": {
+      "name": "Gastroesophageal reflux / indigestion",
+      "note": "Stomach acid irritates the esophagus or throat, which can cause heartburn, acid reflux, and fullness after eating."
+    },
+    "c04": {
+      "name": "Chest wall musculoskeletal strain",
+      "note": "Localized pain after chest injury or exercise, often changing with breathing or posture."
+    },
+    "c05": {
+      "name": "Anxiety or panic attack",
+      "note": "Chest pain related to tension or stress, which may come with a fast heartbeat, sweating, and dizziness."
+    },
+    "c06": {
+      "name": "Pulmonary embolism",
+      "note": "A blood clot blocks a blood vessel in the lungs, which can cause sudden shortness of breath along with chest pain."
+    },
+    "c07": {
+      "name": "Pneumonia or pleurisy",
+      "note": "Chest pain caused by infection of the lungs or the lining around the lungs, often occurring together with cough and fever."
+    },
+    "c08": {
+      "name": "Pericarditis",
+      "note": "Inflammation of the outer lining of the heart; chest pain often worsens when breathing in deeply or lying flat."
+    },
+    "c09": {
+      "name": "Costochondritis",
+      "note": "Inflammation of a joint in the chest wall, which can cause noticeable localized chest pain."
+    }
+  }
+}

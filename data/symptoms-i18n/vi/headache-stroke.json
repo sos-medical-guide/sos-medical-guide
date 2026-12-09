@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "headache-stroke",
+  "lang": "vi",
+  "machine_translated": true,
+  "name": "Đau đầu / dấu hiệu đột quỵ",
+  "intro": "Trang này tổng hợp các đặc điểm điển hình của đau đầu, các dấu hiệu cảnh báo liên quan đến đột quỵ, và những nguyên nhân có thể được nhắc đến trong nguồn công khai. Trang này chỉ là trích đoạn từ các nguồn công khai, không dùng để tự chẩn đoán và không thay thế được đánh giá y tế.",
+  "symptoms": {
+    "s01": "Tê hoặc yếu đột ngột ở một bên mặt, cánh tay hoặc chân",
+    "s02": "Nói lắp nhịp đột ngột, khó diễn đạt hoặc hiểu lời",
+    "s03": "Rối loạn thị lực đột ngột ở một hoặc cả hai mắt",
+    "s04": "Khó đi lại, chóng mặt hoặc mất thăng bằng đột ngột",
+    "s05": "Đau đầu dữ dội đột ngột, hoặc không có nguyên nhân rõ ràng",
+    "s06": "Đau đầu kiểu đập nhịp, thường một bên và nặng hơn sau vận động",
+    "s07": "Đau đầu kèm buồn nôn hoặc nôn",
+    "s08": "Sợ ánh sáng hoặc sợ tiếng ồn",
+    "s09": "Tiền triệu thị giác: đường răng cưa hoặc chớp sáng",
+    "s10": "Tiền triệu tê bì hoặc cảm giác kim châm ở tay chân",
+    "s11": "Cảm giác bóp ép hoặc siết chặt ở hai bên đầu",
+    "s12": "Đau khi chạm vào da đầu hoặc vùng đầu bị ép",
+    "s13": "Đau đầu kèm sốt cao, cứng gáy",
+    "s14": "Phát ban không mờ đi khi ấn vào"
+  },
+  "red_flags": {
+    "r01": "Đau đầu dữ dội đột ngột như sét đánh và không thuyên giảm",
+    "r02": "Một bên mặt bị méo đột ngột",
+    "r03": "Một bên cánh tay yếu hoặc buông thõng đột ngột",
+    "r04": "Nói ngọng, khó nói hoặc không hiểu lời người khác",
+    "r05": "Mất thị lực đột ngột",
+    "r06": "Ý thức lú lẫn, buồn ngủ hoặc khó đánh thức",
+    "r07": "Xuất hiện co giật hoặc cơn động kinh",
+    "r08": "Xuất hiện phát ban không mờ đi khi ấn vào",
+    "r09": "Sốt cao kèm cứng gáy hoặc khó chịu khi gặp ánh sáng mạnh",
+    "r10": "Gọi cấp cứu ngay khi nghi ngờ đột quỵ"
+  },
+  "causes": {
+    "c01": {
+      "name": "Đau đầu căng thẳng",
+      "note": "Dạng đau đầu nguyên phát thường gặp, thường biểu hiện bằng cảm giác bóp ép hoặc siết chặt ở hai bên đầu."
+    },
+    "c02": {
+      "name": "Đau nửa đầu (migraine)",
+      "note": "Dạng đau đầu từng cơn, có thể kèm buồn nôn, sợ ánh sáng, sợ tiếng ồn và tiền triệu thị giác hoặc cảm giác."
+    },
+    "c03": {
+      "name": "Xuất huyết dưới nhện",
+      "note": "Chảy máu trên bề mặt não, là một dạng đột quỵ cần xử trí khẩn cấp."
+    },
+    "c04": {
+      "name": "Đột quỵ nhồi máu não",
+      "note": "Do động mạch cung cấp máu cho não bị cục máu đông chặn lại, là một dạng đột quỵ."
+    },
+    "c05": {
+      "name": "Đột quỵ xuất huyết não",
+      "note": "Mạch máu não vỡ và chảy máu vào trong não, là một dạng đột quỵ."
+    },
+    "c06": {
+      "name": "Viêm màng não",
+      "note": "Lớp màng bảo vệ não và tủy sống bị nhiễm trùng, có thể tiến triển thành tình trạng nguy hiểm."
+    },
+    "c07": {
+      "name": "Nguy cơ liên quan đến tăng huyết áp",
+      "note": "Tăng huyết áp là yếu tố nguy cơ chính của đột quỵ được các nguồn công khai liệt kê."
+    },
+    "c08": {
+      "name": "Cơn thiếu máu não thoáng qua (đột quỵ nhỏ)",
+      "note": "Lượng máu đến não bị cản trở trong thời gian ngắn, triệu chứng có thể thoáng qua nhưng gợi ý nguy cơ đột quỵ sau này tăng lên."
+    }
+  }
+}

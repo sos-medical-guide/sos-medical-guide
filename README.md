@@ -1,6 +1,6 @@
 # 急救信息与就医导航 · 静态骨架
 
-版本 `0.5.0-hospitals`。纯 HTML / CSS / 原生 JS，无构建步骤、无外部请求（地图瓦片除外，且只在用户打开地图视图后请求）。本版本在四种语言界面、拨号入口、本机定位落地、本机急救卡、症状两级菜单与危险信号横幅之上，新增附近医院列表、来源链接、手绘 SVG 图例与 Leaflet / OSM 地图视图。
+版本 `0.6.0-i18n`。纯 HTML / CSS / 原生 JS，无构建步骤、无外部请求（地图瓦片除外，且只在用户打开地图视图后请求）。本版本在四种语言界面、拨号入口、本机定位落地、本机急救卡、症状两级菜单与危险信号横幅、附近医院列表与 Leaflet / OSM 地图之上，完成四种界面文案翻译，并接入症状资料的 en / vi / th 机器翻译译文。
 
 页面固定文案一律从 `i18n/*.json` 取值。来自公开资料的内容逐条附小字标签「依据公开资料·待复核」。首页说明条载明：仅供了解，不是诊断，紧急情况请直接拨打急救；本页信息来自公开资料，尚未经人工复核；不构成医疗建议。
 
@@ -21,7 +21,7 @@ python3 -m http.server 8000
 | `index.html` | 页面外壳，meta CSP、外部脚本与样式引用；静态文字使用 `data-i18n`，由 JS 启动后填充 |
 | `css/app.css` | 全部样式；系统字体栈含中文、泰文、越南文系统字体；`[hidden]` 强制 `display:none` |
 | `i18n/zh.json` | 中文完整词库，扁平 key→文字，支持 `{param}` 参数 |
-| `i18n/en.json` / `vi.json` / `th.json` | 与中文相同的 key 集合，值暂为中文，待翻译工具逐 key 处理 |
+| `i18n/en.json` / `vi.json` / `th.json` | 与中文相同的 key 集合，已翻译为对应语言（机器翻译，待人工复核） |
 | `js/i18n.js` | 同源相对路径加载词库、内存缓存、`t(key, params)`、语言匹配与切换 |
 | `js/dial.js` | 号码格式校验、主号码选择、其余号码筛选（纯函数，不含号码） |
 | `js/location.js` | bbox 最小面积匹配、所在地白名单读写（纯函数，不写坐标） |
@@ -29,21 +29,22 @@ python3 -m http.server 8000
 | `js/data.js` | 旧版症状入口数据槽，已不再使用，保留仅为兼容预缓存清单 |
 | `js/symptom.js` | 症状索引/类别数据加载、内存勾选状态、勾选页与结果页渲染、危险信号横幅 |
 | `js/hospital.js` | 医院数据加载、城市下拉与列表卡片、来源链接、内存距离排序、图例与 Leaflet 地图视图 |
-| `data/` | 调度方核对数据：`emergency-numbers.json`、`regions.json`、`hospitals.json`、`symptoms/index.json` 与 `symptoms/*.json` |
+| `data/` | 调度方核对数据：`emergency-numbers.json`、`regions.json`、`hospitals.json`、`symptoms/index.json` 与 `symptoms/*.json`；另有症状资料译文 `symptoms-i18n/<lang>/<id>.json` |
 | `icons/hospital/` | 7 个手绘单色线条 SVG 事实图标（当前颜色，24×24） |
 | `vendor/leaflet/` | Leaflet 1.9.4 官方 dist 文件、许可证与 SHA-256 清单 |
 | `js/card.js` | 急救卡 v2 的读写、v1 迁移、填写页与查看页渲染 |
 | `js/app.js` | 路由、首页拨号区、语言切换、定位说明层与选国家层 |
 | `js/guard.js` | 防嵌入脚本，提示文字由 i18n 填充 |
 | `js/sw-register.js` | 以相对路径注册 service worker |
-| `sw.js` | 缓存名 `sosmg-shell-v4`；整个 `data/` 路径请求网络优先并运行时缓存 |
+| `sw.js` | 缓存名 `sosmg-shell-v6`；整个 `data/` 路径请求网络优先并运行时缓存 |
 | `manifest.webmanifest` | PWA 安装信息 |
 | `icons/` | SVG 源文件与生成的 PNG 图标 |
 | `tools/gen_icons.py` | 图标生成脚本（仅标准库） |
 
 ## 多语言规则
 
-- 语言顺序：`localStorage` 的 `sosmg.lang`（用户手动选过）→ `navigator.languages` 依次匹配 `zh*` / `en*` / `vi*` / `th*` → 中文。
+- 四语言已翻译；en / vi / th 为机器翻译，待人工复核。
+- 语言顺序：`localStorage` 的 `sosmg.lang`（用户手动选过）→ `navigator.languages` 依次匹配 `zh*` / `en*` / `vi*` / `th*` → 中文；启动时加载四份词库，手动切换后立即重渲染。
 - 右上角固定选择器有四个选项；触控目标不小于 44px。切换后立即重渲染当前页面与已打开的弹层，不刷新，并同步 `<html lang>`（中文写 `zh-CN`）。
 - `t(key, params)` 缺 key 时先回退中文词库，仍缺则显示 key 本身；只用 `console.debug`，不产生 error / warn。
 - 非中文界面在页脚显示「部分文字为机器翻译，待复核」。
@@ -126,6 +127,27 @@ python3 -m http.server 8000
 - `sources` 条目：`id`、`title`、`org`、`year`、`url`、`quote`、`quote_lang`、`retrieved`、`verified`、`review_status`；URL 仅在用户点击时打开。
 - 多语言字段按 `field[lang]` 读取，缺失回退 `field.zh`；命中非中文字段时在对应块旁显示复核标签。勾选状态只存内存，不写本机存储、不进 URL。
 
+`data/symptoms-i18n/<lang>/<id>.json`（症状资料机器翻译译文，共 en / vi / th × 8 类 24 个文件，从译文结果原样复制）：
+
+```json
+{
+  "schema_version": 1,
+  "id": "chest-pain",
+  "lang": "en",
+  "machine_translated": true,
+  "name": "...",
+  "intro": "...",
+  "symptoms": { "s01": "..." },
+  "red_flags": { "r01": "..." },
+  "causes": { "c01": { "name": "...", "note": "..." } }
+}
+```
+
+- 启动时预译三种语言的全部类别文件；缺文件静默回退中文，不报错。
+- 界面语言非中文时，类别名、intro、每条症状、每条危险信号、每个原因的 name / note 优先用译文，缺项回退中文；命中译文的块旁显示 `tag.machine`（机器翻译·待复核），危险信号横幅中引用的译文同样带标签。
+- 仅当页面确实存在回退中文的块时显示 `symptom.zh_only` 提示；来源列表的 title / org / quote 保持原文，不翻译。
+- 这些文件在 `data/` 路径下，随其他数据一起网络优先读取并写入运行时缓存，访问过的语言可离线使用。
+
 `data/hospitals.json`：
 
 ```json
@@ -198,7 +220,7 @@ python3 -m http.server 8000
 
 ## 离线与安全约束
 
-- service worker：`sosmg-shell-v5` 预缓存外壳、四个词库、全部 JS、医院页 SVG 图标与 `vendor/leaflet/` 文件；数据文件不进预缓存清单，整个 `data/` 路径的 GET 走网络优先、成功响应写入 `sosmg-data-v5`，离线回退缓存。启动时会预读症状索引及其中全部类别与医院数据，因此离线时首页号码、症状卡片、勾选页与已缓存数据均可用。
+- service worker：`sosmg-shell-v6` 预缓存外壳、四个词库、全部 JS、医院页 SVG 图标与 `vendor/leaflet/` 文件；数据文件不进预缓存清单，整个 `data/` 路径的 GET 走网络优先、成功响应写入 `sosmg-data-v6`，离线回退缓存。启动时会预读症状索引及其中全部类别、24 个译文文件与医院数据，因此离线时首页号码、症状卡片、勾选页与已缓存数据（含访问过的语言译文）均可用。
 - fetch 处理对非同源请求直接返回，不调用 `respondWith`、不写入任何缓存；地图瓦片不进入 CacheStorage。
 - meta CSP：`default-src 'self'`，`script-src 'self'`，`img-src 'self' data: https://tile.openstreetmap.org`；无内联脚本、无内联样式、无内联事件属性；DOM 输出只用 `textContent`，不使用 `eval` / `innerHTML`。
 - 无 CDN、无外部字体；除用户打开地图视图后请求的 OSM 瓦片外，页面加载期间没有跨域请求。所有路径相对，可部署在 `/sos-medical-guide/` 子路径下。
@@ -222,6 +244,5 @@ python3 tools/gen_icons.py
 
 ## 后续待办
 
-- 翻译工具逐 key 处理 `en` / `vi` / `th` 词库。
-- 症状数据当前只有中文字段；翻译工具补齐 en/vi/th 字段后，机器翻译复核标签会随命中情况显示。
+- en / vi / th 界面文案与症状资料译文均为机器翻译，待人工复核后替换。
 - 实现本地加密导出与恢复码；当前两个按钮禁用。

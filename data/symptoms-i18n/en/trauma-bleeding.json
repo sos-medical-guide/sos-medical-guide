@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "id": "trauma-bleeding",
+  "lang": "en",
+  "machine_translated": true,
+  "name": "Injury and bleeding",
+  "intro": "This section covers signs related to injury and bleeding, situations that require calling emergency services right away, and possible types of injury mentioned in public sources. This page is only an excerpt of public information; it is not for self-diagnosis and cannot replace a medical evaluation.",
+  "symptoms": {
+    "s01": "Spurting, bright red bleeding that is hard to stop",
+    "s02": "Blood soaking through a dressing or bandage",
+    "s03": "A foreign object embedded in the wound",
+    "s04": "A large wound (more than about 5cm)",
+    "s05": "Redness and swelling of the wound, increasing pain, or pus",
+    "s06": "Fever or feeling unwell all over after an injury",
+    "s07": "Loss of feeling or trouble moving near the wound",
+    "s08": "A wound that is very deep or large",
+    "s09": "Severe pain at the injured area",
+    "s10": "A limb that is deformed or looks out of place",
+    "s11": "Swelling, bruising, or tenderness at the injury",
+    "s12": "Bone breaking through the skin (open fracture)",
+    "s13": "Pale skin, sweating, and cold hands and feet",
+    "s14": "Confusion or reduced alertness"
+  },
+  "red_flags": {
+    "r01": "Bleeding from a wound that cannot be stopped",
+    "r02": "Blood that spurts, is bright red, and is hard to control",
+    "r03": "Severe bleeding from the head or face",
+    "r04": "After a head injury: confusion, drowsiness, or loss of consciousness",
+    "r05": "Repeated vomiting after a head injury",
+    "r06": "After a head injury: unequal pupils or inability to move a limb on one side",
+    "r07": "Severe headache or a stiff neck after a head injury",
+    "r08": "Signs of shock: loss of consciousness, a weak pulse, and rapid breathing",
+    "r09": "Suspected fracture: severe pain and a deformed limb; seek medical care right away",
+    "r10": "A large wound on the face or palm, or a wound with a foreign object embedded in it"
+  },
+  "causes": {
+    "c01": {
+      "name": "Superficial cuts or scrapes",
+      "note": "Damage to the outer layer of the skin; most can be cared for at home and start to heal within a few days."
+    },
+    "c02": {
+      "name": "Deep wounds or large lacerations",
+      "note": "Deep or large wounds may need medical treatment, and you should watch for signs of infection."
+    },
+    "c03": {
+      "name": "Fractures (closed or open)",
+      "note": "A break in a bone, which can be caused by injury; if the bone breaks through the skin, it is an open fracture."
+    },
+    "c04": {
+      "name": "Head injury",
+      "note": "Trauma to the scalp, skull, or brain; severe cases can involve bleeding inside the skull or brain damage."
+    },
+    "c05": {
+      "name": "Internal bleeding",
+      "note": "Blood loss that happens inside the body, such as when an internal organ is injured."
+    },
+    "c06": {
+      "name": "Hemorrhagic shock",
+      "note": "Loss of a large amount of blood or fluid leaves organs short of blood and oxygen; this is a life-threatening emergency."
+    },
+    "c07": {
+      "name": "Bleeding inside the skull or brain damage",
+      "note": "A head injury can cause bleeding in the brain tissue or the layers around it; severe cases need hospital treatment."
+    },
+    "c08": {
+      "name": "Spinal or neck injury",
+      "note": "In situations such as a fall from height or a car crash, the spinal cord may also be injured and should be treated as a spinal injury."
+    },
+    "c09": {
+      "name": "Bleeding related to clotting problems",
+      "note": "When platelets or clotting factors are too few or do not work properly, it can be hard to stop bleeding."
+    },
+    "c10": {
+      "name": "Human or animal bites",
+      "note": "Wounds from a bite by a person or a wild animal may need medical evaluation."
+    }
+  }
+}

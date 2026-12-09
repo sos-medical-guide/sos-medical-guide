@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "syncope",
+  "lang": "vi",
+  "machine_translated": true,
+  "name": "Ngất",
+  "intro": "Trang này tổng hợp các đặc điểm thường gặp của ngất (mất ý thức trong thời gian ngắn) ở người lớn, những tình huống cần gọi cấp cứu ngay, và các nguyên nhân có thể được nhắc đến trong nguồn công khai. Trang này chỉ là trích đoạn từ các nguồn công khai, không dùng để tự chẩn đoán và không thay thế được đánh giá y tế.",
+  "symptoms": {
+    "s01": "Mất ý thức đột ngột trong thời gian ngắn",
+    "s02": "Chóng mặt hoặc cảm giác đầu nặng chân nhẹ",
+    "s03": "Ra mồ hôi",
+    "s04": "Cơ thể nóng lên hoặc da lạnh và ướt",
+    "s05": "Buồn nôn",
+    "s06": "Thay đổi thị lực, trước mắt trắng hoặc đen",
+    "s07": "Xuất hiện khi đứng dậy quá nhanh",
+    "s08": "Xuất hiện khi không ăn hoặc uống không đủ",
+    "s09": "Xuất hiện trong môi trường nóng",
+    "s10": "Xuất hiện khi xúc động, tức giận hoặc đau dữ dội",
+    "s11": "Hồi hộp hoặc tim đập không đều",
+    "s12": "Mệt mỏi hoặc cảm giác yếu sức",
+    "s13": "Nhìn mờ",
+    "s14": "Ý thức lú lẫn"
+  },
+  "red_flags": {
+    "r01": "Không thở",
+    "r02": "Không đánh thức được trong vòng 1 phút",
+    "r03": "Chưa hồi phục hoàn toàn, hoặc khó nói, khó cử động",
+    "r04": "Đau ngực hoặc tim đập dữ dội, rung hoặc không đều",
+    "r05": "Bị thương nặng trước hoặc sau khi ngất",
+    "r06": "Cơ thể lắc lư hoặc giật (co giật)",
+    "r07": "Ngất khi đang vận động",
+    "r08": "Ngất khi đang nằm",
+    "r09": "Tim đập nhanh hoặc không đều, kèm ngất, đau ngực hoặc khó thở",
+    "r10": "Cơn động kinh xuất hiện lần đầu, hoặc kéo dài hơn 5 phút, trong 24 giờ xảy ra hơn 3 lần"
+  },
+  "causes": {
+    "c01": {
+      "name": "Ngất do vasovagal",
+      "note": "Mất ý thức trong thời gian ngắn do các yếu tố như xúc động, đau dữ dội hoặc nóng."
+    },
+    "c02": {
+      "name": "Hạ huyết áp tư thế đứng",
+      "note": "Huyết áp thấp khi đứng dậy hoặc thay đổi tư thế đột ngột, có thể gây chóng mặt hoặc ngất."
+    },
+    "c03": {
+      "name": "Liên quan đến mất nước hoặc nhiệt độ cao",
+      "note": "Thiếu dịch hoặc môi trường nóng có thể gây chóng mặt, nặng có thể liên quan đến sốc."
+    },
+    "c04": {
+      "name": "Rối loạn nhịp tim (như rung nhĩ)",
+      "note": "Tim đập không đều hoặc quá nhanh, có thể kèm chóng mặt, mệt mỏi hoặc gần như ngất."
+    },
+    "c05": {
+      "name": "Hạ đường huyết",
+      "note": "Giảm đường huyết được xếp vào một trong những nguyên nhân có thể của ngất."
+    },
+    "c06": {
+      "name": "Liên quan đến thuốc hoặc rượu",
+      "note": "Một số thuốc hoặc uống quá nhiều rượu được xếp vào nguyên nhân có thể của ngất."
+    },
+    "c07": {
+      "name": "Sự kiện giống cơn động kinh",
+      "note": "Khi lên cơn có thể xuất hiện co giật tay chân và mất ý thức; cơn đầu tiên hoặc kéo dài bất thường cần xử trí khẩn cấp."
+    },
+    "c08": {
+      "name": "Các vấn đề tim khác",
+      "note": "Nguồn công khai xếp các vấn đề về tim vào một trong những nguyên nhân của ngất."
+    }
+  }
+}

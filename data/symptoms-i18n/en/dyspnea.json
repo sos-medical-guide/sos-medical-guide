@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "dyspnea",
+  "lang": "en",
+  "machine_translated": true,
+  "name": "Difficulty breathing",
+  "intro": "This category refers to adults who feel short of breath, find breathing hard, or feel they cannot get enough air. It may come with wheezing, coughing, chest tightness, and other signs, and may get worse after activity or when lying flat. What follows is only an excerpt of the accompanying signs, warning signs, and possible causes described in public sources; it is not a diagnosis.",
+  "symptoms": {
+    "s01": "Shortness of breath that gets worse with everyday activity or when lying flat",
+    "s02": "Wheezing",
+    "s03": "Cough",
+    "s04": "Tightness or heaviness in the chest",
+    "s05": "Symptoms that get worse at night or in the early morning",
+    "s06": "Coughing up pink, frothy phlegm",
+    "s07": "Chest pain that gets worse when breathing in",
+    "s08": "Pain or swelling in one leg",
+    "s09": "Palpitations or an abnormal heartbeat",
+    "s10": "Dizziness or lightheadedness",
+    "s11": "Swelling in the ankles, legs, or abdomen",
+    "s12": "Tiredness or low energy",
+    "s13": "Skin that is paler than usual",
+    "s14": "Coughing up blood"
+  },
+  "red_flags": {
+    "r01": "Severe difficulty breathing, wheezing, gasping, or being unable to speak",
+    "r02": "Tightness or heaviness in the chest",
+    "r03": "Pain spreading to the arms, back, neck, or jaw",
+    "r04": "Lips or skin becoming pale, blue, or grey",
+    "r05": "Sudden confusion",
+    "r06": "Difficulty breathing that comes on suddenly",
+    "r07": "Pain in the chest or upper back",
+    "r08": "Very fast heartbeat",
+    "r09": "Someone fainting and responding abnormally",
+    "r10": "Coughing up blood"
+  },
+  "causes": {
+    "c01": {
+      "name": "Asthma",
+      "note": "Public sources list asthma as one of the common causes of shortness of breath, often with wheezing, coughing, or chest tightness."
+    },
+    "c02": {
+      "name": "Chest infection / pneumonia",
+      "note": "Chest infections are listed as a common cause of shortness of breath; pneumonia can show up as cough, shortness of breath, and chest pain."
+    },
+    "c03": {
+      "name": "Chronic obstructive pulmonary disease (COPD)",
+      "note": "Listed as one of the possibly more serious causes; the sources say it causes cough and shortness of breath."
+    },
+    "c04": {
+      "name": "Heart failure",
+      "note": "Listed as one of the possibly more serious causes; it may come with shortness of breath on activity or when lying flat, ankle swelling, and more."
+    },
+    "c05": {
+      "name": "Pulmonary embolism",
+      "note": "The sources say it can occur when a blood vessel in the lungs is blocked, and it can be life-threatening if not treated promptly."
+    },
+    "c06": {
+      "name": "Iron-deficiency anemia",
+      "note": "Symptoms listed in the sources include tiredness, shortness of breath, and palpitations; the cause is often related to iron deficiency."
+    },
+    "c07": {
+      "name": "Panic attack / anxiety",
+      "note": "Panic attacks are listed as one of the common causes of shortness of breath; material on anxiety mentions palpitations and dizziness."
+    },
+    "c08": {
+      "name": "Lung cancer",
+      "note": "Listed as one of the more serious diseases that shortness of breath may point to."
+    }
+  }
+}

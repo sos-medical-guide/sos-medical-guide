@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "headache-stroke",
+  "lang": "en",
+  "machine_translated": true,
+  "name": "Headache / signs of stroke",
+  "intro": "This section covers the typical features of headache, warning signs related to stroke, and possible causes mentioned in public sources. This page is only an excerpt of public information; it is not for self-diagnosis and cannot replace a medical evaluation.",
+  "symptoms": {
+    "s01": "Sudden numbness or weakness on one side of the face, arm, or leg",
+    "s02": "Sudden slurred speech, or trouble speaking or understanding",
+    "s03": "Sudden vision problems in one or both eyes",
+    "s04": "Sudden trouble walking, dizziness, or loss of balance",
+    "s05": "Sudden severe headache, or a severe headache with no obvious cause",
+    "s06": "Throbbing headache, usually on one side and worse after activity",
+    "s07": "Headache with nausea or vomiting",
+    "s08": "Sensitivity to light or sound",
+    "s09": "Visual aura: zigzag lines or flashing lights",
+    "s10": "Aura of numbness or a pins-and-needles feeling in a limb",
+    "s11": "Pressure or a tight band-like feeling on both sides of the head",
+    "s12": "Tenderness of the scalp or where the head is pressed",
+    "s13": "Headache with high fever and a stiff neck",
+    "s14": "A rash that does not fade when pressed"
+  },
+  "red_flags": {
+    "r01": "A sudden, thunderclap-like severe headache that does not go away",
+    "r02": "Sudden drooping or tilting of one side of the face",
+    "r03": "Sudden weakness or drooping of one arm",
+    "r04": "Slurred speech, trouble speaking, or not understanding what others say",
+    "r05": "Sudden loss of vision",
+    "r06": "Confusion, drowsiness, or being hard to wake up",
+    "r07": "Having convulsions or a seizure",
+    "r08": "A rash that does not fade when pressed appears",
+    "r09": "High fever with a stiff neck or discomfort from bright light",
+    "r10": "Call emergency services right away if a stroke is suspected"
+  },
+  "causes": {
+    "c01": {
+      "name": "Tension-type headache",
+      "note": "A common primary headache, usually felt as pressure or a tight band-like pain on both sides."
+    },
+    "c02": {
+      "name": "Migraine",
+      "note": "An episodic headache that may come with nausea, sensitivity to light and sound, and visual or sensory aura."
+    },
+    "c03": {
+      "name": "Subarachnoid hemorrhage",
+      "note": "Bleeding on the surface of the brain; this is a type of stroke that needs urgent treatment."
+    },
+    "c04": {
+      "name": "Ischemic stroke",
+      "note": "Caused by a blood clot blocking an artery that supplies the brain; it is a type of stroke."
+    },
+    "c05": {
+      "name": "Hemorrhagic stroke",
+      "note": "A blood vessel in the brain ruptures and bleeds into the brain; it is one type of stroke."
+    },
+    "c06": {
+      "name": "Meningitis",
+      "note": "Infection of the protective layers covering the brain and spinal cord, which can progress to a serious condition."
+    },
+    "c07": {
+      "name": "High blood pressure-related risk",
+      "note": "High blood pressure is listed in public sources as a major risk factor for stroke."
+    },
+    "c08": {
+      "name": "Transient ischemic attack (mini-stroke)",
+      "note": "A brief blockage of blood flow to the brain; symptoms may be short-lived, but it signals a higher risk of a later stroke."
+    }
+  }
+}

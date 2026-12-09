@@ -86,7 +86,7 @@
       return name.zh || name.local || name.en || '';
     }
     if (lang === 'vi') {
-      return name.local || name.zh || name.en || '';
+      return name.local || name.vi || name.en || name.zh || '';
     }
     if (lang === 'en') {
       return name.en || name.local || name.zh || '';

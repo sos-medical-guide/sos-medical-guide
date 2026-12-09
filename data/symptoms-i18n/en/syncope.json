@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "syncope",
+  "lang": "en",
+  "machine_translated": true,
+  "name": "Fainting (syncope)",
+  "intro": "This section covers the common features of fainting (brief loss of consciousness) in adults, situations that require calling emergency services right away, and possible causes mentioned in public sources. This page is only an excerpt of public information; it is not for self-diagnosis and cannot replace a medical evaluation.",
+  "symptoms": {
+    "s01": "Sudden, brief loss of consciousness",
+    "s02": "Dizziness or lightheadedness",
+    "s03": "Sweating",
+    "s04": "Feeling hot or having cold, clammy skin",
+    "s05": "Nausea",
+    "s06": "Changes in vision, with things going white or black before the eyes",
+    "s07": "Triggered by standing up too quickly",
+    "s08": "Triggered by not eating or drinking enough",
+    "s09": "Triggered by a hot environment",
+    "s10": "Triggered by emotional upset, anger, or severe pain",
+    "s11": "Palpitations or an irregular heartbeat",
+    "s12": "Fatigue or a feeling of weakness",
+    "s13": "Blurred vision",
+    "s14": "Confusion"
+  },
+  "red_flags": {
+    "r01": "Not breathing",
+    "r02": "Cannot be woken up within 1 minute",
+    "r03": "Not fully recovered, or trouble speaking or moving",
+    "r04": "Chest pain, or a heartbeat that is pounding, fluttering, or irregular",
+    "r05": "Serious injury before or after fainting",
+    "r06": "Shaking or jerking of the body (convulsions)",
+    "r07": "Fainting during exercise",
+    "r08": "Fainting while lying flat",
+    "r09": "A fast or irregular heartbeat together with fainting, chest pain, or difficulty breathing",
+    "r10": "A first seizure, or one lasting more than 5 minutes, or more than 3 seizures within 24 hours"
+  },
+  "causes": {
+    "c01": {
+      "name": "Vasovagal syncope",
+      "note": "Brief loss of consciousness triggered by emotional distress, severe pain, or heat."
+    },
+    "c02": {
+      "name": "Orthostatic hypotension",
+      "note": "Low blood pressure when standing up or after a sudden change in posture, which can cause dizziness or fainting."
+    },
+    "c03": {
+      "name": "Dehydration or heat-related",
+      "note": "Not enough body fluid or a hot environment can cause dizziness; in severe cases it can be related to shock."
+    },
+    "c04": {
+      "name": "Arrhythmia (such as atrial fibrillation)",
+      "note": "An irregular or too-fast heartbeat, which may come with dizziness, fatigue, or near-fainting."
+    },
+    "c05": {
+      "name": "Low blood sugar",
+      "note": "A drop in blood sugar is listed as one possible cause of fainting."
+    },
+    "c06": {
+      "name": "Medication or alcohol related",
+      "note": "Certain medicines or drinking too much alcohol are listed as possible causes of fainting."
+    },
+    "c07": {
+      "name": "Seizure-like episode",
+      "note": "During an episode there may be jerking of the limbs and loss of consciousness; a first episode or one of unusual length needs urgent treatment."
+    },
+    "c08": {
+      "name": "Other heart problems",
+      "note": "Public sources list heart problems as one of the causes of fainting."
+    }
+  }
+}

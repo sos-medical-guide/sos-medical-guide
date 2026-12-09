@@ -3,14 +3,19 @@
 /*
  * 症状两级菜单：数据加载、内存中的勾选状态、勾选页与结果页渲染、危险信号横幅。
  * 所有界面文案由调用方通过 ctx.t(key, params) 提供；DOM 输出只用 textContent。
- * 数据文件里的多语言字段按 field[lang] -> field.zh 回退读取，不修改数据本身。
+ * 非中文时读取 data/symptoms-i18n/<lang>/<id>.json，合并到展示用副本，
+ * 缺项回退中文；命中译文的块旁显示机器翻译标签，发生回退时页面提示。
  */
 (function () {
   window.SOSMG = window.SOSMG || {};
 
   var indexData = null;
   var cache = {};
+  var translations = {};
+  var translationsLoaded = false;
   var selection = {};
+  var fallbackSeen = false;
+  var I18N_LANGS = ['en', 'vi', 'th'];
 
   function el(tag, cls, text) {
     var node = document.createElement(tag);
@@ -43,7 +48,44 @@
     });
   }
 
-  /* 启动时预取索引中列出的全部类别，使离线时首页与勾选页均可读。 */
+  function translationUrl(lang, id) {
+    return './data/symptoms-i18n/' + lang + '/' + id + '.json';
+  }
+
+  /* 预取三种非中文译文；缺文件静默跳过，展示时回退中文。 */
+  function loadTranslations() {
+    if (translationsLoaded || !indexData) {
+      return Promise.resolve();
+    }
+    translationsLoaded = true;
+    var jobs = [];
+    I18N_LANGS.forEach(function (lang) {
+      translations[lang] = translations[lang] || {};
+      indexData.categories.forEach(function (entry) {
+        jobs.push(fetchJson(translationUrl(lang, entry.id)).then(function (value) {
+          if (value && value.lang === lang && value.id === entry.id) {
+            translations[lang][entry.id] = value;
+          }
+        }));
+      });
+    });
+    return Promise.all(jobs);
+  }
+
+  function translationUrls() {
+    var urls = [];
+    if (!indexData) {
+      return urls;
+    }
+    I18N_LANGS.forEach(function (lang) {
+      indexData.categories.forEach(function (entry) {
+        urls.push(translationUrl(lang, entry.id));
+      });
+    });
+    return urls;
+  }
+
+  /* 启动时预取索引中列出的全部类别与译文，使离线时首页与勾选页均可读。 */
   function loadAll() {
     if (!indexData) {
       return Promise.resolve([]);
@@ -60,6 +102,8 @@
       });
     });
     return Promise.all(jobs).then(function () {
+      return loadTranslations();
+    }).then(function () {
       return categories();
     });
   }
@@ -72,6 +116,14 @@
       return !!cache[entry.id];
     }).map(function (entry) {
       return { id: entry.id, data: cache[entry.id] };
+    });
+  }
+
+  /* 首页卡片用：与当前界面语言一致的展示副本（不改写原始数据）。 */
+  function displayCategories() {
+    var lang = window.SOSMG.i18n ? window.SOSMG.i18n.getLang() : 'zh';
+    return categories().map(function (item) {
+      return { id: item.id, data: displayData({ lang: lang }, item.id) };
     });
   }
 
@@ -97,6 +149,68 @@
       return { text: '', machine: false };
     }
     return { text: value === undefined || value === null ? '' : String(value), machine: false };
+  }
+
+  function localizeForRender(ctx, value) {
+    var result = localize(value, ctx.lang);
+    if (ctx.lang !== 'zh' && !result.machine) {
+      fallbackSeen = true;
+    }
+    return result;
+  }
+
+  function copyFields(source) {
+    var copy = {};
+    if (source && typeof source === 'object') {
+      Object.keys(source).forEach(function (key) {
+        copy[key] = source[key];
+      });
+    }
+    return copy;
+  }
+
+  function mergeField(field, text, lang) {
+    var copy = copyFields(field);
+    if (typeof text === 'string' && text.length > 0) {
+      copy[lang] = text;
+    }
+    return copy;
+  }
+
+  /* 返回一个展示用副本：译文覆盖到 field[lang]，不改写原始数据。 */
+  function displayData(ctx, id) {
+    var base = category(id);
+    if (!base) {
+      return null;
+    }
+    if (ctx.lang === 'zh') {
+      return base;
+    }
+    var trans = (translations[ctx.lang] || {})[id];
+    if (!trans) {
+      return base;
+    }
+    var view = copyFields(base);
+    view.name = mergeField(base.name, trans.name, ctx.lang);
+    view.intro = mergeField(base.intro, trans.intro, ctx.lang);
+    view.symptoms = (base.symptoms || []).map(function (item) {
+      var copy = copyFields(item);
+      copy.label = mergeField(item.label, (trans.symptoms || {})[item.id], ctx.lang);
+      return copy;
+    });
+    view.red_flags = (base.red_flags || []).map(function (item) {
+      var copy = copyFields(item);
+      copy.label = mergeField(item.label, (trans.red_flags || {})[item.id], ctx.lang);
+      return copy;
+    });
+    view.causes = (base.causes || []).map(function (item) {
+      var copy = copyFields(item);
+      var entry = (trans.causes || {})[item.id] || {};
+      copy.name = mergeField(item.name, entry.name, ctx.lang);
+      copy.note = mergeField(item.note, entry.note, ctx.lang);
+      return copy;
+    });
+    return view;
   }
 
   function state(id) {
@@ -136,8 +250,17 @@
   }
 
   function appendLocalized(parent, ctx, value, cls) {
-    var result = localize(value, ctx.lang);
+    var result = localizeForRender(ctx, value);
     parent.appendChild(el(cls ? 'p' : 'span', cls, result.text));
+    if (result.machine) {
+      parent.appendChild(machineTag(ctx));
+    }
+    return result;
+  }
+
+  function appendLocalizedHeading(parent, ctx, value, tag, cls) {
+    var result = localizeForRender(ctx, value);
+    parent.appendChild(el(tag, cls, result.text));
     if (result.machine) {
       parent.appendChild(machineTag(ctx));
     }
@@ -148,11 +271,10 @@
     return el('p', 'symptom-disclaimer', ctx.t('home.disclaimer'));
   }
 
-  function languageNote(ctx) {
-    if (ctx.lang === 'zh') {
-      return null;
+  function insertLanguageNote(page, ctx) {
+    if (fallbackSeen && ctx.lang !== 'zh') {
+      page.insertBefore(el('p', 'symptom-lang-note', ctx.t('symptom.zh_only')), page.children[1] || null);
     }
-    return el('p', 'symptom-lang-note', ctx.t('symptom.zh_only'));
   }
 
   function navButton(ctx, key, hash) {
@@ -169,9 +291,33 @@
     if (!id || !category(id) || !hasFlags(id)) {
       return null;
     }
+    var data = displayData(ctx, id);
     var box = el('div', 'red-flag-banner');
     box.setAttribute('role', 'alert');
     box.appendChild(el('p', 'red-flag-banner-text', ctx.t('symptom.banner.text')));
+
+    var flags = el('div', 'red-flag-banner-flags');
+    selectedIds(id, 'redFlags').forEach(function (flagId) {
+      var found = null;
+      (data.red_flags || []).forEach(function (item) {
+        if (item.id === flagId) {
+          found = item;
+        }
+      });
+      if (!found) {
+        return;
+      }
+      var row = el('div', 'red-flag-banner-item');
+      var result = localizeForRender(ctx, found.label);
+      row.appendChild(el('span', 'red-flag-banner-item-text', result.text));
+      if (result.machine) {
+        row.appendChild(machineTag(ctx));
+      }
+      flags.appendChild(row);
+    });
+    if (flags.childNodes.length > 0) {
+      box.appendChild(flags);
+    }
 
     var actions = el('div', 'red-flag-banner-actions');
     var saved = window.SOSMG.location.readLocation(window.localStorage);
@@ -213,7 +359,7 @@
         ctx.refresh();
       });
       label.appendChild(input);
-      var result = localize(item.label, ctx.lang);
+      var result = localizeForRender(ctx, item.label);
       label.appendChild(el('span', 'symptom-check-label', result.text));
       if (result.machine) {
         label.appendChild(machineTag(ctx));
@@ -225,20 +371,17 @@
   }
 
   function renderCheck(ctx, id) {
-    var data = category(id);
+    var data = displayData(ctx, id);
     if (!data) {
       return null;
     }
+    fallbackSeen = false;
     var page = el('div', 'symptom-page');
     page.appendChild(navButton(ctx, 'common.back', '#/'));
-    var note = languageNote(ctx);
-    if (note) {
-      page.appendChild(note);
-    }
     page.appendChild(disclaimer(ctx));
 
     var head = el('header', 'symptom-head');
-    head.appendChild(el('h1', 'page-title', localize(data.name, ctx.lang).text));
+    appendLocalizedHeading(head, ctx, data.name, 'h1', 'page-title');
     appendLocalized(head, ctx, data.intro, 'symptom-intro');
     page.appendChild(head);
 
@@ -247,6 +390,7 @@
 
     page.appendChild(navButton(ctx, 'symptom.check.result_button', '#/symptom/' + id + '/result'));
     page.appendChild(disclaimer(ctx));
+    insertLanguageNote(page, ctx);
     return page;
   }
 
@@ -350,20 +494,17 @@
   }
 
   function renderResult(ctx, id) {
-    var data = category(id);
+    var data = displayData(ctx, id);
     if (!data) {
       return null;
     }
+    fallbackSeen = false;
     var page = el('div', 'symptom-page result-page');
     page.appendChild(navButton(ctx, 'common.back_check', '#/symptom/' + id));
-    var note = languageNote(ctx);
-    if (note) {
-      page.appendChild(note);
-    }
     page.appendChild(disclaimer(ctx));
 
     var head = el('header', 'symptom-head');
-    head.appendChild(el('h1', 'page-title', localize(data.name, ctx.lang).text));
+    appendLocalizedHeading(head, ctx, data.name, 'h1', 'page-title');
     appendLocalized(head, ctx, data.intro, 'symptom-intro');
     page.appendChild(head);
 
@@ -374,7 +515,7 @@
       var block = el('article', 'cause-block');
 
       var title = el('div', 'cause-title');
-      title.appendChild(el('h3', 'cause-name', localize(cause.name, ctx.lang).text));
+      appendLocalizedHeading(title, ctx, cause.name, 'h3', 'cause-name');
       title.appendChild(reviewTag(ctx));
       if (entry.related) {
         title.appendChild(el('span', 'tag tag-related', ctx.t('symptom.result.related')));
@@ -395,6 +536,7 @@
     page.appendChild(causes);
     page.appendChild(sourceList(ctx, data));
     page.appendChild(disclaimer(ctx));
+    insertLanguageNote(page, ctx);
     return page;
   }
 
@@ -402,8 +544,11 @@
     loadIndex: loadIndex,
     loadAll: loadAll,
     categories: categories,
+    displayCategories: displayCategories,
     category: category,
     localize: localize,
+    displayData: displayData,
+    translationUrls: translationUrls,
     setChecked: setChecked,
     isChecked: isChecked,
     selectedIds: selectedIds,
@@ -413,6 +558,7 @@
     renderResult: renderResult,
     _test: {
       localize: localize,
+      displayData: displayData,
       referencedSources: referencedSources,
       selectedIds: selectedIds
     }

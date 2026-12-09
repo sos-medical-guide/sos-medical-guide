@@ -119,7 +119,8 @@
     var initial = LANGS.indexOf(saved) !== -1 ? saved : matchLang(navigation);
     current = initial;
     htmlLang(initial);
-    return Promise.all([loadLang('zh'), loadLang(initial)]).then(function () {
+    /* 四种词库一并加载，手动切换语言后可立即重渲染当前页面。 */
+    return Promise.all(LANGS.map(loadLang)).then(function () {
       return current;
     });
   }

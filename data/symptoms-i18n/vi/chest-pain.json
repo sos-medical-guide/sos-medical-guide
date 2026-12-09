@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "chest-pain",
+  "lang": "vi",
+  "machine_translated": true,
+  "name": "Đau ngực",
+  "intro": "Trang này tổng hợp các đặc điểm thường gặp của đau ngực ở người lớn, những tình huống cần gọi cấp cứu ngay, và các nguyên nhân có thể được nhắc đến trong các nguồn công khai. Trang này chỉ là trích đoạn từ các nguồn công khai, không dùng để tự chẩn đoán và không thay thế được đánh giá y tế.",
+  "symptoms": {
+    "s01": "Cảm giác bị bóp ép, thắt chặt hoặc đè nặng ở ngực",
+    "s02": "Cơn đau lan sang cánh tay, cổ, hàm, dạ dày hoặc lưng",
+    "s03": "Kèm ra nhiều mồ hôi, buồn nôn hoặc khó thở",
+    "s04": "Ợn nóng sau khi ăn, cảm giác nóng rát sau xương ức",
+    "s05": "Trào ngược axit, ợ hơi, đầy bụng sau bữa ăn",
+    "s06": "Đau ngực nặng hơn khi hít sâu hoặc ho",
+    "s07": "Đau khi ấn vào thành ngực, hoặc xuất hiện sau chấn thương, vận động",
+    "s08": "Xuất hiện sau khi vận động, căng thẳng cảm xúc hoặc tiếp xúc với lạnh",
+    "s09": "Ho kèm đờm màu vàng xanh hoặc sốt",
+    "s10": "Tim đập nhanh bất thường hoặc không đều",
+    "s11": "Đau ngực dữ dội đột ngột như kim châm, nặng hơn khi hít sâu hoặc nằm xuống",
+    "s12": "Da tái nhợt, xanh hoặc xám",
+    "s13": "Khó chịu sau xương ức, có thể lặp đi lặp lại hoặc tái phát sau khi thuyên giảm"
+  },
+  "red_flags": {
+    "r01": "Đau ngực kéo dài không thuyên giảm, hoặc đau kiểu bị bóp ép",
+    "r02": "Đau ngực kèm cảm giác thắt chặt hoặc bị ép",
+    "r03": "Đau ngực lan sang cánh tay, cổ hoặc hàm",
+    "r04": "Khó thở, thở khò khè hoặc không nói được câu trọn vẹn",
+    "r05": "Môi hoặc da tái nhợt, xanh hoặc xám",
+    "r06": "Ngất, gọi không đáp ứng hoặc ý thức bất thường",
+    "r07": "Đau ngực đột ngột kéo dài 15 phút trở lên",
+    "r08": "Ho ra máu",
+    "r09": "Tim đập rất nhanh",
+    "r10": "Gọi cấp cứu ngay khi xuất hiện triệu chứng nghi ngờ đau tim"
+  },
+  "causes": {
+    "c01": {
+      "name": "Đau thắt ngực",
+      "note": "Đau hoặc tức ngực thoáng qua khi tim không được cung cấp đủ máu, thường xuất hiện khi vận động, xúc cảm hoặc trời lạnh."
+    },
+    "c02": {
+      "name": "Nhồi máu cơ tim (đau tim)",
+      "note": "Dòng máu bị tắc nghẽn khiến cơ tim thiếu máu, là tình trạng nguy hiểm cần xử trí khẩn cấp."
+    },
+    "c03": {
+      "name": "Trào ngược dạ dày thực quản / khó tiêu",
+      "note": "Axit dạ dày kích thích thực quản hoặc họng, có thể gây ớn nóng, trào ngược và đầy bụng sau khi ăn."
+    },
+    "c04": {
+      "name": "Chấn thương cơ xương thành ngực",
+      "note": "Đau tại chỗ sau chấn thương ngực hoặc vận động, thường thay đổi theo nhịp thở hoặc tư thế."
+    },
+    "c05": {
+      "name": "Lo âu hoặc cơn hoảng loạn",
+      "note": "Đau ngực liên quan đến căng thẳng hoặc áp lực, có thể kèm tim đập nhanh, ra mồ hôi và chóng mặt."
+    },
+    "c06": {
+      "name": "Thuyên tắc phổi",
+      "note": "Mạch máu ở phổi bị cục máu đông chặn lại, có thể gây khó thở đột ngột kèm đau ngực."
+    },
+    "c07": {
+      "name": "Viêm phổi hoặc viêm màng phổi",
+      "note": "Đau ngực do nhiễm trùng ở phổi hoặc màng phổi, thường xuất hiện cùng ho và sốt."
+    },
+    "c08": {
+      "name": "Viêm màng ngoài tim",
+      "note": "Màng ngoài tim bị viêm, đau ngực thường nặng hơn khi hít sâu hoặc nằm xuống."
+    },
+    "c09": {
+      "name": "Viêm sườn sụn",
+      "note": "Khớp ở thành ngực bị viêm, có thể gây đau ngực rõ rệt tại chỗ."
+    }
+  }
+}

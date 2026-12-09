@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "id": "abdominal-pain",
+  "lang": "en",
+  "machine_translated": true,
+  "name": "Abdominal pain",
+  "intro": "This section covers the common features of abdominal pain in adults, situations that require seeking help right away, and possible causes mentioned in public sources. This page is only an excerpt of public information; it is not for self-diagnosis and cannot replace a medical evaluation.",
+  "symptoms": {
+    "s01": "Pain or burning in the upper abdomen",
+    "s02": "Pain in the lower right abdomen",
+    "s03": "Pain that moves from around the navel to the lower right abdomen",
+    "s04": "Pain that gets worse with movement, coughing, or pressure",
+    "s05": "Nausea, vomiting, or loss of appetite",
+    "s06": "Bloating or increased passing of gas",
+    "s07": "Watery stools or diarrhea",
+    "s08": "Difficulty passing stools or fewer bowel movements",
+    "s09": "Pain spreading to the upper abdomen, below the right ribs or either side, or the back",
+    "s10": "Severe, sharp, or knife-like pain that may come in waves",
+    "s11": "Pain extending down to the groin, or with frequent urination",
+    "s12": "Fever or chills",
+    "s13": "Pain that eases when bending forward or drawing the knees up",
+    "s14": "Yellowing of the skin or the whites of the eyes (jaundice)"
+  },
+  "red_flags": {
+    "r01": "Sudden severe abdominal pain",
+    "r02": "Vomiting blood, or vomit that is green or looks like coffee grounds",
+    "r03": "Passing a lot of blood in the stool, or black or tarry stools",
+    "r04": "Being completely unable to urinate, or unable to pass stool or gas",
+    "r05": "A rash that does not fade when pressed",
+    "r06": "Difficulty breathing",
+    "r07": "Confusion or abnormal responsiveness",
+    "r08": "Abdomen that is stiff, hard, and painful to press",
+    "r09": "Suspected rupture of an ectopic pregnancy: sudden severe abdominal pain, dizziness or fainting, and pale skin",
+    "r10": "Suspected rupture of an abdominal aortic aneurysm: sudden severe back and abdominal pain, pale skin, or loss of consciousness"
+  },
+  "causes": {
+    "c01": {
+      "name": "Appendicitis",
+      "note": "Abdominal pain caused by an infected and swollen appendix, often starting around the navel and moving to the lower right abdomen."
+    },
+    "c02": {
+      "name": "Gallstones and biliary tract disease",
+      "note": "Stones in the gallbladder or bile ducts can block the flow of bile, causing pain in the upper right or middle upper abdomen."
+    },
+    "c03": {
+      "name": "Acute pancreatitis",
+      "note": "Sudden inflammation and swelling of the pancreas; the pain often spreads to the back and may ease a little when bending forward or drawing the knees up."
+    },
+    "c04": {
+      "name": "Acute gastroenteritis or food poisoning",
+      "note": "Watery stools, nausea, and vomiting after an intestinal infection or eating contaminated food."
+    },
+    "c05": {
+      "name": "Gastric ulcer (peptic ulcer)",
+      "note": "An ulcer formed by damage to the stomach lining, often felt as burning pain in the upper abdomen that is more obvious at night."
+    },
+    "c06": {
+      "name": "Kidney stones",
+      "note": "Hard deposits that form in the kidney; as they move, they can cause severe cramping pain from the flank to the groin."
+    },
+    "c07": {
+      "name": "Ectopic pregnancy",
+      "note": "A fertilized egg implants outside the uterus (usually in a fallopian tube), which can cause one-sided lower abdominal pain and vaginal bleeding."
+    },
+    "c08": {
+      "name": "Abdominal aortic aneurysm",
+      "note": "A bulge in the aorta; as it grows, it can cause abdominal or back pain and a pulsating feeling in the abdomen."
+    },
+    "c09": {
+      "name": "Bowel obstruction",
+      "note": "Blocked passage of the contents of the intestine, which can cause abdominal pain, bloating, and no passage of gas or stool."
+    },
+    "c10": {
+      "name": "Intestinal gas or constipation",
+      "note": "Build-up of gas in the intestine or difficulty passing stool, which can occur along with abdominal pain."
+    }
+  }
+}

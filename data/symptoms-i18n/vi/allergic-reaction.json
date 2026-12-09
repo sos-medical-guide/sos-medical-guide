@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "allergic-reaction",
+  "lang": "vi",
+  "machine_translated": true,
+  "name": "Phản ứng dị ứng",
+  "intro": "Trang này tổng hợp các biểu hiện thường gặp của phản ứng dị ứng, những tình huống cần gọi cấp cứu ngay, và các yếu tố kích hoạt được nhắc đến trong nguồn công khai. Trang này chỉ là trích đoạn từ các nguồn công khai, không dùng để tự chẩn đoán và không thay thế được đánh giá y tế.",
+  "symptoms": {
+    "s01": "Ngứa, đỏ da hoặc nổi mẩn",
+    "s02": "Sưng môi, lưỡi, họng hoặc mặt",
+    "s03": "Khàn tiếng, khó nuốt hoặc cứng họng",
+    "s04": "Thở khò khè, ho hoặc thở có tiếng ồn",
+    "s05": "Thở nhanh hoặc khó thở",
+    "s06": "Mạch yếu, chóng mặt hoặc ngất",
+    "s07": "Da, môi hoặc lưỡi xanh, xám hoặc tái nhợt",
+    "s08": "Buồn nôn, nôn, đau bụng hoặc tiêu chảy",
+    "s09": "Chảy nước mũi, hắt hơi hoặc mắt đỏ và ngứa",
+    "s10": "Mệt mỏi, ý thức lú lẫn hoặc buồn ngủ",
+    "s11": "Phát ban là các mảng lồi có hình dạng và kích thước khác nhau",
+    "s12": "Triệu chứng xuất hiện trong vài phút hoặc vài giờ",
+    "s13": "Sưng mắt, môi, mặt (phù mạch)"
+  },
+  "red_flags": {
+    "r01": "Sưng đột ngột ở môi, miệng, họng hoặc lưỡi",
+    "r02": "Thở nhanh hoặc khó thở, kèm khò khè hoặc cảm giác ngột ngạt",
+    "r03": "Cứng họng hoặc khó nuốt",
+    "r04": "Da, lưỡi hoặc môi trở nên xanh, xám hoặc tái nhợt",
+    "r05": "Ý thức lú lẫn, buồn ngủ hoặc chóng mặt đột ngột",
+    "r06": "Ngất và không đánh thức được",
+    "r07": "Mạch yếu, mất ý thức hoặc sốc",
+    "r08": "Gọi cấp cứu ngay khi nghi ngờ phản ứng dị ứng nặng (sốc phản vệ)",
+    "r09": "Trẻ mềm nhũn, không đáp ứng hoặc khó đánh thức"
+  },
+  "causes": {
+    "c01": {
+      "name": "Dị ứng thực phẩm",
+      "note": "Các loại thực phẩm như hạt, sữa, trứng, cá, mè có thể gây phản ứng, biểu hiện có thể liên quan đến nhiều cơ quan."
+    },
+    "c02": {
+      "name": "Dị ứng thuốc",
+      "note": "Kháng sinh và thuốc kháng viêm không steroid là các yếu tố kích hoạt được các nguồn công khai liệt kê."
+    },
+    "c03": {
+      "name": "Vết cắn hoặc vết chích của côn trùng",
+      "note": "Vết chích của ong và các loại khác có thể gây phản ứng tại chỗ, đôi khi dẫn đến phản ứng dị ứng nặng."
+    },
+    "c04": {
+      "name": "Dị ứng mủ cao su (latex)",
+      "note": "Mủ cao su là một trong các yếu tố kích hoạt phản ứng dị ứng nặng được nguồn công khai liệt kê."
+    },
+    "c05": {
+      "name": "Dị ứng hít phải như phấn hoa, bụi mạt",
+      "note": "Các dị ứng thường gặp như viêm mũi dị ứng do phấn hoa có thể gây hắt hơi, ho và ngứa mắt."
+    },
+    "c06": {
+      "name": "Do vận động gây ra",
+      "note": "Nguồn công khai xếp vận động vào một trong các yếu tố kích hoạt khác của phản ứng dị ứng nặng."
+    },
+    "c07": {
+      "name": "Không rõ nguyên nhân",
+      "note": "Một số phản ứng dị ứng nặng không tìm được yếu tố kích hoạt rõ ràng."
+    }
+  }
+}

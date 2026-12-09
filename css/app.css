@@ -767,6 +767,28 @@ a.btn {
   text-align: center;
 }
 
+.red-flag-banner-flags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.4rem;
+}
+
+.red-flag-banner-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  font-size: 0.9rem;
+}
+
+.red-flag-banner .tag-machine {
+  color: #5a201b;
+  background: #ffffff;
+  border-color: #ffffff;
+}
+
 .red-flag-banner-actions {
   display: flex;
   flex-wrap: wrap;

@@ -3,13 +3,14 @@
 /*
  * Offline shell cache. Versioned name upgrade drops the previous shell.
  * All paths are relative so the app can live under a site subpath.
- * data/*.json files (including data/symptoms/*.json) are not pre-cached:
+ * data/*.json files (including data/symptoms/*.json and
+ * data/symptoms-i18n/<lang>/*.json) are not pre-cached:
  * a 404 during install must not break the shell. The whole data/ path is
  * fetched network-first and successful responses are stored in a separate
  * runtime cache, so all data read once stays readable offline.
  */
-var CACHE_NAME = 'sosmg-shell-v5';
-var DATA_CACHE = 'sosmg-data-v5';
+var CACHE_NAME = 'sosmg-shell-v6';
+var DATA_CACHE = 'sosmg-data-v6';
 
 var SHELL = [
   './',

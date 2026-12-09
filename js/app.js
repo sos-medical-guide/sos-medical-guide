@@ -199,7 +199,7 @@
     cardSection.appendChild(navButton(t('home.card.button'), 'btn btn-secondary', '#/card'));
     frag.appendChild(cardSection);
 
-    var categories = symptom.categories();
+    var categories = symptom.displayCategories();
     var entries = el('section', 'section symptom-home');
     entries.appendChild(el('h2', '', t('home.symptom.section')));
     if (categories.length === 0) {
@@ -207,8 +207,12 @@
     } else {
       entries.appendChild(el('p', 'section-sub', t('home.symptom.desc')));
       var grid = el('div', 'symptom-grid');
+      var homeFallback = false;
       categories.forEach(function (item) {
         var label = symptom.localize(item.data.name, i18n.getLang());
+        if (i18n.getLang() !== 'zh' && !label.machine) {
+          homeFallback = true;
+        }
         var cardButton = el('button', 'btn btn-secondary symptom-card');
         cardButton.type = 'button';
         cardButton.appendChild(el('span', 'symptom-card-name', label.text));
@@ -220,6 +224,9 @@
         });
         grid.appendChild(cardButton);
       });
+      if (homeFallback) {
+        entries.appendChild(el('p', 'symptom-lang-note', t('symptom.zh_only')));
+      }
       entries.appendChild(grid);
     }
     frag.appendChild(entries);
@@ -449,6 +456,9 @@
       ];
       symptom.categories().forEach(function (item) {
         urls.push('./data/symptoms/' + item.id + '.json');
+      });
+      symptom.translationUrls().forEach(function (url) {
+        urls.push(url);
       });
       urls.forEach(function (url) {
         fetch(url).catch(function () {

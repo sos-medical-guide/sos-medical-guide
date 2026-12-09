@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "id": "fever",
+  "lang": "vi",
+  "machine_translated": true,
+  "name": "Sốt",
+  "intro": "Trang này tổng hợp các đặc điểm thường gặp của sốt ở người lớn, những tình huống cần gọi cấp cứu ngay, và các nguyên nhân có thể được nhắc đến trong nguồn công khai; trẻ sơ sinh và trẻ nhỏ bị sốt cần đi khám riêng. Trang này chỉ là trích đoạn từ các nguồn công khai, không dùng để tự chẩn đoán và không thay thế được đánh giá y tế.",
+  "symptoms": {
+    "s01": "Số đọc trên nhiệt kế đạt 38C trở lên",
+    "s02": "Ngực hoặc lưng nóng hơn bình thường khi chạm vào",
+    "s03": "Lúc lạnh lúc nóng, run rẩy ớn lạnh",
+    "s04": "Ra mồ hôi, da nóng và đỏ",
+    "s05": "Đau đầu và nặng dần",
+    "s06": "Đau cơ hoặc đau khớp",
+    "s07": "Mệt mỏi, buồn ngủ",
+    "s08": "Buồn nôn, nôn, đau bụng hoặc tiêu chảy",
+    "s09": "Chán ăn",
+    "s10": "Đau sau mắt",
+    "s11": "Xuất hiện các vết phát ban phẳng hoặc hơi lồi trên cơ thể",
+    "s12": "Hạch bạch huyết sưng to",
+    "s13": "Đau họng, ho hoặc khó thở",
+    "s14": "Da hoặc lòng trắng mắt vàng (vàng da)"
+  },
+  "red_flags": {
+    "r01": "Ý thức lú lẫn hoặc nói ngọng",
+    "r02": "Phát ban không mờ đi khi ấn vào",
+    "r03": "Khó thở hoặc thở rất nhanh",
+    "r04": "Da, môi xanh, tái nhợt hoặc nổi các vết loang màu bất thường",
+    "r05": "Cứng gáy và không nhìn thẳng được vào ánh sáng mạnh",
+    "r06": "Cơn co giật xuất hiện lần đầu",
+    "r07": "Đau đầu rất dữ dội",
+    "r08": "Nhiệt độ cơ thể rất cao hoặc rất thấp",
+    "r09": "Sau chuyến đi xuất hiện biểu hiện sốt xuất huyết nặng (đau bụng dữ dội, nôn đi nôn lại, chảy máu, v.v.)",
+    "r10": "Mất ý thức hoặc thay đổi mức độ tỉnh táo"
+  },
+  "causes": {
+    "c01": {
+      "name": "Nhiễm virus (như cảm lạnh, cúm)",
+      "note": "Sốt xuất hiện khi cơ thể chống lại nhiễm virus, thường kèm các triệu chứng cảm lạnh hoặc cúm khác."
+    },
+    "c02": {
+      "name": "Nhiễm khuẩn",
+      "note": "Nhiễm khuẩn là một trong những nguyên nhân sốt thường gặp nhất; sốt giúp ức chế sự tồn tại của mầm bệnh."
+    },
+    "c03": {
+      "name": "Sốt rét (liên quan đến du lịch)",
+      "note": "Nhiễm trùng nặng lây qua vết đốt của muỗi Anopheles, thường gặp ở vùng dịch; sốt sau khi đi du lịch về cần đi khám sớm."
+    },
+    "c04": {
+      "name": "Sốt xuất huyết Dengue (liên quan đến du lịch)",
+      "note": "Nhiễm virus lây qua vết đốt của muỗi Aedes, có thể gây sốt cao, đau sau mắt, đau cơ khớp và phát ban."
+    },
+    "c05": {
+      "name": "Viêm màng não",
+      "note": "Lớp màng bảo vệ não và tủy sống bị nhiễm trùng, có thể tiến triển nhanh thành tình trạng nguy hiểm."
+    },
+    "c06": {
+      "name": "Nhiễm trùng huyết (sepsis)",
+      "note": "Phản ứng nặng của cơ thể đối với nhiễm trùng, có thể đe dọa tính mạng và cần nhập viện khẩn cấp."
+    },
+    "c07": {
+      "name": "Viêm phổi",
+      "note": "Viêm ở phổi, thường do nhiễm khuẩn hoặc virus, có thể kèm ho và khó thở."
+    },
+    "c08": {
+      "name": "Bệnh liên quan đến nóng (sốc nhiệt, kiệt sức vì nóng)",
+      "note": "Rối loạn điều hòa thân nhiệt do tiếp xúc với môi trường nóng, nặng có thể gây sốc và suy tạng."
+    },
+    "c09": {
+      "name": "Sốt liên quan đến thuốc",
+      "note": "Một số thuốc như kháng sinh, thuốc hạ huyết áp hoặc thuốc chống động kinh có thể gây sốt."
+    },
+    "c10": {
+      "name": "Khối u hoặc bệnh tự miễn",
+      "note": "Đôi khi sốt có thể do ung thư hoặc bệnh tự miễn gây ra."
+    }
+  }
+}

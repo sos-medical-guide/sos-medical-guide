@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "allergic-reaction",
+  "lang": "en",
+  "machine_translated": true,
+  "name": "Allergic reaction",
+  "intro": "This section covers the common signs of an allergic reaction, situations that require calling emergency services right away, and triggers mentioned in public sources. This page is only an excerpt of public information; it is not for self-diagnosis and cannot replace a medical evaluation.",
+  "symptoms": {
+    "s01": "Itchy, red, or raised skin rash",
+    "s02": "Swelling of the lips, tongue, throat, or face",
+    "s03": "Hoarseness, trouble swallowing, or a tight throat",
+    "s04": "Wheezing, coughing, or noisy breathing",
+    "s05": "Rapid or difficult breathing",
+    "s06": "A weak pulse, dizziness, or fainting",
+    "s07": "Skin, lips, or tongue turning blue, grey, or pale",
+    "s08": "Nausea, vomiting, abdominal pain, or diarrhea",
+    "s09": "A runny nose, sneezing, or red and itchy eyes",
+    "s10": "Tiredness, confusion, or drowsiness",
+    "s11": "A rash of raised patches of different shapes and sizes",
+    "s12": "Symptoms appearing within minutes or hours",
+    "s13": "Swelling of the eyes, lips, and face (angioedema)"
+  },
+  "red_flags": {
+    "r01": "Sudden swelling of the lips, mouth, throat, or tongue",
+    "r02": "Rapid or difficult breathing, with wheezing or a choking feeling",
+    "r03": "A tight throat or trouble swallowing",
+    "r04": "Skin, tongue, or lips turning blue, grey, or pale",
+    "r05": "Sudden confusion, drowsiness, or dizziness",
+    "r06": "Fainting and being unable to wake up",
+    "r07": "A weak pulse, loss of consciousness, or shock",
+    "r08": "Call emergency services right away if a severe allergic reaction is suspected",
+    "r09": "A child who is limp, unresponsive, or hard to wake up"
+  },
+  "causes": {
+    "c01": {
+      "name": "Food allergy",
+      "note": "Foods such as nuts, milk, eggs, fish, and sesame can trigger a reaction, which may affect several organs."
+    },
+    "c02": {
+      "name": "Drug allergy",
+      "note": "Medicines such as antibiotics and non-steroidal anti-inflammatory drugs are listed as triggers in public sources."
+    },
+    "c03": {
+      "name": "Insect bites or stings",
+      "note": "Stings from insects such as bees can cause a local reaction and sometimes lead to a severe allergic reaction."
+    },
+    "c04": {
+      "name": "Latex allergy",
+      "note": "Latex is listed in public sources as one of the triggers of severe allergic reactions."
+    },
+    "c05": {
+      "name": "Inhalant allergies such as pollen and dust mites",
+      "note": "Common allergies such as hay fever can cause sneezing, coughing, and itchy eyes."
+    },
+    "c06": {
+      "name": "Exercise-induced",
+      "note": "Public sources list exercise as one of the other triggers of severe allergic reactions."
+    },
+    "c07": {
+      "name": "Unknown cause",
+      "note": "For some severe allergic reactions, no clear trigger can be found."
+    }
+  }
+}

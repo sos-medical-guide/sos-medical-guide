@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "id": "fever",
+  "lang": "en",
+  "machine_translated": true,
+  "name": "Fever",
+  "intro": "This section covers the common features of fever in adults, situations that require seeking help right away, and possible causes mentioned in public sources; fever in infants and young children needs separate medical care. This page is only an excerpt of public information; it is not for self-diagnosis and cannot replace a medical evaluation.",
+  "symptoms": {
+    "s01": "Thermometer reading of 38C or higher",
+    "s02": "Chest or back that feels hotter than usual",
+    "s03": "Feeling hot and cold by turns, or chills",
+    "s04": "Sweating, with hot and flushed skin",
+    "s05": "Headache that gradually gets worse",
+    "s06": "Muscle aches or joint pain",
+    "s07": "Fatigue or drowsiness",
+    "s08": "Nausea, vomiting, abdominal pain, or diarrhea",
+    "s09": "Loss of appetite",
+    "s10": "Pain behind the eyes",
+    "s11": "Flat or slightly raised spots or rashes on the body",
+    "s12": "Swollen lymph nodes",
+    "s13": "Sore throat, cough, or difficulty breathing",
+    "s14": "Yellowing of the skin or the whites of the eyes (jaundice)"
+  },
+  "red_flags": {
+    "r01": "Confusion or slurred speech",
+    "r02": "A rash that does not fade when pressed",
+    "r03": "Difficulty breathing or breathing very fast",
+    "r04": "Skin or lips turning blue, pale, or mottled",
+    "r05": "A stiff neck and being unable to look directly at bright light",
+    "r06": "A first-ever seizure",
+    "r07": "A very severe headache",
+    "r08": "Very high or very low body temperature",
+    "r09": "Signs of severe dengue after travel (severe abdominal pain, repeated vomiting, bleeding, etc.)",
+    "r10": "Loss of consciousness or a change in alertness"
+  },
+  "causes": {
+    "c01": {
+      "name": "Viral infections (such as a cold or flu)",
+      "note": "Fever that occurs as the body fights a viral infection, often with other cold or flu symptoms."
+    },
+    "c02": {
+      "name": "Bacterial infection",
+      "note": "Bacterial infection is one of the most common causes of fever; fever helps suppress the survival of pathogens."
+    },
+    "c03": {
+      "name": "Malaria (travel-related)",
+      "note": "A serious infection spread by the bite of Anopheles mosquitoes, common in endemic areas; fever after returning from travel needs prompt medical attention."
+    },
+    "c04": {
+      "name": "Dengue fever (travel-related)",
+      "note": "A viral infection spread by the bite of Aedes mosquitoes, which can cause high fever, pain behind the eyes, muscle and joint pain, and a rash."
+    },
+    "c05": {
+      "name": "Meningitis",
+      "note": "Infection of the protective layers covering the brain and spinal cord, which can rapidly progress to a serious condition."
+    },
+    "c06": {
+      "name": "Sepsis",
+      "note": "A severe reaction of the body to infection, which can be life-threatening and requires emergency hospital treatment."
+    },
+    "c07": {
+      "name": "Pneumonia",
+      "note": "Inflammation of the lungs, usually caused by a bacterial or viral infection, which may come with cough and difficulty breathing."
+    },
+    "c08": {
+      "name": "Heat-related illness (heatstroke, heat exhaustion)",
+      "note": "A problem with the body's temperature control caused by exposure to high heat; severe cases can lead to shock and organ failure."
+    },
+    "c09": {
+      "name": "Drug-related fever",
+      "note": "Some medicines, such as certain antibiotics, blood pressure drugs, or anti-seizure drugs, can cause fever."
+    },
+    "c10": {
+      "name": "Cancer or autoimmune disease",
+      "note": "Fever can sometimes be caused by cancer or an autoimmune disease."
+    }
+  }
+}

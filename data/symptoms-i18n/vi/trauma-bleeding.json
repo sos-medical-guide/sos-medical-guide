@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "id": "trauma-bleeding",
+  "lang": "vi",
+  "machine_translated": true,
+  "name": "Chấn thương và chảy máu",
+  "intro": "Trang này tổng hợp các biểu hiện liên quan đến chấn thương và chảy máu, những tình huống cần gọi cấp cứu ngay, và các loại tổn thương có thể được nhắc đến trong nguồn công khai. Trang này chỉ là trích đoạn từ các nguồn công khai, không dùng để tự chẩn đoán và không thay thế được đánh giá y tế.",
+  "symptoms": {
+    "s01": "Chảy máu văng thành tia, màu đỏ tươi và khó cầm",
+    "s02": "Máu thấm ướt băng gạc hoặc băng",
+    "s03": "Có vật lạ găm vào vết thương",
+    "s04": "Vết thương lớn (hơn khoảng 5cm)",
+    "s05": "Vết thương sưng đỏ, đau tăng hoặc chảy mủ",
+    "s06": "Sốt hoặc khó chịu toàn thân sau khi bị thương",
+    "s07": "Mất cảm giác hoặc khó cử động gần vết thương",
+    "s08": "Vết thương rất sâu hoặc rất lớn",
+    "s09": "Đau dữ dội tại vùng bị thương",
+    "s10": "Chi bị biến dạng hoặc trông như bị lệch khỏi vị trí",
+    "s11": "Sưng, bầm tím hoặc đau khi ấn tại chỗ bị thương",
+    "s12": "Xương xuyên qua da (gãy xương hở)",
+    "s13": "Da tái nhợt, ra mồ hôi, tay chân lạnh",
+    "s14": "Ý thức lú lẫn hoặc mức độ tỉnh táo giảm"
+  },
+  "red_flags": {
+    "r01": "Không cầm được máu chảy từ vết thương",
+    "r02": "Máu văng thành tia, màu đỏ tươi và khó kiểm soát",
+    "r03": "Chảy máu nặng ở đầu hoặc mặt",
+    "r04": "Sau chấn thương đầu: ý thức lú lẫn, buồn ngủ, mất ý thức",
+    "r05": "Nôn đi nôn lại sau chấn thương đầu",
+    "r06": "Sau chấn thương đầu: hai đồng tử không đều hoặc một bên chi không cử động được",
+    "r07": "Sau chấn thương đầu: đau đầu dữ dội hoặc cứng gáy",
+    "r08": "Biểu hiện sốc: mất ý thức, mạch yếu, thở nhanh",
+    "r09": "Nghi ngờ gãy xương: đau dữ dội, chi biến dạng, cần đi khám ngay",
+    "r10": "Vết thương lớn ở mặt hoặc lòng bàn tay, hoặc có vật lạ găm trong vết thương"
+  },
+  "causes": {
+    "c01": {
+      "name": "Vết cắt hoặc xước nông",
+      "note": "Lớp da bề mặt bị tổn thương, đa số có thể xử lý tại nhà và bắt đầu lành trong vài ngày."
+    },
+    "c02": {
+      "name": "Vết thương sâu hoặc vết rách lớn",
+      "note": "Vết thương rất sâu hoặc lớn có thể cần xử lý y tế và cần chú ý dấu hiệu nhiễm trùng."
+    },
+    "c03": {
+      "name": "Gãy xương (kín hoặc hở)",
+      "note": "Xương bị gãy, có thể do chấn thương; nếu xương xuyên qua da thì là gãy xương hở."
+    },
+    "c04": {
+      "name": "Chấn thương đầu",
+      "note": "Da đầu, hộp sọ hoặc não bị tổn thương, nặng có thể kèm xuất huyết nội sọ hoặc tổn thương não."
+    },
+    "c05": {
+      "name": "Xuất huyết trong",
+      "note": "Máu bị mất bên trong cơ thể, chẳng hạn khi nội tạng bị tổn thương."
+    },
+    "c06": {
+      "name": "Sốc do mất máu",
+      "note": "Mất quá nhiều máu hoặc dịch khiến cơ quan không được cung cấp đủ máu và oxy, là cấp cứu đe dọa tính mạng."
+    },
+    "c07": {
+      "name": "Xuất huyết nội sọ hoặc tổn thương não",
+      "note": "Chấn thương đầu có thể gây chảy máu trong mô não hoặc các lớp quanh não, trường hợp nặng cần nhập viện."
+    },
+    "c08": {
+      "name": "Tổn thương cột sống hoặc cổ",
+      "note": "Trong trường hợp ngã từ cao hay tai nạn xe cộ, tủy sống cũng có thể bị tổn thương, cần xử trí như tổn thương cột sống."
+    },
+    "c09": {
+      "name": "Chảy máu liên quan đến rối loạn đông máu",
+      "note": "Khi tiểu cầu hoặc yếu tố đông máu bị thiếu hoặc hoạt động bất thường, có thể khó cầm máu."
+    },
+    "c10": {
+      "name": "Vết cắn của người hoặc động vật",
+      "note": "Vết thương do người hoặc động vật hoang dã cắn có thể cần được đánh giá y tế."
+    }
+  }
+}
