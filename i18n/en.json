@@ -201,5 +201,10 @@
   "hospital.map.fallback": "The map could not be loaded, so the list is shown instead",
   "hospital.map.no_coords": "No hospital coordinates are available for this city",
   "hospital.map.osm": "© OpenStreetMap contributors",
-  "hospital.empty": "Information being prepared"
+  "hospital.empty": "Information being prepared",
+  "hospital.specialty.notice": "Specialty hospital — no general emergency",
+  "hospital.specialty.toggle": "Show specialty hospitals",
+  "hospital.specialty.group": "Specialty hospitals",
+  "dial.unofficial_banner": "Not an official local source — pending review",
+  "dial.source_org": "Source: UK Foreign, Commonwealth & Development Office (FCDO) travel advice"
 }

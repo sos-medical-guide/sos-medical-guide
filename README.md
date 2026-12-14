@@ -182,6 +182,8 @@ python3 -m http.server 8000
 - 事实图标（PTI 直付、三甲、两甲、公立、私立、急诊、夜间/节假日急诊）只在对应事实存在且为真时显示，并且始终伴随文字；其他等级原文以文字标签显示，不配图标。每条事实后有「来源」外链，指向该事实的 `source_url`。
 - 默认城市取已保存所在地的 `entityId` 对应城市；对应不上时取当前国家第一个城市；没有所在地时取第一个城市。用户选城市只留内存。
 - 距离只在本会话同意定位成功且医院有来源坐标时计算，单位公里、保留一位小数，无坐标医院排在后面；坐标不写入存储、URL 或日志。
+- 医院类型字段：`type` 取 `general_emergency`（综合急诊）或 `specialty`（专科）；`specialty_field` 为专科领域（如 eye / ent / tropical / obstetrics / pediatrics / cardiac / psychiatric / chest / trauma_ortho），综合医院为 `null`；`type_basis` 为 `{source_url, quote}`，记录类型判断所依据的原文；医院层 `source_type` 按 `name_source`、`address`、`coordinates` 的 `source_url` 域名归类为 `gov_directory` / `hospital_official` / `wikipedia` / `other`（并列优先级：hospital_official > gov_directory > wikipedia > other）。
+- `coordinates` 字段另有 `source_type`，按坐标 `source_url` 域名归类为 `wikipedia` / `osm` / `hospital_official` / `gov_directory` / `other`。
 
 ## 定位与隐私
 

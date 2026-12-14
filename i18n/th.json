@@ -201,5 +201,10 @@
   "hospital.map.fallback": "ไม่สามารถโหลดแผนที่ได้ จึงแสดงเป็นรายการแทน",
   "hospital.map.no_coords": "ไม่มีพิกัดโรงพยาบาลสำหรับเมืองนี้",
   "hospital.map.osm": "© OpenStreetMap contributors",
-  "hospital.empty": "กำลังจัดเตรียมข้อมูล"
+  "hospital.empty": "กำลังจัดเตรียมข้อมูล",
+  "hospital.specialty.notice": "โรงพยาบาลเฉพาะทาง — ไม่รับผู้ป่วยฉุกเฉินทั่วไป",
+  "hospital.specialty.toggle": "แสดงโรงพยาบาลเฉพาะทาง",
+  "hospital.specialty.group": "โรงพยาบาลเฉพาะทาง",
+  "dial.unofficial_banner": "ไม่ใช่แหล่งข้อมูลทางการของท้องถิ่น — รอการตรวจสอบ",
+  "dial.source_org": "แหล่งที่มา: คำแนะนำการเดินทางจากกระทรวงการต่างประเทศสหราชอาณาจักร (FCDO)"
 }

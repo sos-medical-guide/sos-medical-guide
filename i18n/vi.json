@@ -201,5 +201,10 @@
   "hospital.map.fallback": "Không tải được bản đồ, nên hiển thị danh sách",
   "hospital.map.no_coords": "Chưa có tọa độ bệnh viện để hiển thị cho thành phố này",
   "hospital.map.osm": "© OpenStreetMap contributors",
-  "hospital.empty": "Đang chuẩn bị thông tin"
+  "hospital.empty": "Đang chuẩn bị thông tin",
+  "hospital.specialty.notice": "Bệnh viện chuyên khoa — không tiếp nhận cấp cứu thông thường",
+  "hospital.specialty.toggle": "Hiện bệnh viện chuyên khoa",
+  "hospital.specialty.group": "Bệnh viện chuyên khoa",
+  "dial.unofficial_banner": "Không phải nguồn chính thức của địa phương — đang chờ kiểm tra lại",
+  "dial.source_org": "Nguồn: Lời khuyên du lịch của Bộ Ngoại giao Anh (FCDO)"
 }

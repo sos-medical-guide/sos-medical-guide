@@ -37,17 +37,18 @@
         "th": "นครโฮจิมินห์"
       },
       "bbox": {
-        "south": 10.166667,
-        "west": 106.366667,
-        "north": 10.633333,
-        "east": 106.9
+        "south": 8.3456879,
+        "west": 105.9769387,
+        "north": 11.5015885,
+        "east": 108.4311207
       },
-      "source_url": "https://vi.wikipedia.org/wiki/Thành_phố_Hồ_Chí_Minh",
-      "quote": "Thành phố Hồ Chí Minh có tọa độ 10°10' – 10°38' Bắc và 106°22' – 106°54' Đông.",
+      "source_url": "https://nominatim.openstreetmap.org/search?q=Ho+Chi+Minh+City&format=json&limit=1",
+      "quote": "\"name\":\"Thành phố Hồ Chí Minh\",\"display_name\":\"Thành phố Hồ Chí Minh, Việt Nam\",\"boundingbox\":[\"8.3456879\",\"11.5015885\",\"105.9769387\",\"108.4311207\"]",
       "quote_lang": "vi",
       "retrieved": "2026-12-09",
       "verified": false,
-      "review_status": "待人工复核"
+      "review_status": "待人工复核",
+      "source_type": "osm"
     },
     {
       "id": "vn-hanoi",

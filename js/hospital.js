@@ -11,6 +11,7 @@
   var data = null;
   var selectedCityId = null;
   var view = 'list';
+  var showSpecialty = false;
   var focusId = null;
   var hintKey = null;
   var hintNode = null;
@@ -76,6 +77,24 @@
       }
     });
     return found;
+  }
+
+  /* 默认急诊列表只含综合急诊；专科仅在用户打开开关后可见。 */
+  function isSpecialty(hospital) {
+    return !!(hospital && hospital.type === 'specialty');
+  }
+
+  function hospitalsForDisplay(city, includeSpecialty) {
+    if (!city || !Array.isArray(city.hospitals)) {
+      return [];
+    }
+    return city.hospitals.filter(function (hospital) {
+      return !isSpecialty(hospital) || includeSpecialty === true;
+    });
+  }
+
+  function visibleHospitals(city) {
+    return hospitalsForDisplay(city, showSpecialty);
   }
 
   function pickName(name, lang) {
@@ -254,6 +273,10 @@
     }
     card.appendChild(head);
 
+    if (isSpecialty(hospital)) {
+      card.appendChild(el('p', 'hospital-specialty-notice', t('hospital.specialty.notice')));
+    }
+
     if (hospital.name && hospital.name.local && hospital.name.local !== primary) {
       card.appendChild(el('p', 'hospital-local', hospital.name.local));
     }
@@ -291,13 +314,31 @@
 
   function renderList(city, pos) {
     var list = el('div', 'hospital-list');
-    if (!city || !city.hospitals || city.hospitals.length === 0) {
+    var shown = visibleHospitals(city);
+    if (shown.length === 0) {
       list.appendChild(el('p', 'hospital-empty', t('hospital.empty')));
       return list;
     }
-    sortedHospitals(city, pos).forEach(function (entry) {
+    var general = [];
+    var specialty = [];
+    sortedHospitals({ hospitals: shown }, pos).forEach(function (entry) {
+      if (isSpecialty(entry.hospital)) {
+        specialty.push(entry);
+      } else {
+        general.push(entry);
+      }
+    });
+    general.forEach(function (entry) {
       list.appendChild(buildCard(city, entry));
     });
+    if (specialty.length > 0) {
+      var group = el('section', 'hospital-specialty-group');
+      group.appendChild(el('h3', 'hospital-group-title', t('hospital.specialty.group')));
+      specialty.forEach(function (entry) {
+        group.appendChild(buildCard(city, entry));
+      });
+      list.appendChild(group);
+    }
     return list;
   }
 
@@ -348,7 +389,7 @@
   function openMap(host, city) {
     var L = window.L;
     var available = [];
-    (city.hospitals || []).forEach(function (hospital) {
+    visibleHospitals(city).forEach(function (hospital) {
       var c = coordsOf(hospital);
       if (c) {
         available.push({ hospital: hospital, coords: c });
@@ -393,7 +434,7 @@
     }).addTo(map);
 
     if (focusId && markers[focusId]) {
-      var target = coordsOf(city.hospitals.filter(function (h) { return h.id === focusId; })[0]);
+      var target = coordsOf(visibleHospitals(city).filter(function (h) { return h.id === focusId; })[0]);
       map.setView([target.lat, target.lon], 16);
       markers[focusId].openPopup();
     } else {
@@ -519,6 +560,20 @@
     cityWrap.appendChild(select);
     toolbar.appendChild(cityWrap);
 
+    var specialtyToggle = el('label', 'hospital-specialty-toggle');
+    var specialtyCheckbox = el('input', 'hospital-specialty-checkbox');
+    specialtyCheckbox.type = 'checkbox';
+    specialtyCheckbox.checked = showSpecialty;
+    specialtyCheckbox.addEventListener('change', function () {
+      showSpecialty = specialtyCheckbox.checked;
+      focusId = null;
+      hintKey = null;
+      ctxRef.refresh();
+    });
+    specialtyToggle.appendChild(specialtyCheckbox);
+    specialtyToggle.appendChild(el('span', '', t('hospital.specialty.toggle')));
+    toolbar.appendChild(specialtyToggle);
+
     var switcher = el('div', 'hospital-view-switch');
     switcher.appendChild(viewButton(t('hospital.view.list'), 'list'));
     switcher.appendChild(viewButton(t('hospital.view.map'), 'map'));
@@ -561,7 +616,10 @@
       defaultCityId: defaultCityId,
       coordsOf: coordsOf,
       distanceKm: distanceKm,
-      sortedHospitals: sortedHospitals
+      sortedHospitals: sortedHospitals,
+      isSpecialty: isSpecialty,
+      hospitalsForDisplay: hospitalsForDisplay,
+      visibleHospitals: visibleHospitals
     }
   };
 })();

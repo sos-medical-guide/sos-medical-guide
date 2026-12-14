@@ -110,9 +110,31 @@
     return link;
   }
 
+  /* 机构名只按数据里实际记录的 source_url 域名判断，未知域名不显示。 */
+  function numberSourceOrg(country) {
+    if (!country || !Array.isArray(country.numbers)) {
+      return null;
+    }
+    for (var i = 0; i < country.numbers.length; i += 1) {
+      var item = country.numbers[i];
+      var url = item && item.source_url;
+      if (typeof url === 'string' && /gov\.uk\/foreign-travel-advice\//i.test(url)) {
+        return t('dial.source_org');
+      }
+    }
+    return null;
+  }
+
   function renderDial() {
     var box = el('section', 'call-bar');
     var saved = location.readLocation(window.localStorage);
+    var country = saved ? dial.findCountry(numbersData, saved.country) : null;
+
+    box.appendChild(el('p', 'dial-unofficial-banner', t('dial.unofficial_banner')));
+    var sourceOrg = numberSourceOrg(country);
+    if (sourceOrg) {
+      box.appendChild(el('p', 'dial-source-org', sourceOrg));
+    }
 
     if (!saved) {
       box.appendChild(el('p', 'call-hint', t('dial.need_location')));
@@ -122,7 +144,6 @@
       return box;
     }
 
-    var country = dial.findCountry(numbersData, saved.country);
     var primary = dial.pickPrimary(country);
     var numberText = primary ? primary.number : t('dial.number_pending');
 

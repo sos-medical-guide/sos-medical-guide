@@ -12,6 +12,13 @@
       "hospitals": [
         {
           "id": "vn-hcmc-003",
+          "type": "specialty",
+          "specialty_field": "eye",
+          "type_basis": {
+            "source_url": "http://benhvienmat.com/",
+            "quote": "Bệnh viện Mắt Thành phố Hồ Chí Minh là bệnh viện chuyên khoa hạng I chuyên điều trị các bệnh lý về Mắt hàng đầu Việt Nam."
+          },
+          "source_type": "hospital_official",
           "name": {
             "local": "Bệnh viện Mắt",
             "en": null,
@@ -31,7 +38,8 @@
             "lat": 10.778542,
             "lon": 106.685117,
             "source_url": "https://vi.wikipedia.org/wiki/B%E1%BB%87nh_vi%E1%BB%87n_M%E1%BA%AFt_(Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh)",
-            "quote": "Tọa độ 10°46'43\"B 106°41'06\"Đ / 10,778542°B 106,685117°Đ / 10.778542; 106.685117"
+            "quote": "Tọa độ 10°46'43\"B 106°41'06\"Đ / 10,778542°B 106,685117°Đ / 10.778542; 106.685117",
+            "source_type": "wikipedia"
           },
           "ownership": null,
           "grade": {
@@ -51,6 +59,13 @@
         },
         {
           "id": "vn-hcmc-004",
+          "type": "specialty",
+          "specialty_field": "ent",
+          "type_basis": {
+            "source_url": "http://www.medinet.gov.vn/DSDonvi.aspx?codekhoi=BVQH",
+            "quote": "Bệnh viện Tai Mũi Họng"
+          },
+          "source_type": "hospital_official",
           "name": {
             "local": "Bệnh viện Tai Mũi Họng",
             "en": null,
@@ -85,6 +100,13 @@
         },
         {
           "id": "vn-hcmc-005",
+          "type": "general_emergency",
+          "specialty_field": null,
+          "type_basis": {
+            "source_url": "http://www.medinet.gov.vn/DSDonvi.aspx?codekhoi=BVTP",
+            "quote": "Bệnh viện đa khoa Nguyễn Thị Thập"
+          },
+          "source_type": "hospital_official",
           "name": {
             "local": "Bệnh viện đa khoa Nguyễn Thị Thập",
             "en": null,
@@ -119,6 +141,13 @@
         },
         {
           "id": "vn-hcmc-006",
+          "type": "general_emergency",
+          "specialty_field": null,
+          "type_basis": {
+            "source_url": "http://www.medinet.gov.vn/DSDonvi.aspx?codekhoi=BVTP",
+            "quote": "Bệnh viện đa khoa Thủ Đức"
+          },
+          "source_type": "hospital_official",
           "name": {
             "local": "Bệnh viện đa khoa Thủ Đức",
             "en": null,
@@ -149,6 +178,13 @@
         },
         {
           "id": "vn-hcmc-009",
+          "type": "specialty",
+          "specialty_field": "chest",
+          "type_basis": {
+            "source_url": "http://www.bvpnt.org.vn",
+            "quote": "bệnh viện Phạm Ngọc Thạch là bệnh viện đầu nghành, phụ trách chỉ đạo tuyến trong lĩnh vực khám, chữa bệnh cho chuyên khoa Lao và Bệnh Phổi các tỉnh/thành phố Miền Nam"
+          },
+          "source_type": "hospital_official",
           "name": {
             "local": "Bệnh viện Phạm Ngọc Thạch",
             "en": null,
@@ -183,6 +219,13 @@
         },
         {
           "id": "vn-hcmc-011",
+          "type": "specialty",
+          "specialty_field": "obstetrics",
+          "type_basis": {
+            "source_url": "http://bvhungvuong.vn/",
+            "quote": "Bệnh viện Hùng Vương là bệnh viện chuyên sâu chuyên ngành Sản phụ khoa, hạng I, tuyến Trung ương, trực thuộc Sở Y tế Thành phố Hồ Chí Minh."
+          },
+          "source_type": "hospital_official",
           "name": {
             "local": "Bệnh viện Hùng Vương",
             "en": null,
@@ -202,7 +245,8 @@
             "lat": 10.755866,
             "lon": 106.661747,
             "source_url": "https://vi.wikipedia.org/wiki/B%E1%BB%87nh_vi%E1%BB%87n_H%C3%B9ng_V%C6%B0%C6%A1ng",
-            "quote": "Tọa độ 10°45'21\"B 106°39'42\"Đ / 10,755866°B 106,661747°Đ / 10.755866; 106.661747"
+            "quote": "Tọa độ 10°45'21\"B 106°39'42\"Đ / 10,755866°B 106,661747°Đ / 10.755866; 106.661747",
+            "source_type": "wikipedia"
           },
           "ownership": null,
           "grade": {
@@ -222,6 +266,13 @@
         },
         {
           "id": "vn-hcmc-012",
+          "type": "specialty",
+          "specialty_field": "tropical",
+          "type_basis": {
+            "source_url": "http://www.medinet.gov.vn/DSDonvi.aspx?codekhoi=BVQH",
+            "quote": "Bệnh viện Bệnh Nhiệt đới"
+          },
+          "source_type": "hospital_official",
           "name": {
             "local": "Bệnh viện Bệnh Nhiệt đới",
             "en": null,
@@ -241,7 +292,8 @@
             "lat": 10.752973,
             "lon": 106.678499,
             "source_url": "https://vi.wikipedia.org/wiki/B%E1%BB%87nh_vi%E1%BB%87n_B%E1%BB%87nh_Nhi%E1%BB%87t_%C4%91%E1%BB%9Bi_(Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh)",
-            "quote": "Tọa độ 10°45'11\"B 106°40'43\"Đ / 10,752973°B 106,678499°Đ / 10.752973; 106.678499"
+            "quote": "Tọa độ 10°45'11\"B 106°40'43\"Đ / 10,752973°B 106,678499°Đ / 10.752973; 106.678499",
+            "source_type": "wikipedia"
           },
           "ownership": null,
           "grade": null,
@@ -257,6 +309,13 @@
         },
         {
           "id": "vn-hcmc-101",
+          "type": "general_emergency",
+          "specialty_field": null,
+          "type_basis": {
+            "source_url": "https://benhviennhandan115.com",
+            "quote": "Bệnh viện Nhân dân 115 là Bệnh viện Đa khoa hạng I tuyến cuối của Thành phố và trực thuộc Sở Y Tế ."
+          },
+          "source_type": "hospital_official",
           "name": {
             "local": "Bệnh viện Nhân dân 115",
             "en": null,
@@ -276,7 +335,8 @@
             "lat": 10.77476,
             "lon": 106.66722,
             "source_url": "https://vi.wikipedia.org/wiki/B%E1%BB%87nh_vi%E1%BB%87n_Nh%C3%A2n_d%C3%A2n_115",
-            "quote": "Tọa độ 10°46'29\"B 106°40'02\"Đ / 10,77476°B 106,66722°Đ / 10.774760; 106.667220"
+            "quote": "Tọa độ 10°46'29\"B 106°40'02\"Đ / 10,77476°B 106,66722°Đ / 10.774760; 106.667220",
+            "source_type": "wikipedia"
           },
           "ownership": null,
           "grade": {
@@ -296,6 +356,13 @@
         },
         {
           "id": "vn-hcmc-102",
+          "type": "specialty",
+          "specialty_field": "trauma_ortho",
+          "type_basis": {
+            "source_url": "http://www.medinet.gov.vn/DSDonvi.aspx?codekhoi=BVQH",
+            "quote": "Bệnh viện Chấn thương Chỉnh hình"
+          },
+          "source_type": "hospital_official",
           "name": {
             "local": "Bệnh viện Chấn thương Chỉnh hình",
             "en": null,
@@ -315,7 +382,8 @@
             "lat": 10.754305,
             "lon": 106.67828,
             "source_url": "https://vi.wikipedia.org/wiki/B%E1%BB%87nh_vi%E1%BB%87n_Ch%E1%BA%A5n_th%C6%B0%C6%A1ng_Ch%E1%BB%89nh_h%C3%ACnh",
-            "quote": "Tọa độ 10°45'15\"B 106°40'42\"Đ / 10,754305°B 106,67828°Đ / 10.754305; 106.678280"
+            "quote": "Tọa độ 10°45'15\"B 106°40'42\"Đ / 10,754305°B 106,67828°Đ / 10.754305; 106.678280",
+            "source_type": "wikipedia"
           },
           "ownership": null,
           "grade": null,
@@ -335,6 +403,13 @@
         },
         {
           "id": "vn-hcmc-103",
+          "type": "general_emergency",
+          "specialty_field": null,
+          "type_basis": {
+            "source_url": "https://www.fvhospital.com/",
+            "quote": "Bệnh viện FV"
+          },
+          "source_type": "hospital_official",
           "name": {
             "local": "Bệnh viện FV",
             "en": "FV Hospital",
@@ -354,7 +429,8 @@
             "lat": 10.732333,
             "lon": 106.7185,
             "source_url": "https://en.wikipedia.org/wiki/FV_Hospital",
-            "quote": "Coordinates : 10°43.940'N 106°43.110'E / 10.732333°N 106.718500°E / 10.732333; 106.718500"
+            "quote": "Coordinates : 10°43.940'N 106°43.110'E / 10.732333°N 106.718500°E / 10.732333; 106.718500",
+            "source_type": "wikipedia"
           },
           "ownership": null,
           "grade": null,
@@ -370,6 +446,13 @@
         },
         {
           "id": "vn-hcmc-105",
+          "type": "general_emergency",
+          "specialty_field": null,
+          "type_basis": {
+            "source_url": "https://bvndgiadinh.org.vn/",
+            "quote": "Bệnh viện Nhân dân Gia Định (TP.HCM) là bệnh viện đa khoa hạng I với gần 120 năm hình thành, đạt nhiều thành tựu vượt trội trong chuyên môn kỹ thuật sâu, ứng dụng công nghệ số và nghiên cứu khoa học."
+          },
+          "source_type": "hospital_official",
           "name": {
             "local": "Bệnh viện Nhân dân Gia Định",
             "en": "Nhan dan Gia Dinh Hospital",
@@ -389,7 +472,8 @@
             "lat": 10.803833,
             "lon": 106.694284,
             "source_url": "https://vi.wikipedia.org/wiki/B%E1%BB%87nh_vi%E1%BB%87n_Nh%C3%A2n_d%C3%A2n_Gia_%C4%90%E1%BB%8Bnh",
-            "quote": "Tọa độ 10°48'14\"B 106°41'39\"Đ / 10,803833°B 106,694284°Đ / 10.803833; 106.694284"
+            "quote": "Tọa độ 10°48'14\"B 106°41'39\"Đ / 10,803833°B 106,694284°Đ / 10.803833; 106.694284",
+            "source_type": "wikipedia"
           },
           "ownership": null,
           "grade": {
@@ -401,6 +485,92 @@
             "value": true,
             "source_url": "https://bvndgiadinh.org.vn/",
             "quote": "Cấp Cứu 0283 551 0063"
+          },
+          "night_holiday_emergency": null,
+          "pti_direct_billing": null,
+          "verified": false,
+          "review_status": "待人工复核"
+        },
+        {
+          "id": "vn-hcmc-106",
+          "type": "general_emergency",
+          "specialty_field": null,
+          "type_basis": {
+            "source_url": "https://vi.wikipedia.org/wiki/B%E1%BB%87nh_vi%E1%BB%87n_Ch%E1%BB%A3_R%E1%BA%ABy",
+            "quote": "Bệnh viện Chợ Rẫy là một bệnh viện đa khoa trung ương cấp quốc gia"
+          },
+          "source_type": "wikipedia",
+          "name": {
+            "local": "Bệnh viện Chợ Rẫy",
+            "en": null,
+            "zh": "Bệnh viện Chợ Rẫy"
+          },
+          "name_source": {
+            "source_url": "https://vi.wikipedia.org/wiki/B%E1%BB%87nh_vi%E1%BB%87n_Ch%E1%BB%A3_R%E1%BA%ABy",
+            "quote": "Bệnh viện Chợ Rẫy"
+          },
+          "address": {
+            "text": "201B Nguyễn Chí Thanh, phường Chợ Lớn, Thành phố Hồ Chí Minh, Việt Nam",
+            "source_url": "https://vi.wikipedia.org/wiki/B%E1%BB%87nh_vi%E1%BB%87n_Ch%E1%BB%A3_R%E1%BA%ABy",
+            "quote": "201B Nguyễn Chí Thanh, phường Chợ Lớn, Thành phố Hồ Chí Minh, Việt Nam"
+          },
+          "phone": null,
+          "coordinates": {
+            "lat": 10.757318,
+            "lon": 106.659096,
+            "source_url": "https://vi.wikipedia.org/wiki/B%E1%BB%87nh_vi%E1%BB%87n_Ch%E1%BB%A3_R%E1%BA%ABy",
+            "quote": "Tọa độ 10°45′26″B 106°39′33″Đ / 10,757318°B 106,659096°Đ / 10.757318; 106.659096",
+            "source_type": "wikipedia"
+          },
+          "ownership": null,
+          "grade": null,
+          "emergency_department": {
+            "value": true,
+            "source_url": "https://vi.wikipedia.org/wiki/B%E1%BB%87nh_vi%E1%BB%87n_Ch%E1%BB%A3_R%E1%BA%ABy",
+            "quote": "Khoa Cấp cứu"
+          },
+          "night_holiday_emergency": null,
+          "pti_direct_billing": null,
+          "verified": false,
+          "review_status": "待人工复核"
+        },
+        {
+          "id": "vn-hcmc-107",
+          "type": "general_emergency",
+          "specialty_field": null,
+          "type_basis": {
+            "source_url": "https://vi.wikipedia.org/wiki/B%E1%BB%87nh_vi%E1%BB%87n_Th%E1%BB%91ng_Nh%E1%BA%A5t",
+            "quote": "Bệnh viện Thống Nhất (tên tiếng anh: Thong Nhat Hospital ) là một bệnh viện đa khoa hạng I trực thuộc Bộ Y Tế"
+          },
+          "source_type": "wikipedia",
+          "name": {
+            "local": "Bệnh viện Thống Nhất",
+            "en": "Thong Nhat Hospital",
+            "zh": "Bệnh viện Thống Nhất"
+          },
+          "name_source": {
+            "source_url": "https://vi.wikipedia.org/wiki/B%E1%BB%87nh_vi%E1%BB%87n_Th%E1%BB%91ng_Nh%E1%BA%A5t",
+            "quote": "Bệnh viện Thống Nhất"
+          },
+          "address": {
+            "text": "1 Lý Thường Kiệt, phường Tân Sơn Nhất, Hồ Chí Minh, Việt Nam",
+            "source_url": "https://vi.wikipedia.org/wiki/B%E1%BB%87nh_vi%E1%BB%87n_Th%E1%BB%91ng_Nh%E1%BA%A5t",
+            "quote": "1 Lý Thường Kiệt, phường Tân Sơn Nhất, Hồ Chí Minh, Việt Nam"
+          },
+          "phone": null,
+          "coordinates": {
+            "lat": 10.7912,
+            "lon": 106.65255,
+            "source_url": "https://vi.wikipedia.org/wiki/B%E1%BB%87nh_vi%E1%BB%87n_Th%E1%BB%91ng_Nh%E1%BA%A5t",
+            "quote": "Tọa độ 10°47′28″B 106°39′09″Đ / 10,7912°B 106,65255°Đ / 10.79120; 106.65255",
+            "source_type": "wikipedia"
+          },
+          "ownership": null,
+          "grade": null,
+          "emergency_department": {
+            "value": true,
+            "source_url": "https://vi.wikipedia.org/wiki/B%E1%BB%87nh_vi%E1%BB%87n_Th%E1%BB%91ng_Nh%E1%BA%A5t",
+            "quote": "Khoa Cấp cứu"
           },
           "night_holiday_emergency": null,
           "pti_direct_billing": null,
@@ -419,6 +589,13 @@
       "hospitals": [
         {
           "id": "hanoi-001",
+          "type": "general_emergency",
+          "specialty_field": null,
+          "type_basis": {
+            "source_url": "https://bachmai.gov.vn/",
+            "quote": "Bệnh viện Bạch Mai là bệnh viện Đa khoa hoàn chỉnh hạng đặc biệt đầu tiên tại Việt Nam, với tầm nhìn trở thành bệnh viện uy tín trong khu vực và trên thế giới."
+          },
+          "source_type": "gov_directory",
           "name": {
             "local": "Bệnh viện Bạch Mai",
             "en": null,
@@ -438,7 +615,8 @@
             "lat": 21.001,
             "lon": 105.8407,
             "source_url": "https://en.wikipedia.org/wiki/Bach_Mai_Hospital",
-            "quote": "21.0010°N 105.8407°E"
+            "quote": "21.0010°N 105.8407°E",
+            "source_type": "wikipedia"
           },
           "ownership": null,
           "grade": {
@@ -458,6 +636,13 @@
         },
         {
           "id": "hanoi-003",
+          "type": "specialty",
+          "specialty_field": "pediatrics",
+          "type_basis": {
+            "source_url": "https://benhviennhitrunguong.gov.vn/",
+            "quote": "Bệnh viện Nhi Trung ương"
+          },
+          "source_type": "gov_directory",
           "name": {
             "local": "Bệnh viện Nhi Trung ương",
             "en": null,
@@ -492,6 +677,13 @@
         },
         {
           "id": "hanoi-005",
+          "type": "general_emergency",
+          "specialty_field": null,
+          "type_basis": {
+            "source_url": "http://benhvienducgiang.com/",
+            "quote": "BỆNH VIỆN ĐA KHOA ĐỨC GIANG"
+          },
+          "source_type": "hospital_official",
           "name": {
             "local": "Bệnh viện Đa khoa Đức Giang",
             "en": null,
@@ -526,6 +718,13 @@
         },
         {
           "id": "hanoi-006",
+          "type": "general_emergency",
+          "specialty_field": null,
+          "type_basis": {
+            "source_url": "https://benhvien108.vn/home.htm",
+            "quote": "Bệnh viện Trung ương Quân đội 108"
+          },
+          "source_type": "hospital_official",
           "name": {
             "local": "Bệnh viện Trung ương Quân đội 108",
             "en": null,
@@ -579,6 +778,13 @@
       "hospitals": [
         {
           "id": "beijing-001",
+          "type": "general_emergency",
+          "specialty_field": null,
+          "type_basis": {
+            "source_url": "https://www.pumch.cn/patient.html",
+            "quote": "北京协和医院"
+          },
+          "source_type": "hospital_official",
           "name": {
             "local": "北京协和医院",
             "en": null,
@@ -609,6 +815,13 @@
         },
         {
           "id": "beijing-004",
+          "type": "specialty",
+          "specialty_field": "cardiac",
+          "type_basis": {
+            "source_url": "http://www.anzhen.org/Html/Hospitals/Main/Description.html",
+            "quote": "北京安贞医院由我国胸心血管外科奠基人吴英恺院士所创立，是以治疗心肺血管疾病为重点的三级甲等综合性医院，专科特色突出，多学科综合实力强劲，在中国心血管领域处于领军地位。"
+          },
+          "source_type": "hospital_official",
           "name": {
             "local": "首都医科大学附属北京安贞医院",
             "en": null,
@@ -639,6 +852,13 @@
         },
         {
           "id": "beijing-005",
+          "type": "general_emergency",
+          "specialty_field": null,
+          "type_basis": {
+            "source_url": "http://www.bjcyh.com.cn/",
+            "quote": "综合医院等级:三级甲等"
+          },
+          "source_type": "hospital_official",
           "name": {
             "local": "首都医科大学附属北京朝阳医院",
             "en": null,
@@ -677,6 +897,13 @@
         },
         {
           "id": "beijing-006",
+          "type": "general_emergency",
+          "specialty_field": null,
+          "type_basis": {
+            "source_url": "https://www.zryhyy.com.cn/",
+            "quote": "中日友好医院"
+          },
+          "source_type": "hospital_official",
           "name": {
             "local": "中日友好医院",
             "en": null,
@@ -717,6 +944,13 @@
       "hospitals": [
         {
           "id": "shanghai-001",
+          "type": "general_emergency",
+          "specialty_field": null,
+          "type_basis": {
+            "source_url": "https://www.huashan.org.cn/yygk/hsyyjs.htm",
+            "quote": "复旦大学附属华山医院创建"
+          },
+          "source_type": "hospital_official",
           "name": {
             "local": "复旦大学附属华山医院",
             "en": null,
@@ -751,6 +985,13 @@
         },
         {
           "id": "shanghai-002",
+          "type": "general_emergency",
+          "specialty_field": null,
+          "type_basis": {
+            "source_url": "http://www.xinhuamed.com.cn/about/index.html",
+            "quote": "现已发展为儿科与成人学科协同并进,特色鲜明的三级甲等医院"
+          },
+          "source_type": "hospital_official",
           "name": {
             "local": "上海交通大学医学院附属新华医院",
             "en": null,
@@ -785,6 +1026,13 @@
         },
         {
           "id": "shanghai-003",
+          "type": "general_emergency",
+          "specialty_field": null,
+          "type_basis": {
+            "source_url": "http://www.tongjihospital.com.cn/",
+            "quote": "上海市同济医院"
+          },
+          "source_type": "hospital_official",
           "name": {
             "local": "上海市同济医院",
             "en": null,
@@ -815,6 +1063,13 @@
         },
         {
           "id": "shanghai-005",
+          "type": "specialty",
+          "specialty_field": "psychiatric",
+          "type_basis": {
+            "source_url": "https://www.smhc.org.cn/jzzn/lxwm.htm",
+            "quote": "上海市精神卫生中心"
+          },
+          "source_type": "hospital_official",
           "name": {
             "local": "上海市精神卫生中心",
             "en": null,
@@ -845,6 +1100,13 @@
         },
         {
           "id": "shanghai-007",
+          "type": "specialty",
+          "specialty_field": "pediatrics",
+          "type_basis": {
+            "source_url": "https://www.shchildren.com.cn/channels/9.html",
+            "quote": "上海市儿童医院"
+          },
+          "source_type": "hospital_official",
           "name": {
             "local": "上海市儿童医院",
             "en": null,
@@ -885,6 +1147,13 @@
       "hospitals": [
         {
           "id": "guangzhou-001",
+          "type": "general_emergency",
+          "specialty_field": null,
+          "type_basis": {
+            "source_url": "http://www.e5413.com/",
+            "quote": "广东省人民医院"
+          },
+          "source_type": "hospital_official",
           "name": {
             "local": "广东省人民医院",
             "en": null,
@@ -915,6 +1184,13 @@
         },
         {
           "id": "guangzhou-005",
+          "type": "specialty",
+          "specialty_field": "chest",
+          "type_basis": {
+            "source_url": "https://www.xkyy.com.cn/",
+            "quote": "广州市胸科医院"
+          },
+          "source_type": "hospital_official",
           "name": {
             "local": "广州市胸科医院",
             "en": null,
@@ -949,6 +1225,13 @@
         },
         {
           "id": "guangzhou-006",
+          "type": "general_emergency",
+          "specialty_field": null,
+          "type_basis": {
+            "source_url": "https://www.gz12hospital.cn/index.html",
+            "quote": "广州市第十二人民医院天河总院"
+          },
+          "source_type": "hospital_official",
           "name": {
             "local": "广州市第十二人民医院",
             "en": null,

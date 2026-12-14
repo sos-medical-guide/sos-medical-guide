@@ -211,5 +211,10 @@
   "hospital.map.fallback": "地图暂时无法加载，已为你显示列表",
   "hospital.map.no_coords": "该城市暂无可在地图上显示的医院坐标",
   "hospital.map.osm": "© OpenStreetMap contributors",
-  "hospital.empty": "资料整理中"
+  "hospital.empty": "资料整理中",
+  "hospital.specialty.notice": "专科，不接一般急诊",
+  "hospital.specialty.toggle": "显示专科医院",
+  "hospital.specialty.group": "专科医院",
+  "dial.unofficial_banner": "非当地官方来源·待复核",
+  "dial.source_org": "来源：英国外交部（FCDO）旅行建议"
 }
