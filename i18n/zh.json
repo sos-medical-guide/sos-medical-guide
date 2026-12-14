@@ -210,7 +210,7 @@
   "hospital.distance": "{value} 公里",
   "hospital.map.fallback": "地图暂时无法加载，已为你显示列表",
   "hospital.map.no_coords": "该城市暂无可在地图上显示的医院坐标",
-  "hospital.map.osm": "© OpenStreetMap contributors",
+  "hospital.map.osm": "OpenStreetMap contributors",
   "hospital.empty": "资料整理中",
   "hospital.specialty.notice": "专科，不接一般急诊",
   "hospital.specialty.toggle": "显示专科医院",

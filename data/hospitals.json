@@ -815,8 +815,12 @@
         },
         {
           "id": "beijing-004",
-          "type": "specialty",
-          "specialty_field": "cardiac",
+          "type": "general_emergency",
+          "specialty_field": null,
+          "type_note": {
+            "zh": "官网自称综合性医院，心脏为重点",
+            "en": "The hospital describes itself as a general hospital, with cardiology as its focus"
+          },
           "type_basis": {
             "source_url": "http://www.anzhen.org/Html/Hospitals/Main/Description.html",
             "quote": "北京安贞医院由我国胸心血管外科奠基人吴英恺院士所创立，是以治疗心肺血管疾病为重点的三级甲等综合性医院，专科特色突出，多学科综合实力强劲，在中国心血管领域处于领军地位。"

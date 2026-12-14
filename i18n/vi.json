@@ -200,7 +200,7 @@
   "hospital.distance": "{value} km",
   "hospital.map.fallback": "Không tải được bản đồ, nên hiển thị danh sách",
   "hospital.map.no_coords": "Chưa có tọa độ bệnh viện để hiển thị cho thành phố này",
-  "hospital.map.osm": "© OpenStreetMap contributors",
+  "hospital.map.osm": "OpenStreetMap contributors",
   "hospital.empty": "Đang chuẩn bị thông tin",
   "hospital.specialty.notice": "Bệnh viện chuyên khoa — không tiếp nhận cấp cứu thông thường",
   "hospital.specialty.toggle": "Hiện bệnh viện chuyên khoa",

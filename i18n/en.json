@@ -200,7 +200,7 @@
   "hospital.distance": "{value} km",
   "hospital.map.fallback": "The map could not be loaded, so the list is shown instead",
   "hospital.map.no_coords": "No hospital coordinates are available for this city",
-  "hospital.map.osm": "© OpenStreetMap contributors",
+  "hospital.map.osm": "OpenStreetMap contributors",
   "hospital.empty": "Information being prepared",
   "hospital.specialty.notice": "Specialty hospital — no general emergency",
   "hospital.specialty.toggle": "Show specialty hospitals",

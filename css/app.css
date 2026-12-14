@@ -949,6 +949,14 @@ a.btn {
   text-decoration: underline;
 }
 
+.symptom-sources-list > summary {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  cursor: pointer;
+}
+
 .source-item {
   display: flex;
   flex-direction: column;

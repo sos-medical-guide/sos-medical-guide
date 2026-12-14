@@ -22,6 +22,15 @@
   var GRADE_2A = '\u4e8c\u7ea7\u7532\u7b49';
   var MAP_TIMEOUT = 5000;
   var EARTH_RADIUS_KM = 6371;
+  /* 只去掉原文开头与界面「地址:」标签重复的前缀；不改写数据源。 */
+  var ADDRESS_PREFIX_RE = /^\s*(?:địa\s*chỉ|dia\s*chi|địa chi|地址|address|ที่อยู่)\s*[：:]?\s*/iu;
+
+  function stripAddressPrefix(text) {
+    if (typeof text !== 'string') {
+      return text;
+    }
+    return text.replace(ADDRESS_PREFIX_RE, '');
+  }
 
   function el(tag, cls, text) {
     var node = document.createElement(tag);
@@ -284,7 +293,7 @@
     var address = el('p', 'hospital-address');
     address.appendChild(el('span', 'hospital-label', t('hospital.address') + ': '));
     address.appendChild(el('span', 'hospital-address-text',
-      hospital.address && hospital.address.text ? hospital.address.text : ''));
+      stripAddressPrefix(hospital.address && hospital.address.text ? hospital.address.text : '')));
     if (hospital.address && typeof hospital.address.source_url === 'string') {
       address.appendChild(sourceLink(hospital.address.source_url));
     }
@@ -413,7 +422,7 @@
       popup.appendChild(el('strong', 'hospital-popup-name', pickName(item.hospital.name, ctxRef.lang)));
       popup.appendChild(document.createElement('br'));
       popup.appendChild(el('span', 'hospital-popup-address',
-        item.hospital.address && item.hospital.address.text ? item.hospital.address.text : ''));
+        stripAddressPrefix(item.hospital.address && item.hospital.address.text ? item.hospital.address.text : '')));
       marker.bindPopup(popup);
       markers[item.hospital.id] = marker;
     });
@@ -618,6 +627,7 @@
       distanceKm: distanceKm,
       sortedHospitals: sortedHospitals,
       isSpecialty: isSpecialty,
+      stripAddressPrefix: stripAddressPrefix,
       hospitalsForDisplay: hospitalsForDisplay,
       visibleHospitals: visibleHospitals
     }

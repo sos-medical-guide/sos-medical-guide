@@ -411,17 +411,71 @@
     return related.concat(rest);
   }
 
-  function sourceRefs(ctx, page, cause) {
+  /* 来源合并：同一 url 视为同一条；url 缺失时用 title+org。保留全部原文引用。 */
+  function sourceKey(source) {
+    if (source && typeof source.url === 'string' && source.url.length > 0) {
+      return 'url:' + source.url;
+    }
+    var title = source && source.title ? String(source.title) : '';
+    var org = source && source.org ? String(source.org) : '';
+    return 'titleorg:' + title + '\u0000' + org;
+  }
+
+  function groupSources(sources) {
+    var groups = [];
+    var byKey = {};
+    (sources || []).forEach(function (source) {
+      var key = sourceKey(source);
+      if (!byKey[key]) {
+        byKey[key] = { key: key, members: [] };
+        groups.push(byKey[key]);
+      }
+      byKey[key].members.push(source);
+    });
+    return groups;
+  }
+
+  /* 原因旁的来源名：优先机构名，其次标题。 */
+  function sourceName(source) {
+    if (!source) {
+      return '';
+    }
+    if (typeof source.org === 'string' && source.org.length > 0) {
+      return source.org;
+    }
+    if (typeof source.title === 'string' && source.title.length > 0) {
+      return source.title;
+    }
+    return String(source.id || '');
+  }
+
+  function sourceRefs(ctx, cause, idToGroup) {
     var box = el('div', 'cause-refs');
+    var seen = {};
     (cause.source_ids || []).forEach(function (sid) {
-      var link = el('a', 'source-ref', ctx.t('symptom.result.source_ref', { id: sid }));
-      link.href = '#src-' + sid;
+      var group = idToGroup[sid];
+      if (!group) {
+        return;
+      }
+      var name = sourceName(group.members[0]);
+      if (!name || seen[name]) {
+        return;
+      }
+      seen[name] = true;
+      var targetId = 'src-' + group.members[0].id;
+      var link = el('a', 'source-ref', name);
+      link.href = '#' + targetId;
       link.addEventListener('click', function (event) {
         event.preventDefault();
-        var target = document.getElementById('src-' + sid);
-        if (target) {
-          target.scrollIntoView({ block: 'start' });
+        var target = document.getElementById(targetId);
+        if (!target) {
+          return;
         }
+        var collapsible = target.closest ? target.closest('details') : null;
+        if (collapsible) {
+          collapsible.open = true;
+        }
+        target.scrollIntoView({ block: 'start' });
       });
       box.appendChild(link);
     });
@@ -459,13 +513,16 @@
     });
   }
 
-  function sourceList(ctx, data) {
+  function sourceList(ctx, groups) {
     var section = el('section', 'section symptom-sources');
     section.appendChild(el('h2', '', ctx.t('symptom.result.sources_title')));
-    referencedSources(data).forEach(function (source) {
+    var details = el('details', 'symptom-sources-list');
+    details.appendChild(el('summary', '',
+      ctx.t('symptom.result.sources_title') + '\uff08' + groups.length + '\uff09'));
+    groups.forEach(function (group) {
+      var source = group.members[0];
       var item = el('article', 'source-item');
       item.id = 'src-' + source.id;
-      item.appendChild(el('span', 'source-id', source.id));
       if (source.title) {
         item.appendChild(el('span', 'source-title', source.title));
       }
@@ -484,12 +541,15 @@
         link.rel = 'noopener noreferrer';
         item.appendChild(link);
       }
-      if (source.quote) {
-        item.appendChild(el('p', 'quote', ctx.t('source.quote', { quote: String(source.quote) })));
-      }
+      group.members.forEach(function (member) {
+        if (member.quote) {
+          item.appendChild(el('p', 'quote', ctx.t('source.quote', { quote: String(member.quote) })));
+        }
+      });
       item.appendChild(reviewTag(ctx));
-      section.appendChild(item);
+      details.appendChild(item);
     });
+    section.appendChild(details);
     return section;
   }
 
@@ -499,6 +559,13 @@
       return null;
     }
     fallbackSeen = false;
+    var groups = groupSources(referencedSources(data));
+    var idToGroup = {};
+    groups.forEach(function (group) {
+      group.members.forEach(function (member) {
+        idToGroup[member.id] = group;
+      });
+    });
     var page = el('div', 'symptom-page result-page');
     page.appendChild(navButton(ctx, 'common.back_check', '#/symptom/' + id));
     page.appendChild(disclaimer(ctx));
@@ -530,11 +597,11 @@
         block.appendChild(el('span', 'tag tag-freq', ctx.t('symptom.freq.' + cause.frequency)));
       }
       block.appendChild(ratioBox(ctx, cause.ratio));
-      block.appendChild(sourceRefs(ctx, page, cause));
+      block.appendChild(sourceRefs(ctx, cause, idToGroup));
       causes.appendChild(block);
     });
     page.appendChild(causes);
-    page.appendChild(sourceList(ctx, data));
+    page.appendChild(sourceList(ctx, groups));
     page.appendChild(disclaimer(ctx));
     insertLanguageNote(page, ctx);
     return page;
