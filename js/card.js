@@ -483,7 +483,7 @@
     var panel = el('div', 'confirm-panel');
     panel.appendChild(el('p', '', T('card.clear.confirm')));
     var actions = el('div', 'soon-row');
-    actions.appendChild(button(T('card.clear.ok'), 'btn btn-secondary', function () {
+    actions.appendChild(button(T('card.clear.ok'), 'btn btn-danger', function () {
       clear();
       if (typeof ctx.refresh === 'function') {
         ctx.refresh();
@@ -644,7 +644,7 @@
       actions.appendChild(button(T('card.btn.edit'), 'btn btn-secondary', function () {
         ctx.navigate('#/card/edit');
       }));
-      actions.appendChild(button(T('card.btn.clear'), 'btn btn-quiet', function () {
+      actions.appendChild(button(T('card.btn.clear'), 'btn btn-danger', function () {
         addClearConfirm(root, ctx);
       }));
     } else {
@@ -849,7 +849,7 @@
         fields.appendChild(nameField.wrap);
         fields.appendChild(phoneField.wrap);
         row.appendChild(fields);
-        row.appendChild(button(T('card.btn.delete'), 'btn btn-quiet btn-small', function () {
+        row.appendChild(button(T('card.btn.delete'), 'btn btn-danger btn-small', function () {
           contacts.splice(index, 1);
           if (contacts.length === 0) {
             contacts.push({ name: '', phone: '' });
@@ -881,7 +881,7 @@
     root.appendChild(form);
 
     var status = el('p', 'field-status', '');
-    var saveBtn = button(T('card.btn.save'), 'btn btn-emergency', function () {
+    var saveBtn = button(T('card.btn.save'), 'btn btn-primary', function () {
       var next = emptyCard();
       next.height = heightField.input.value.trim();
       next.weight = weightField.input.value.trim();
@@ -931,7 +931,7 @@
 
     var actions = el('div', 'soon-row');
     actions.appendChild(saveBtn);
-    actions.appendChild(button(T('card.btn.clear'), 'btn btn-quiet', function () {
+    actions.appendChild(button(T('card.btn.clear'), 'btn btn-danger', function () {
       addClearConfirm(root, ctx);
     }));
     root.appendChild(actions);

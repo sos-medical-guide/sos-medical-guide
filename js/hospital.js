@@ -489,6 +489,7 @@
   function legend() {
     var details = el('details', 'hospital-legend');
     details.appendChild(el('summary', '', t('hospital.legend.title')));
+    var items = el('div', 'hospital-legend-items');
     var rows = [
       ['pti', 'hospital.legend.pti'],
       ['grade-3a', 'hospital.legend.grade3a'],
@@ -502,8 +503,9 @@
       var row = el('div', 'hospital-legend-row');
       row.appendChild(iconImg(entry[0]));
       row.appendChild(el('span', '', t(entry[1])));
-      details.appendChild(row);
+      items.appendChild(row);
     });
+    details.appendChild(items);
     return details;
   }
 
