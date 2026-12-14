@@ -36,7 +36,7 @@ python3 -m http.server 8000
 | `js/app.js` | 路由、首页拨号区、语言切换、定位说明层与选国家层 |
 | `js/guard.js` | 防嵌入脚本，提示文字由 i18n 填充 |
 | `js/sw-register.js` | 以相对路径注册 service worker |
-| `sw.js` | 缓存名 `sosmg-shell-v10`；整个 `data/` 路径请求网络优先并运行时缓存 |
+| `sw.js` | 缓存名 `sosmg-shell-v11`；整个 `data/` 路径请求网络优先并运行时缓存 |
 | `manifest.webmanifest` | PWA 安装信息 |
 | `icons/` | SVG 源文件与生成的 PNG 图标 |
 | `tools/gen_icons.py` | 图标生成脚本（仅标准库） |
@@ -222,7 +222,7 @@ python3 -m http.server 8000
 
 ## 离线与安全约束
 
-- service worker：`sosmg-shell-v10` 预缓存外壳、四个词库、全部 JS、医院页 SVG 图标与 `vendor/leaflet/` 文件；数据文件不进预缓存清单，整个 `data/` 路径的 GET 走网络优先、成功响应写入 `sosmg-data-v10`，离线回退缓存。启动时会预读症状索引及其中全部类别、24 个译文文件与医院数据，因此离线时首页号码、症状卡片、勾选页与已缓存数据（含访问过的语言译文）均可用。
+- service worker：`sosmg-shell-v11` 预缓存外壳、四个词库、全部 JS、医院页 SVG 图标与 `vendor/leaflet/` 文件；数据文件不进预缓存清单，整个 `data/` 路径的 GET 走网络优先、成功响应写入 `sosmg-data-v11`，离线回退缓存。启动时会预读症状索引及其中全部类别、24 个译文文件与医院数据，因此离线时首页号码、症状卡片、勾选页与已缓存数据（含访问过的语言译文）均可用。
 - fetch 处理对非同源请求直接返回，不调用 `respondWith`、不写入任何缓存；地图瓦片不进入 CacheStorage。
 - meta CSP：`default-src 'self'`，`script-src 'self'`，`img-src 'self' data: https://tile.openstreetmap.org`；无内联脚本、无内联样式、无内联事件属性；DOM 输出只用 `textContent`，不使用 `eval` / `innerHTML`。
 - 无 CDN、无外部字体；除用户打开地图视图后请求的 OSM 瓦片外，页面加载期间没有跨域请求。所有路径相对，可部署在 `/sos-medical-guide/` 子路径下。

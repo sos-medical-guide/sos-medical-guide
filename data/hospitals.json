@@ -766,7 +766,94 @@
         "zh": "岘港",
         "en": "Da Nang"
       },
-      "hospitals": []
+      "hospitals": [
+        {
+          "id": "danang-001",
+          "type": "general_emergency",
+          "specialty_field": null,
+          "type_basis": {
+            "source_url": "https://vi.wikipedia.org/wiki/B%E1%BB%87nh_vi%E1%BB%87n_%C4%90%C3%A0_N%E1%BA%B5ng",
+            "quote": "Bệnh viện đa khoa"
+          },
+          "source_type": "wikipedia",
+          "name": {
+            "local": "Bệnh viện Đà Nẵng",
+            "en": "Da Nang Hospital",
+            "zh": "Bệnh viện Đà Nẵng"
+          },
+          "name_source": {
+            "source_url": "https://vi.wikipedia.org/wiki/B%E1%BB%87nh_vi%E1%BB%87n_%C4%90%C3%A0_N%E1%BA%B5ng",
+            "quote": "Bệnh viện Đà Nẵng"
+          },
+          "address": {
+            "text": "124 Hải Phòng, Thạch Thang, Hải Châu, Đà Nẵng, Việt Nam",
+            "source_url": "https://vi.wikipedia.org/wiki/B%E1%BB%87nh_vi%E1%BB%87n_%C4%90%C3%A0_N%E1%BA%B5ng",
+            "quote": "124 Hải Phòng, Thạch Thang, Hải Châu , Đà Nẵng , Việt Nam"
+          },
+          "phone": null,
+          "coordinates": {
+            "lat": 16.072717,
+            "lon": 108.215678,
+            "source_url": "https://en.wikipedia.org/wiki/Da_Nang_Hospital",
+            "quote": "16.072717; 108.215678",
+            "source_type": "wikipedia"
+          },
+          "ownership": null,
+          "grade": null,
+          "emergency_department": {
+            "value": true,
+            "source_url": "https://vi.wikipedia.org/wiki/B%E1%BB%87nh_vi%E1%BB%87n_%C4%90%C3%A0_N%E1%BA%B5ng",
+            "quote": "cấp cứu đột quỵ trong thời gian vàng"
+          },
+          "night_holiday_emergency": null,
+          "pti_direct_billing": null,
+          "verified": false,
+          "review_status": "待人工复核"
+        },
+        {
+          "id": "danang-002",
+          "type": "general_emergency",
+          "specialty_field": null,
+          "type_basis": {
+            "source_url": "https://en.wikipedia.org/wiki/Da_Nang_C_Hospital",
+            "quote": "public hospital in the Vietnamese city of Đà Nẵng"
+          },
+          "source_type": "wikipedia",
+          "name": {
+            "local": "Đà Nẵng C Hospital",
+            "en": "Da Nang C Hospital",
+            "zh": "Đà Nẵng C Hospital"
+          },
+          "name_source": {
+            "source_url": "https://en.wikipedia.org/wiki/Da_Nang_C_Hospital",
+            "quote": "Đà Nẵng C Hospital"
+          },
+          "address": {
+            "text": "122 Hai Phong Street, Da Nang, Vietnam",
+            "source_url": "https://en.wikipedia.org/wiki/Da_Nang_C_Hospital",
+            "quote": "122 Hai Phong Street, Da Nang, Vietnam"
+          },
+          "phone": null,
+          "coordinates": {
+            "lat": 16.073409,
+            "lon": 108.216292,
+            "source_url": "https://en.wikipedia.org/wiki/Da_Nang_C_Hospital",
+            "quote": "16.073409; 108.216292",
+            "source_type": "wikipedia"
+          },
+          "ownership": null,
+          "grade": null,
+          "emergency_department": {
+            "value": true,
+            "source_url": "https://bvcdn.org.vn/co-cau-to-chuc/khoi-kham-chua-benh/khoa-cap-cuu/",
+            "quote": "Khoa Cấp cứu"
+          },
+          "night_holiday_emergency": null,
+          "pti_direct_billing": null,
+          "verified": false,
+          "review_status": "待人工复核"
+        }
+      ]
     },
     {
       "id": "beijing",
@@ -1273,7 +1360,94 @@
         "zh": "深圳",
         "en": "Shenzhen"
       },
-      "hospitals": []
+      "hospitals": [
+        {
+          "id": "shenzhen-001",
+          "type": "general_emergency",
+          "specialty_field": null,
+          "type_basis": {
+            "source_url": "https://zh.wikipedia.org/wiki/%E6%B7%B1%E5%9C%B3%E5%B8%82%E7%AC%AC%E4%BA%8C%E4%BA%BA%E6%B0%91%E5%8C%BB%E9%99%A2",
+            "quote": "醫院类型 综合医院"
+          },
+          "source_type": "wikipedia",
+          "name": {
+            "local": "深圳市第二人民医院",
+            "en": "The Second People's Hospital of Shenzhen",
+            "zh": "深圳市第二人民医院"
+          },
+          "name_source": {
+            "source_url": "https://zh.wikipedia.org/wiki/%E6%B7%B1%E5%9C%B3%E5%B8%82%E7%AC%AC%E4%BA%8C%E4%BA%BA%E6%B0%91%E5%8C%BB%E9%99%A2",
+            "quote": "深圳市第二人民医院"
+          },
+          "address": {
+            "text": "广东省 深圳市 福田区 华富街道 笋岗西路3002号",
+            "source_url": "https://zh.wikipedia.org/wiki/%E6%B7%B1%E5%9C%B3%E5%B8%82%E7%AC%AC%E4%BA%8C%E4%BA%BA%E6%B0%91%E5%8C%BB%E9%99%A2",
+            "quote": "广东省 深圳市 福田区 华富街道 笋岗西路3002号"
+          },
+          "phone": null,
+          "coordinates": {
+            "lat": 22.55972,
+            "lon": 114.08056,
+            "source_url": "https://zh.wikipedia.org/wiki/%E6%B7%B1%E5%9C%B3%E5%B8%82%E7%AC%AC%E4%BA%8C%E4%BA%BA%E6%B0%91%E5%8C%BB%E9%99%A2",
+            "quote": "22.55972; 114.08056",
+            "source_type": "wikipedia"
+          },
+          "ownership": null,
+          "grade": null,
+          "emergency_department": {
+            "value": true,
+            "source_url": "https://zh.wikipedia.org/wiki/%E6%B7%B1%E5%9C%B3%E5%B8%82%E7%AC%AC%E4%BA%8C%E4%BA%BA%E6%B0%91%E5%8C%BB%E9%99%A2",
+            "quote": "急诊科"
+          },
+          "night_holiday_emergency": null,
+          "pti_direct_billing": null,
+          "verified": false,
+          "review_status": "待人工复核"
+        },
+        {
+          "id": "shenzhen-002",
+          "type": "general_emergency",
+          "specialty_field": null,
+          "type_basis": {
+            "source_url": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E5%A4%A7%E5%AD%A6%E6%B7%B1%E5%9C%B3%E5%8C%BB%E9%99%A2",
+            "quote": "醫院类型 综合医院"
+          },
+          "source_type": "wikipedia",
+          "name": {
+            "local": "香港大学深圳医院",
+            "en": "The University of Hong Kong -Shenzhen Hospital",
+            "zh": "香港大学深圳医院"
+          },
+          "name_source": {
+            "source_url": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E5%A4%A7%E5%AD%A6%E6%B7%B1%E5%9C%B3%E5%8C%BB%E9%99%A2",
+            "quote": "香港大学深圳医院"
+          },
+          "address": {
+            "text": "广东省 深圳市 福田区 沙头街道 海园一路1号",
+            "source_url": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E5%A4%A7%E5%AD%A6%E6%B7%B1%E5%9C%B3%E5%8C%BB%E9%99%A2",
+            "quote": "广东省 深圳市 福田区 沙头街道 海园一路1号"
+          },
+          "phone": null,
+          "coordinates": {
+            "lat": 22.52833,
+            "lon": 113.99,
+            "source_url": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E5%A4%A7%E5%AD%A6%E6%B7%B1%E5%9C%B3%E5%8C%BB%E9%99%A2",
+            "quote": "22.52833; 113.99000",
+            "source_type": "wikipedia"
+          },
+          "ownership": null,
+          "grade": null,
+          "emergency_department": {
+            "value": true,
+            "source_url": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E5%A4%A7%E5%AD%A6%E6%B7%B1%E5%9C%B3%E5%8C%BB%E9%99%A2",
+            "quote": "急诊室 有，創傷中心"
+          },
+          "night_holiday_emergency": null,
+          "pti_direct_billing": null,
+          "verified": false,
+          "review_status": "待人工复核"
+        }
+      ]
     },
     {
       "id": "chengdu",
@@ -1282,7 +1456,51 @@
         "zh": "成都",
         "en": "Chengdu"
       },
-      "hospitals": []
+      "hospitals": [
+        {
+          "id": "chengdu-001",
+          "type": "general_emergency",
+          "specialty_field": null,
+          "type_basis": {
+            "source_url": "https://zh.wikipedia.org/wiki/%E6%88%90%E9%83%BD%E5%B8%82%E7%AC%AC%E4%B8%89%E4%BA%BA%E6%B0%91%E5%8C%BB%E9%99%A2",
+            "quote": "三级甲等 综合医院"
+          },
+          "source_type": "wikipedia",
+          "name": {
+            "local": "成都市第三人民医院",
+            "en": null,
+            "zh": "成都市第三人民医院"
+          },
+          "name_source": {
+            "source_url": "https://zh.wikipedia.org/wiki/%E6%88%90%E9%83%BD%E5%B8%82%E7%AC%AC%E4%B8%89%E4%BA%BA%E6%B0%91%E5%8C%BB%E9%99%A2",
+            "quote": "成都市第三人民医院"
+          },
+          "address": {
+            "text": "四川省 成都市 青羊区 羊市街19号",
+            "source_url": "https://zh.wikipedia.org/wiki/%E6%88%90%E9%83%BD%E5%B8%82%E7%AC%AC%E4%B8%89%E4%BA%BA%E6%B0%91%E5%8C%BB%E9%99%A2",
+            "quote": "四川省 成都市 青羊区 羊市街19号"
+          },
+          "phone": null,
+          "coordinates": {
+            "lat": 30.670679,
+            "lon": 104.060313,
+            "source_url": "https://zh.wikipedia.org/wiki/%E6%88%90%E9%83%BD%E5%B8%82%E7%AC%AC%E4%B8%89%E4%BA%BA%E6%B0%91%E5%8C%BB%E9%99%A2",
+            "quote": "30.670679; 104.060313",
+            "source_type": "wikipedia"
+          },
+          "ownership": null,
+          "grade": null,
+          "emergency_department": {
+            "value": true,
+            "source_url": "https://www.cd3hospital.com/",
+            "quote": "急诊科：028-86638387"
+          },
+          "night_holiday_emergency": null,
+          "pti_direct_billing": null,
+          "verified": false,
+          "review_status": "待人工复核"
+        }
+      ]
     },
     {
       "id": "kunming",
@@ -1291,7 +1509,51 @@
         "zh": "昆明",
         "en": "Kunming"
       },
-      "hospitals": []
+      "hospitals": [
+        {
+          "id": "kunming-001",
+          "type": "general_emergency",
+          "specialty_field": null,
+          "type_basis": {
+            "source_url": "https://zh.wikipedia.org/wiki/%E4%BA%91%E5%8D%97%E7%9C%81%E7%AC%AC%E4%B8%80%E4%BA%BA%E6%B0%91%E5%8C%BB%E9%99%A2",
+            "quote": "醫院类型 综合医院"
+          },
+          "source_type": "wikipedia",
+          "name": {
+            "local": "云南省第一人民医院",
+            "en": null,
+            "zh": "云南省第一人民医院"
+          },
+          "name_source": {
+            "source_url": "https://zh.wikipedia.org/wiki/%E4%BA%91%E5%8D%97%E7%9C%81%E7%AC%AC%E4%B8%80%E4%BA%BA%E6%B0%91%E5%8C%BB%E9%99%A2",
+            "quote": "云南省第一人民医院"
+          },
+          "address": {
+            "text": "云南省 昆明市 西山区 金碧路157号",
+            "source_url": "https://zh.wikipedia.org/wiki/%E4%BA%91%E5%8D%97%E7%9C%81%E7%AC%AC%E4%B8%80%E4%BA%BA%E6%B0%91%E5%8C%BB%E9%99%A2",
+            "quote": "云南省 昆明市 西山区 金碧路157号"
+          },
+          "phone": null,
+          "coordinates": {
+            "lat": 25.03556,
+            "lon": 102.70611,
+            "source_url": "https://zh.wikipedia.org/wiki/%E4%BA%91%E5%8D%97%E7%9C%81%E7%AC%AC%E4%B8%80%E4%BA%BA%E6%B0%91%E5%8C%BB%E9%99%A2",
+            "quote": "25.03556; 102.70611",
+            "source_type": "wikipedia"
+          },
+          "ownership": null,
+          "grade": null,
+          "emergency_department": {
+            "value": true,
+            "source_url": "https://zh.wikipedia.org/wiki/%E4%BA%91%E5%8D%97%E7%9C%81%E7%AC%AC%E4%B8%80%E4%BA%BA%E6%B0%91%E5%8C%BB%E9%99%A2",
+            "quote": "急救救援"
+          },
+          "night_holiday_emergency": null,
+          "pti_direct_billing": null,
+          "verified": false,
+          "review_status": "待人工复核"
+        }
+      ]
     }
   ]
 }
