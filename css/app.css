@@ -64,6 +64,7 @@
   --tap: 44px;
   --tap-lg: 56px;
   --dial-h: 72px;
+  --offline-space: 6.5rem;
 
   /* ===== 系统字体栈：覆盖 zh / en / vi / th ===== */
   --font-ui: system-ui, -apple-system, "Segoe UI", "PingFang SC", "Hiragino Sans GB",
@@ -107,6 +108,31 @@ input:focus-visible,
 textarea:focus-visible {
   outline: 3px solid var(--primary);
   outline-offset: 2px;
+}
+
+/* ===== 离线提示条（sticky 且在文档流内占位，不遮挡拨号） ===== */
+.offline-banner {
+  position: sticky;
+  top: 0;
+  z-index: 70;
+  padding: var(--sp-2) var(--sp-4);
+  border-bottom: 2px solid var(--warn-line);
+  background: var(--warn-bg);
+  color: var(--warn);
+  font-size: var(--fs-base);
+  font-weight: 700;
+  line-height: 1.5;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+body.is-offline .lang-switch {
+  top: 6.75rem;
+}
+
+body.is-offline .call-bar,
+body.is-offline .red-flag-banner {
+  top: var(--offline-space);
 }
 
 .app {

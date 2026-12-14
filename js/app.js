@@ -15,6 +15,7 @@
 
   var appRoot = null;
   var overlayRoot = null;
+  var offlineBanner = null;
   var switcher = null;
   var numbersData = null;
   var regionsData = null;
@@ -24,6 +25,22 @@
 
   function t(key, params) {
     return i18n.t(key, params);
+  }
+
+  /* 离线提示条：跟随 navigator.onLine 与 online/offline 事件，文案随语言切换。 */
+  function updateOfflineBanner() {
+    if (!offlineBanner) {
+      return;
+    }
+    if (navigator.onLine === false) {
+      offlineBanner.textContent = t('offline.banner');
+      offlineBanner.hidden = false;
+      document.body.classList.add('is-offline');
+    } else {
+      offlineBanner.textContent = '';
+      offlineBanner.hidden = true;
+      document.body.classList.remove('is-offline');
+    }
   }
 
   function el(tag, cls, text) {
@@ -515,6 +532,10 @@
   function start() {
     appRoot = document.getElementById('app');
     overlayRoot = document.getElementById('overlay-root');
+    offlineBanner = document.getElementById('offline-banner');
+    window.addEventListener('online', updateOfflineBanner);
+    window.addEventListener('offline', updateOfflineBanner);
+    updateOfflineBanner();
     Promise.all([
       i18n.init(),
       loadJson('./data/emergency-numbers.json').then(function (value) {
@@ -533,9 +554,11 @@
       i18n.onChange(function () {
         i18n.applyStatic(document);
         buildSwitcher();
+        updateOfflineBanner();
         render();
         renderOverlay();
       });
+      updateOfflineBanner();
       render();
       warmDataCache();
     });

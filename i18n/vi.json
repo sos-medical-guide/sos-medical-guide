@@ -206,5 +206,6 @@
   "hospital.specialty.toggle": "Hiện bệnh viện chuyên khoa",
   "hospital.specialty.group": "Bệnh viện chuyên khoa",
   "dial.unofficial_banner": "Không phải nguồn chính thức của địa phương — đang chờ kiểm tra lại",
-  "dial.source_org": "Nguồn: Lời khuyên du lịch của Bộ Ngoại giao Anh (FCDO)"
+  "dial.source_org": "Nguồn: Lời khuyên du lịch của Bộ Ngoại giao Anh (FCDO)",
+  "offline.banner": "Bạn đang ngoại tuyến. Đang hiển thị thông tin đã lưu; vẫn có thể gọi số khẩn cấp."
 }

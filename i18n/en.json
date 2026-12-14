@@ -206,5 +206,6 @@
   "hospital.specialty.toggle": "Show specialty hospitals",
   "hospital.specialty.group": "Specialty hospitals",
   "dial.unofficial_banner": "Not an official local source — pending review",
-  "dial.source_org": "Source: UK Foreign, Commonwealth & Development Office (FCDO) travel advice"
+  "dial.source_org": "Source: UK Foreign, Commonwealth & Development Office (FCDO) travel advice",
+  "offline.banner": "You are offline. Showing saved information; emergency numbers can still be dialed."
 }

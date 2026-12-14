@@ -216,5 +216,6 @@
   "hospital.specialty.toggle": "显示专科医院",
   "hospital.specialty.group": "专科医院",
   "dial.unofficial_banner": "非当地官方来源·待复核",
-  "dial.source_org": "来源：英国外交部（FCDO）旅行建议"
+  "dial.source_org": "来源：英国外交部（FCDO）旅行建议",
+  "offline.banner": "当前离线：显示的是已保存的信息，急救电话仍可拨打"
 }
