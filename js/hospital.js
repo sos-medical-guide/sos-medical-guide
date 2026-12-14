@@ -605,6 +605,10 @@
       window.setTimeout(function () {
         if (ctxRef === activeCtx && view === 'map') {
           openMap(host, city);
+          /* I-089：打开地图就把地图滚到吸顶拨号栏之下，确保缩放按钮初始即可见可点。 */
+          if (host.scrollIntoView) {
+            host.scrollIntoView({ block: 'start' });
+          }
         }
       }, 0);
     } else {

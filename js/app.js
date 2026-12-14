@@ -143,22 +143,29 @@
   }
 
   function renderDial() {
-    var box = el('section', 'call-bar');
+    /* I-088/I-089：只让拨号按钮吸顶。标注框、来源行、当前位置、复核标签、
+     * 「其他紧急号码」等移入 .dial-details 随页面正常滚走，仍在 DOM 中可见、
+     * 内容不变（标注与来源是合规要求，不删除、不隐藏）。 */
+    var wrap = document.createDocumentFragment();
+    var bar = el('section', 'call-bar');
+    var details = el('section', 'dial-details');
     var saved = location.readLocation(window.localStorage);
     var country = saved ? dial.findCountry(numbersData, saved.country) : null;
 
-    box.appendChild(el('p', 'dial-unofficial-banner', t('dial.unofficial_banner')));
+    details.appendChild(el('p', 'dial-unofficial-banner', t('dial.unofficial_banner')));
     var sourceOrg = numberSourceOrg(country);
     if (sourceOrg) {
-      box.appendChild(el('p', 'dial-source-org', sourceOrg));
+      details.appendChild(el('p', 'dial-source-org', sourceOrg));
     }
 
     if (!saved) {
-      box.appendChild(el('p', 'call-hint', t('dial.need_location')));
-      box.appendChild(button(t('dial.choose_location'), 'btn btn-secondary', function () {
+      details.appendChild(el('p', 'call-hint', t('dial.need_location')));
+      details.appendChild(button(t('dial.choose_location'), 'btn btn-secondary', function () {
         showOverlay({ type: 'consent' });
       }));
-      return box;
+      wrap.appendChild(bar);
+      wrap.appendChild(details);
+      return wrap;
     }
 
     var primary = dial.pickPrimary(country);
@@ -176,20 +183,20 @@
       showOverlay({ type: 'country', fromChange: true });
     });
     line.appendChild(change);
-    box.appendChild(line);
+    details.appendChild(line);
 
     if (primary) {
-      box.appendChild(makeDialLink(primary.number, t('dial.button'), 'btn btn-emergency dial-link'));
+      bar.appendChild(makeDialLink(primary.number, t('dial.button'), 'btn btn-emergency dial-link'));
     } else {
       var pending = button(t('dial.number_pending'), 'btn btn-emergency');
       pending.disabled = true;
-      box.appendChild(pending);
+      bar.appendChild(pending);
     }
 
     var others = dial.otherNumbers(country, primary ? primary.id : null);
     if (others.length > 0) {
-      var details = el('details', 'other-numbers');
-      details.appendChild(el('summary', '', t('dial.others.title')));
+      var otherBox = el('details', 'other-numbers');
+      otherBox.appendChild(el('summary', '', t('dial.others.title')));
       others.forEach(function (item) {
         var row = el('div', 'other-number-row');
         var lang = i18n.getLang();
@@ -205,11 +212,14 @@
           source.rel = 'noopener noreferrer';
           row.appendChild(source);
         }
-        details.appendChild(row);
+        otherBox.appendChild(row);
       });
-      box.appendChild(details);
+      details.appendChild(otherBox);
     }
-    return box;
+
+    wrap.appendChild(bar);
+    wrap.appendChild(details);
+    return wrap;
   }
 
   function renderHome(root) {

@@ -195,6 +195,14 @@ body.is-offline .red-flag-banner {
   border-bottom: 2px solid var(--border);
 }
 
+/* I-088/I-089：标注/来源/位置/复核/其他号码不再吸顶，随页面滚走；
+ * 这些节点仍在 DOM 中且可见，内容不变。 */
+.dial-details {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+
 .call-hint {
   color: var(--muted);
   font-size: var(--fs-sm);
@@ -1385,6 +1393,8 @@ a.btn {
 
 .hospital-map-host {
   width: 100%;
+  /* 滚入视口时给吸顶拨号栏留出空间，保证地图缩放控件不被压住。 */
+  scroll-margin-top: 100px;
 }
 
 .hospital-map {

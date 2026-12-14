@@ -249,19 +249,19 @@
     return el('span', 'tag tag-machine', ctx.t('tag.machine'));
   }
 
-  function appendLocalized(parent, ctx, value, cls) {
+  function appendLocalized(parent, ctx, value, cls, suppressTag) {
     var result = localizeForRender(ctx, value);
     parent.appendChild(el(cls ? 'p' : 'span', cls, result.text));
-    if (result.machine) {
+    if (result.machine && !suppressTag) {
       parent.appendChild(machineTag(ctx));
     }
     return result;
   }
 
-  function appendLocalizedHeading(parent, ctx, value, tag, cls) {
+  function appendLocalizedHeading(parent, ctx, value, tag, cls, suppressTag) {
     var result = localizeForRender(ctx, value);
     parent.appendChild(el(tag, cls, result.text));
-    if (result.machine) {
+    if (result.machine && !suppressTag) {
       parent.appendChild(machineTag(ctx));
     }
     return result;
@@ -582,7 +582,9 @@
       var block = el('article', 'cause-block');
 
       var title = el('div', 'cause-title');
-      appendLocalizedHeading(title, ctx, cause.name, 'h3', 'cause-name');
+      /* I-090：每条原因只保留 1 个「机器翻译·待复核」标签。标题与说明的
+       * 机器翻译标记统一收敛到标题旁，避免标题下、说明下各出现一次（叠加多条）。 */
+      var nameResult = appendLocalizedHeading(title, ctx, cause.name, 'h3', 'cause-name', true);
       title.appendChild(reviewTag(ctx));
       if (entry.related) {
         title.appendChild(el('span', 'tag tag-related', ctx.t('symptom.result.related')));
@@ -590,7 +592,10 @@
       block.appendChild(title);
 
       var note = el('div', 'cause-note-box');
-      appendLocalized(note, ctx, cause.note, 'cause-note');
+      var noteResult = appendLocalized(note, ctx, cause.note, 'cause-note', true);
+      if (nameResult.machine || noteResult.machine) {
+        title.appendChild(machineTag(ctx));
+      }
       block.appendChild(note);
 
       if (cause.frequency === 'common' || cause.frequency === 'less_common') {

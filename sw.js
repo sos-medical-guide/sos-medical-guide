@@ -9,8 +9,8 @@
  * fetched network-first and successful responses are stored in a separate
  * runtime cache, so all data read once stays readable offline.
  */
-var CACHE_NAME = 'sosmg-shell-v9';
-var DATA_CACHE = 'sosmg-data-v9';
+var CACHE_NAME = 'sosmg-shell-v10';
+var DATA_CACHE = 'sosmg-data-v10';
 
 var SHELL = [
   './',
