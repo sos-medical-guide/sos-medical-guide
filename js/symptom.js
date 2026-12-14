@@ -515,7 +515,7 @@
 
   function sourceList(ctx, groups) {
     var section = el('section', 'section symptom-sources');
-    section.appendChild(el('h2', '', ctx.t('symptom.result.sources_title')));
+    // 外层重复标题已移除：只保留折叠条 summary 的「来源（N）」（同一 i18n 键）。
     var details = el('details', 'symptom-sources-list');
     details.appendChild(el('summary', '',
       ctx.t('symptom.result.sources_title') + '\uff08' + groups.length + '\uff09'));

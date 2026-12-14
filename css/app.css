@@ -126,10 +126,6 @@ textarea:focus-visible {
   overflow-wrap: anywhere;
 }
 
-body.is-offline .lang-switch {
-  top: 6.75rem;
-}
-
 body.is-offline .call-bar,
 body.is-offline .red-flag-banner {
   top: var(--offline-space);
@@ -138,7 +134,8 @@ body.is-offline .red-flag-banner {
 .app {
   max-width: 40rem;
   margin: 0 auto;
-  padding: 3.6rem var(--sp-4) var(--sp-8);
+  /* 语言框已在文档流内占据顶部空间，这里只需留一点间距，避免整体下移把拨号按钮挤出首屏 */
+  padding: var(--sp-2) var(--sp-4) var(--sp-8);
   display: flex;
   flex-direction: column;
   gap: var(--sp-6);
@@ -205,11 +202,12 @@ body.is-offline .red-flag-banner {
   line-height: 1.5;
 }
 
+/* 语言切换框在文档流内（页面最顶部），随页面滚走，不再滚动时盖住下方内容。
+ * 放在离线提示条之前：滚动时它先离开视口，sticky 提示条再贴顶，二者永不重叠。 */
 .lang-switch {
-  position: fixed;
-  top: var(--sp-2);
-  right: var(--sp-2);
-  z-index: 80;
+  display: flex;
+  justify-content: flex-end;
+  padding: var(--sp-2) var(--sp-2) 0;
 }
 
 .lang-select {
@@ -1395,6 +1393,11 @@ a.btn {
   min-height: 360px;
   border: 2px solid var(--border);
   border-radius: var(--r-lg);
+  /* 建立独立层叠上下文：Leaflet 内部 pane 的 z-index 400–1000 不得外溢到根层叠
+   * 上下文去压住 z-index:20 的吸顶 .call-bar；z-index:0 低于 .call-bar，
+   * 地图自身控件/弹窗仍在地图内部正常层叠、可点击。 */
+  position: relative;
+  z-index: 0;
 }
 
 .leaflet-container {

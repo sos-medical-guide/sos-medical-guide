@@ -525,7 +525,8 @@
       i18n.setLang(select.value, true);
     });
     wrap.appendChild(select);
-    document.body.appendChild(wrap);
+    // 文档流内、离线提示条之前：随页面滚走，滚动时不再盖住内容。
+    document.body.insertBefore(wrap, document.body.firstChild);
     switcher = wrap;
   }
 
